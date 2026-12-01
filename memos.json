@@ -35,15 +35,23 @@
    "venue": "Spotify O-WEST"
   },
   "model": "gpt-5.6-luna",
-  "x_changes": [],
-  "x_hash": "cb2ac2e85c594fc96ef25b4d4cf630def323a041",
+  "x_changes": [
+   {
+    "field": "join",
+    "old": "チケット販売ページで購入",
+    "posted": "12/1",
+    "text": "チケットSOLD OUT。12月2日の当日券販売はありません"
+   }
+  ],
+  "x_hash": "a6abf8974d543640051997e84fad2c6d98001561",
   "x_items": [
-   "チケットSOLD OUT（11/20 の投稿）"
+   "終演後物販あり（12/1 の投稿）",
+   "コラボステージ、エンディングにも出演（12/1 の投稿）"
   ],
   "x_sources": [
    {
-    "label": "11/20",
-    "url": "https://x.com/takanenofficial/status/2123782162852061462"
+    "label": "12/1",
+    "url": "https://x.com/takanenofficial/status/2127768429591462393"
    }
   ]
  },
