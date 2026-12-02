@@ -933,8 +933,8 @@
 
 - 📍 会場: Spotify O-WEST
 - 🕙 当日の流れ: 2026年12月2日（水）OPEN 18:15／START 19:00
-- 🎫 参加方法・当日券: チケットSOLD OUT。12月2日の当日券販売はありません（[12/1 の公式 X](https://x.com/takanenofficial/status/2127768429591462393) で変更）
-- 📣 公式 X の最新情報: 終演後物販あり（[12/1 の投稿](https://x.com/takanenofficial/status/2127768429591462393)）／コラボステージ、エンディングにも出演（[12/1 の投稿](https://x.com/takanenofficial/status/2127768429591462393)）
+- 🎫 参加方法・当日券: チケットSOLD OUT。当日券の販売はありません（[12/1 の公式 X](https://x.com/takanenofficial/status/2127768429591462393) で変更）
+- 📣 公式 X の最新情報: 終演後物販を実施（[12/1 の投稿](https://x.com/takanenofficial/status/2127768429591462393)）／コラボステージ、エンディングにも出演（[12/1 の投稿](https://x.com/takanenofficial/status/2127768429591462393)）／物販エリアでミニフォトカード販売。当たりはサイン入りチェキ（[12/2 の投稿](https://x.com/takanenofficial/status/2128100619856609434)）
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
 
