@@ -14,7 +14,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3d98738e8bca1c4e@takaneko-data-mine
-DTSTAMP:20261202T080050Z
+DTSTAMP:20261202T151736Z
 DTSTART;TZID=Asia/Tokyo:20261226T110000
 DTEND;TZID=Asia/Tokyo:20261226T182000
 SUMMARY:「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショ
@@ -57,15 +57,13 @@ DESCRIPTION:時間: 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6
  ャラアニ・チャンスIDでログイン／登録後の顔写真変更
  不可／顔写真は加工せず本人が登録／撮影に使うスマ
  ートフォンのみ会場の充電ブースで充電可\n📣 公式 X 
- の最新情報: 1・2・5・6部：個別2ショット撮影会、3・4
- 部：個別TikTok撮影会（12/1 の投稿）／1〜2部はメンバー
- セレクト過去衣装、3〜4部は「純情乙女のイタズラ宣言
- 」MV衣装、5〜6部は私服（12/2 の投稿）／キャラアニ・
- チャンス2次受付：12/3(木)14:00まで（12/2 の投稿）\n🔗 
- 公式 X: 12/1 https://x.com/takanenofficial/status/2127674057730486686 
- ／ 12/2 https://x.com/takanenofficial/status/2128036446372057091\n🤖 
- 公式の案内と公式 X の投稿を AI が要約したものです。
- 必ず情報元で確認してください。
+ の最新情報: 2次受付：12/3(木)14:00まで（12/2 の投稿）／1
+ ～2部の着用衣装：メンバーセレクト過去衣装（12/2 の
+ 投稿）／3～4部の着用衣装：「純情乙女のイタズラ宣言
+ 」MV衣装（12/2 の投稿）／5～6部の着用衣装：私服（12/2 
+ の投稿）\n🔗 公式 X: 12/2 https://x.com/takanenofficial/status/212
+ 8036446372057091\n🤖 公式の案内と公式 X の投稿を AI が要
+ 約したものです。必ず情報元で確認してください。
 URL:https://takanenonadeshiko.jp/takaneko-satsueikai-261226/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

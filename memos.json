@@ -1,45 +1,4 @@
 {
- "2026-12-02|https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/": {
-  "generated": "2026-11-18",
-  "hash": "c29c615d83ead35a4d3df2c4d456dcdd3e48c6eb",
-  "memo": {
-   "flow": "2026年12月2日（水）OPEN 18:15／START 19:00",
-   "items": "",
-   "join": "チケット販売ページで購入",
-   "notes": "",
-   "other": "",
-   "parts": "",
-   "payment": "",
-   "price": "",
-   "rules": "",
-   "venue": "Spotify O-WEST"
-  },
-  "model": "gpt-5.6-luna",
-  "x_changes": [
-   {
-    "field": "join",
-    "old": "チケット販売ページで購入",
-    "posted": "12/1",
-    "text": "チケットSOLD OUT。当日券の販売はありません"
-   }
-  ],
-  "x_hash": "9fc9aae2062a7392ca4c82a3bbdc14dbfa52280e",
-  "x_items": [
-   "終演後物販を実施（12/1 の投稿）",
-   "コラボステージ、エンディングにも出演（12/1 の投稿）",
-   "物販エリアでミニフォトカード販売。当たりはサイン入りチェキ（12/2 の投稿）"
-  ],
-  "x_sources": [
-   {
-    "label": "12/1",
-    "url": "https://x.com/takanenofficial/status/2127768429591462393"
-   },
-   {
-    "label": "12/2",
-    "url": "https://x.com/takanenofficial/status/2128100619856609434"
-   }
-  ]
- },
  "2026-12-05|https://takanenonadeshiko.jp/events/event/tp-links-vol-1/": {
   "generated": "2026-11-25",
   "hash": "c7c0844f455d6076fa0b5e61fefda0f6a3d23158",
@@ -301,17 +260,14 @@
   },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "6644f2f95f978e487680989140f9bcdbf9a4c3c4",
+  "x_hash": "e3cc535723e54c42b740532a18e979fd6d1815ea",
   "x_items": [
-   "1・2・5・6部：個別2ショット撮影会、3・4部：個別TikTok撮影会（12/1 の投稿）",
-   "1〜2部はメンバーセレクト過去衣装、3〜4部は「純情乙女のイタズラ宣言」MV衣装、5〜6部は私服（12/2 の投稿）",
-   "キャラアニ・チャンス2次受付：12/3(木)14:00まで（12/2 の投稿）"
+   "2次受付：12/3(木)14:00まで（12/2 の投稿）",
+   "1～2部の着用衣装：メンバーセレクト過去衣装（12/2 の投稿）",
+   "3～4部の着用衣装：「純情乙女のイタズラ宣言」MV衣装（12/2 の投稿）",
+   "5～6部の着用衣装：私服（12/2 の投稿）"
   ],
   "x_sources": [
-   {
-    "label": "12/1",
-    "url": "https://x.com/takanenofficial/status/2127674057730486686"
-   },
    {
     "label": "12/2",
     "url": "https://x.com/takanenofficial/status/2128036446372057091"
