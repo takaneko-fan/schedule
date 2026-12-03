@@ -48,11 +48,20 @@ class PerformTextTest(unittest.TestCase):
         self.assertEqual(fs.perform_from_text("⏰OPEN 14:00 / START 14:30"), "")
         self.assertEqual(fs.perform_from_text("DAY1 🎤13:00~13:20\nDAY2 🎤15:00~15:20"), "")  # 2 日分は決められない
 
+    def test_reads_following_slots(self):
+        """「🎤」の行の次に時間だけの行が続けば、2 回目の出演として読む（TP Links vol.1、2026-12-03 の投稿）。"""
+        text = ("#高嶺のなでしこ 出演🐈‍⬛🌸\n『 TP Links vol.1 』\n⏰OPEN 13:00 / START 13:30\n"
+                "🎤14:20~14:30\n　18:30~19:00\n🗣️14:30~14:40 トークタイム①\n　19:00~19:10 フィナーレ\n🛒19:20~ 終演後物販")
+        self.assertEqual(fs.perform_from_text(text), "14:20-14:30、18:30-19:00")
+        self.assertEqual(fs.perform_from_text("🎤14:20~14:30\n物販 18:30~19:00"), "14:20-14:30")  # 時間だけの行でなければ続きとしない
+
 
 class LabelsTest(unittest.TestCase):
     def test_time_label(self):
         self.assertEqual(fs.time_label(row(perform="19:50-20:15")), "OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15")
         self.assertEqual(fs.time_label(row(open="", start="", perform="19:50-20:15")), "🎤 出演 19:50〜20:15")
+        self.assertEqual(fs.time_label(row(open="", start="", perform="14:20-14:30、18:30-19:00")),
+                         "🎤 出演 14:20〜14:30、18:30〜19:00")
         self.assertEqual(fs.time_label(row()), "OPEN 14:00 / START 14:30")
 
     def test_csv_has_perform_as_last_column(self):
@@ -313,6 +322,17 @@ class AddPerformTest(unittest.TestCase):
         saved = self.run_add([r], texts)
         self.assertEqual(r["perform"], "20:00-20:25")
         self.assertEqual(saved[f"{r['date']}|{r['url']}"]["url"], "https://x.com/takanenofficial/status/11")
+
+    def test_two_slots(self):
+        """出演が 2 回あれば両方を付ける。画像と本文の両方から読めたら、回数の多い方を使う。"""
+        text = "🗓️12月7日(月)\n『 MARQUEE祭 Vol.186 』\n🎤14:20~14:30\n　18:30~19:00"
+        for image in ([["2026-12-07", "18:30", "19:00"], ["2026-12-07", "14:20", "14:30"]],
+                      [["2026-12-07", "14:20", "14:30"]], []):
+            with self.subTest(image=image):
+                texts = {"11": {"posted": "2026-12-06T20:00+09:00", "text": text, "image": {"perform": image, "notes": []}}}
+                r = row()
+                self.run_add([r], texts)
+                self.assertEqual(r["perform"], "14:20-14:30、18:30-19:00")
 
     def test_image_without_name_needs_single_event_that_day(self):
         image = {"perform": [["2026-12-07", "19:50", "20:15"]], "notes": []}
