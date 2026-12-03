@@ -344,6 +344,26 @@ class SameSlotTest(unittest.TestCase):
         self.assertEqual(len(self.merge([old], [new])), 2)
 
 
+class PostItemTest(unittest.TestCase):
+    def item(self, title):
+        return {"date": date(2026, 12, 26), "title": title, "context": [], "url": "https://example.invalid/news/1",
+                "post_text": "", "post_title": "「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』"}
+
+    def test_area_and_venue_line(self):
+        """日付の後ろが「地名：会場」だけなら会場として読み、予定名は記事のタイトルにする（後ろの受付の時刻は除く）。"""
+        for text, venue in (("東京:TOC有明Convention Hall WESTホール", "TOC有明Convention Hall WESTホール"),
+                            ("大阪：難波御堂筋ホール ホール10　　10：00～", "難波御堂筋ホール ホール10")):
+            with self.subTest(text=text):
+                r = fs.post_item_to_row(self.item(text))
+                self.assertEqual((r["title"], r["venue"]), ("「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』", venue))
+
+    def test_other_lines_keep_title(self):
+        r = fs.post_item_to_row(self.item("ミニライブ&グループ特典会@イオンモール津田沼"))
+        self.assertEqual(r["venue"], "イオンモール津田沼")
+        self.assertTrue(r["title"].endswith("：ミニライブ&グループ特典会@イオンモール津田沼"))
+        self.assertEqual(fs.post_item_to_row(self.item("19:00～(予定)"))["venue"], "")  # 時刻を地名としない
+
+
 class SameEventStrictlyTest(unittest.TestCase):
     def test_calendar_name_in_article_body(self):
         """記事のタイトルは違っても、本文に公式の予定名がそのまま出てくれば同じ催し（SPACE MAKE の担当メンバー）。"""
