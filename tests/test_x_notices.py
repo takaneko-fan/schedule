@@ -142,7 +142,7 @@ class OutputTest(unittest.TestCase):
         _, updated, _ = notify.diff_schedule([old], [new], "2026-06-25")
         message, important = notify.build_message([], updated, [], [])
         self.assertTrue(important)
-        self.assertEqual(message, "⚠️ 中止 6/27 UP-T presents HERO SONIC 20…")  # 予定名は 28 文字まで
+        self.assertEqual(message, "⚠️ 中止 6/27 UP-T presents HERO SONIC 2026")  # 【中止】は通知の種類で書く
 
 
 if __name__ == "__main__":
