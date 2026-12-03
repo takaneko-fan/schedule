@@ -265,7 +265,33 @@ class BuildMessageTest(unittest.TestCase):
         r = row(title="高嶺のなでしこ 11/20 1stアルバム発売記念 ミニライブ at ららぽーと立川立飛",
                 category="お知らせ記事 / ラジオ")
         self.assertEqual(notify.name(r), "【ラジオ】ららぽーと立川立飛")
-        self.assertEqual(notify.short_title("あ" * 40), "あ" * 27 + "…")
+        self.assertEqual(notify.short_title("あ" * 50), "あ" * 39 + "…")
+
+    def test_short_title_drops_group_and_organizer(self):
+        self.assertEqual(notify.short_title("「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』"),
+                         "年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』")
+        self.assertEqual(notify.short_title("ドラマチックレコードpresents  『 DRAMATIC POP DX 』"), "『DRAMATIC POP DX』")
+        self.assertEqual(notify.short_title("UP-T presents HERO SONIC 2026"), "UP-T presents HERO SONIC 2026")  # 『』がなければ残す
+
+    def test_cut_at_boundary(self):
+        title = "年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』：東京：TOC有明Convention Hall WESTホール"
+        self.assertEqual(notify.short_title(title), "年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』…")
+        self.assertEqual(notify.cut("あいうえお" * 3, 10), "あいうえおあいうえ…")  # 区切りがなければ文字数で切る
+
+    def test_change_notes(self):
+        memo = "🎫 参加方法・当日券: あり\n📣 公式 X の最新情報: 衣装は私服（12/1 の投稿）\n🔗 公式 X: 12/1 https://x.com/a"
+        changed = memo.replace("私服", "MV衣装").replace("12/1 https", "12/2 https")
+        self.assertEqual(notify.change_notes(row(memo=memo), row(memo=changed)), "公式 X の情報")
+        both = changed.replace("あり", "なし")
+        self.assertEqual(notify.change_notes(row(memo=memo), row(memo=both)), "参加方法・当日券・公式 X の情報")
+        self.assertEqual(notify.change_notes(row(memo=memo), row(memo=both, title="新しい名前", url="https://example.invalid/2")),
+                         "予定名・参加方法・当日券など")
+        self.assertEqual(notify.change_notes(row(), row(memo="ただのメモ")), "参加メモ")
+        self.assertEqual(notify.change_notes(row(), row()), "")
+
+    def test_change_notes_in_message(self):
+        message, _ = notify.build_message([], [(row(), row(memo="📣 公式 X の最新情報: 完売"))], [], [])
+        self.assertEqual(message.splitlines(), ["変更 1件", "11/20 ミニライブ&特典会（公式 X の情報）"])
 
 
 def warning(**values):

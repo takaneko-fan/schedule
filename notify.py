@@ -38,7 +38,8 @@ MAX_DECIDED = 3  # 本文に出す決定・追記の数
 TIME_FIELDS = ("open", "start", "end", "time_note")
 NOTIFY_IGNORE_COLUMNS = {"done"}  # ここに入れた列だけの変更は通知しない
 MAX_LABELS = 3  # 本文に出す予定名の数。残りは「ほか○件」にまとめる
-MAX_LABEL_LENGTH = 28
+MAX_LABEL_LENGTH = 40  # スマホの通知の一覧で 2 行ほど。Watch でもスクロールすれば読める
+MAX_CHANGE_NOTES = 2  # 「変更」の予定名の後に添える、変わった項目の数
 WARNINGS_TITLE = "高嶺のなでしこ 記載ミスの可能性"
 MISSED_TITLE = "高嶺のなでしこ 会場を取り込めていない可能性"
 UPDATES_PATH = "updates.json"  # Web 版の「最近の更新」（公開する。予定の情報だけを書く）
@@ -176,8 +177,22 @@ def short_title(title):
     full = NOTICE_PREFIX_RE.sub("", " ".join(title.split()))  # 改行や U+2028 を空白にし、【中止】などは通知の種類で書く
     text = re.sub(r"^(高嶺のなでしこ\s*)?(\d{1,2}/\d{1,2}\s*)?", "", full)
     text = text.rsplit(" at ", 1)[1] if " at " in text else re.sub(r"^.*?(リリース|発売)記念", "", text)
+    text = re.sub(r"^[「『]高嶺のなでしこ[」』]\s*", "", text)  # 「高嶺のなでしこ」年末大感謝祭 → 年末大感謝祭
+    text = re.sub(r"^.+?\s*presents\s*(?=[『「])", "", text, flags=re.I)  # 主催者名は省き、『』の公演名を残す
+    text = re.sub(r"\s*([『「])\s*", r"\1", text)  # 2026 『 DRAMATIC POP DX 』 → 2026『DRAMATIC POP DX』
+    text = re.sub(r"\s*([』」])\s*", r"\1", text)
     text = text.strip() or full
-    return text if len(text) <= MAX_LABEL_LENGTH else text[:MAX_LABEL_LENGTH - 1] + "…"
+    return cut(text, MAX_LABEL_LENGTH)
+
+
+def cut(text, limit):
+    """limit 文字に収まるよう「…」で切る。なるべくかっこ・区切りの後で切り、語の途中で切らない。"""
+    if len(text) <= limit:
+        return text
+    head = text[:limit - 1]
+    ends = [m.end() for m in re.finditer(r"[』」）)・、。！!]|\s|(?=[『「（(])", head)]
+    end = max((e for e in ends if e >= limit // 2), default=limit - 1)
+    return head[:end].rstrip() + "…"
 
 
 def month_day(iso_date):
@@ -193,6 +208,38 @@ def clip(text, limit=30):
     """部制の時間などの長い値を、Watch でも読める長さにする。"""
     text = " ".join(text.split())
     return text if len(text) <= limit else text[:limit - 1] + "…"
+
+
+def memo_items(memo):
+    """参加メモを {項目名: 値} にする（「📣 公式 X の最新情報: …」→ {"公式 X の最新情報": "…"}）。"""
+    items = {}
+    for line in memo.splitlines():
+        m = re.match(r"^\S+ ([^:：]{1,20})[:：]\s*(.*)$", line)
+        if m:
+            items[m.group(1)] = m.group(2)
+    return items
+
+
+CHANGE_NOTE_NAMES = {"公式 X の最新情報": "公式 X の情報", "公式 X": "公式 X の投稿"}
+
+
+def change_notes(old, new):
+    """通知の区分に入らない変更（参加メモなど）で、変わった項目の名前。「変更」の予定名の後に添える。"""
+    notes = []
+    if NOTICE_PREFIX_RE.sub("", old["title"]) != NOTICE_PREFIX_RE.sub("", new["title"]):
+        notes.append("予定名")
+    a, b = memo_items(old["memo"]), memo_items(new["memo"])
+    memo = [k for k in dict.fromkeys([*a, *b]) if a.get(k) != b.get(k)]
+    if len(memo) > 1 and "公式 X" in memo:
+        memo.remove("公式 X")  # 根拠の投稿の URL は、内容と一緒に変わる
+    notes += [CHANGE_NOTE_NAMES.get(k, k) for k in memo]
+    if not memo and old["memo"] != new["memo"]:
+        notes.append("参加メモ")
+    if old["url"] != new["url"] or old.get("venue_url") != new.get("venue_url"):
+        notes.append("リンク")
+    if not notes:
+        return ""
+    return "・".join(notes[:MAX_CHANGE_NOTES]) + ("など" if len(notes) > MAX_CHANGE_NOTES else "")
 
 
 def capped(lines, limit):
@@ -214,13 +261,14 @@ def build_message(added, updated, removed, deadlines):
             else:
                 decided.append(f"✅ {kind} {when}{name(new)} {clip(after)}")
         if not changes:
-            others.append(new)
+            others.append((new, change_notes(old, new)))
     important += [f"⚠️ 削除 {month_day(r['date'])} {name(r)}" for r in removed]
     counts = [("新規", added), ("変更", others), ("申込", deadlines)]
     summary = "・".join(f"{label} {len(rows)}件" for label, rows in counts if rows)
     if not (important or decided or summary):
         return None, False
-    labels = [f"{month_day(r['date'])} {name(r)}" for r in added + others]
+    labels = [f"{month_day(r['date'])} {name(r)}" for r in added]
+    labels += [f"{month_day(r['date'])} {name(r)}" + (f"（{note}）" if note else "") for r, note in others]
     labels += [f"{month_day(r['date'])} {r['kind']} {short_title(r['event'])}" for r in deadlines]
     lines = capped(important, MAX_IMPORTANT) + capped(decided, MAX_DECIDED)
     if summary:
