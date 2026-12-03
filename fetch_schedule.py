@@ -303,6 +303,11 @@ def extract_post_items(post):
     return items
 
 
+# 日付の後ろが「東京：TOC有明Convention Hall WESTホール」「大阪：難波御堂筋ホール ホール10　10：00～」のような
+# 「地名：会場」だけの行（撮影会の記事の「■日程・会場」）。予定名ではなく会場として読む（後ろの受付の時刻は除く）
+AREA_VENUE_RE = re.compile(r"^[^\s\d:：@＠&＆/／]{1,4}[:：]\s*(.+?)(?:\s+\d{1,2}\s*[:：]\s*\d{2}\s*[~〜～].*)?$")
+
+
 def post_item_to_row(item):
     ctx = item["context"]
     detail = {"本文": ctx, "メンバー": [ln for ln in ctx if re.match(MEMBER_LINE_RE, ln)]}
@@ -313,6 +318,9 @@ def post_item_to_row(item):
     times = find_times([ln for ln in ctx if "OPEN" in ln and "START" in ln][:1])
     venue = find_venue(detail)
     title = text
+    area = AREA_VENUE_RE.match(text) if item.get("post_title") else None
+    if area and not venue:
+        venue, title = area.group(1).strip(), item["post_title"]
     at = re.split(r"[@＠]", text, maxsplit=1)
     if len(at) == 2 and not venue:
         venue = at[1].strip()
