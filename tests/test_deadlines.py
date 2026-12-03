@@ -61,6 +61,17 @@ class ExtractKindsTest(unittest.TestCase):
     def test_payment_deadline(self):
         self.assertEqual(extract("＜支払期日＞11月27日(金)"), [("2026-11-27", "", "入金締切", "支払期日")])
 
+    def test_payment_date_before_words(self):
+        """「★12月6日(日)23:59までに…決済処理を行ってください」（年末大感謝祭 2026）。日時が言葉より前にある。"""
+        self.assertEqual(extract("★2026年12月6日(日)23:59までに支払方法で『クレジットカード』もしくは『paypay』を選択して"
+                                 "決済処理を行ってください。なお、決済手続きを行っていない場合、ご注文が全てキャンセルとなります。"),
+                         [("2026-12-06", "23:59", "入金締切", "決済処理を行")])
+        # 「…以降、決済処理が可能」や、日時のない説明の行は入金締切にしない（次の行の日時も読まない）
+        self.assertEqual(extract("★2026年12月4日(金)15:00以降、決済処理が可能になった旨のメールが届きます。",
+                                 "マイページの「購入履歴」から決済処理を行ってください。",
+                                 "★2026年12月6日(日)23:59までに決済処理を行ってください。"),
+                         [("2026-12-06", "23:59", "入金締切", "決済処理を行")])
+
     def test_general_sale(self):
         self.assertEqual(extract("[チケット一般発売] 2026年12月5日(土)10:00〜"),
                          [("2026-12-05", "10:00", "一般発売", "チケット一般発売")])
@@ -87,6 +98,15 @@ class ExtractRulesTest(unittest.TestCase):
     def test_unrelated_heading_is_not_used(self):
         rows = extract("【その他ご注意】", "＜受付期間＞11/13(金)17:00〜11/23(月)23:59")
         self.assertEqual({detail for _, _, _, detail in rows}, {"受付期間"})
+
+    def test_round_is_used_when_heading_is_in_title(self):
+        """見出し（「★『個別TikTok撮影会』」）が予定名の一部なら、どの回の受付かで区別する（2 つの撮影会の受付が同じ日時）。"""
+        title = "「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』開催決定！"
+        rows = extract("★『個別TikTok撮影会』", "◆1回目受付", "2026年12月1日(火)17:00~12月2日(水)14:00",
+                       "◆2回目受付", "2026年12月2日(水)17:00~12月3日(木)14:00", title=title)
+        self.assertEqual([r[3] for r in rows], ["1回目受付", "1回目受付", "2回目受付", "2回目受付"])
+        rows = extract("【FC先行】", "◆1回目受付", "2026年12月1日(火)17:00~12月2日(水)14:00", title=title)
+        self.assertEqual([r[3] for r in rows], ["FC先行", "FC先行"])  # 予定名にない見出しは残す
 
     def test_shop_hours_and_same_day_sale_are_skipped(self):
         self.assertEqual(extract("店舗受付時間：11/14(土)10:00〜20:00", "当日販売期間：11/20(金)10:00〜"), [])
@@ -170,6 +190,8 @@ class LabelTest(unittest.TestCase):
         self.assertEqual(self.label("受付締切", "オフィシャル先行受付"), ("オフィシャル先行受付の締切", "23:59まで"))
         self.assertEqual(self.label("入金締切", "当落・入金期間", "21:00"), ("入金締切", "21:00まで"))
         self.assertEqual(self.label("受付開始", "販売期間", "10:00"), ("販売開始", "10:00〜"))
+        self.assertEqual(self.label("受付開始", "2回目受付", "17:00"), ("2回目受付の開始", "17:00〜"))
+        self.assertEqual(self.label("入金締切", "決済処理を行"), ("入金締切", "23:59まで"))
 
     def test_deadline_time_from_note(self):
         _, text = self.label("受付締切", "受付期間", time="", note="2026年11月10日(火) 20:00~2026年11月20日(金) 各部開始10分後まで")
@@ -179,6 +201,13 @@ class LabelTest(unittest.TestCase):
         self.assertEqual(fs.deadline_event("11/20 ニューアルバム『A World in Our Colors』発売記念オンラインサイン会"),
                          "11/20 発売記念オンラインサイン会")
         self.assertEqual(fs.deadline_event("ミニライブ at 東京都内某所"), "ミニライブ（東京都内某所）")
+        # 先頭の「…」は外して中身を残す（閉じかっこだけが残らないように）
+        self.assertEqual(fs.deadline_event("「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』"),
+                         "年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』")
+        self.assertEqual(fs.deadline_event("「高嶺のなでしこ Live Tour -Bouquet of 9 Flowers-」開催記念『個別2ショット撮影会』"),
+                         "Live Tour -Bouquet of 9 Flowers- 開催記念『個別2ショット撮影会』")
+        self.assertEqual(fs.deadline_event("「高嶺のなでしこ 年末大感謝祭 2025」『個別2ショット撮影会』"), "年末大感謝祭 2025『個別2ショット撮影会』")
+        self.assertEqual(fs.deadline_event("「花は誓いを忘れない」LINE MUSICキャンペーン開催!"), "「花は誓いを忘れない」LINE MUSICキャンペーン開催!")
 
 
 if __name__ == "__main__":

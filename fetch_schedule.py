@@ -1554,6 +1554,8 @@ def write_csv(rows, path):
 
 # ---- 申込・締切（お知らせ記事の「受付期間」などの見出しから読み取る） ----
 
+# 「★12月6日(日)23:59までに…決済処理を行ってください」の言葉。日時は言葉より前の「…までに」から読む（次の行は読まない）
+PAYMENT_ACTION = r"決済(?:処理|手続き)?を(?:行|完了|お済ませ)|お支払い(?:手続き)?を(?:行|完了|お済ませ)"
 # (見出しの正規表現, 期間の開始の種別, 期間の終了の種別)。日時が 1 つだけなら開始の種別を使う。
 DEADLINE_LABELS = [
     (r"\d回目受付|(?:受付|応募|抽選予約販売|先着販売|販売)期間", "受付開始", "受付締切"),
@@ -1561,6 +1563,7 @@ DEADLINE_LABELS = [
     (r"当落・?入金期間|抽選結果確認/入金期間", "当落発表", "入金締切"),
     (r"抽選結果(?:発表)?|当選連絡", "当落発表", None),
     (r"当選分お支払い?期限|支払期日|支払締め?切り?", "入金締切", None),
+    (PAYMENT_ACTION, "入金締切", None),
     (r"チケット一般発売", "一般発売", None),
     (r"販売開始", "受付開始", None),
 ]
@@ -1570,6 +1573,10 @@ DEADLINE_DT_RE = re.compile(
     r"(?:(\d{1,2})(?:[:：]\s?(\d{2})|時(?:(\d{2})分)?))?"
 )
 DEADLINE_KINDS = ["受付開始", "受付締切", "当落発表", "入金締切", "一般発売"]
+# 日時が言葉より前にある支払いの締切（「12月6日(日)23:59までに支払方法で…決済処理を行って」）。言葉より前の「…までに」を読む
+PAYMENT_BEFORE_RE = re.compile(r"までに[^。]{0,40}$")
+# 「◆1回目受付」のような回の見出し。見出し（「★『個別TikTok撮影会』」）が予定名の一部なら、回の方で区別する
+ROUND_RE = re.compile(r"\d+(?:回目|次)受付")
 # 見出しに使える短い行（【…】・■…・「バーチャル銀行振込」のような支払方法名）
 HEADING_RE = re.compile(r"^(?:【([^】]{2,30})】|[■◆★✿]+\s*([^■◆✿。]{2,30}?)\s*[■◆✿]*|([^\s。、:：()（）]{2,15}))$")
 # 受付の区分を表す見出しだけを使う（「〇その他ご注意」「指定席」のような見出しは使わない）
@@ -1628,10 +1635,12 @@ def extract_deadlines(post, skipped=None):
         # 店舗の電話受付時間や会場での当日販売は対象外
         if not m or re.search(r"受付時間|当日|会場", line):
             continue
-        _, first_kind, last_kind = DEADLINE_LABELS[m.lastindex - 1]
+        pattern, first_kind, last_kind = DEADLINE_LABELS[m.lastindex - 1]
         text = line[m.end():]
+        if pattern == PAYMENT_ACTION:
+            text = line[:m.start()] if PAYMENT_BEFORE_RE.search(line[:m.start()]) else ""
         dates = find_deadline_dates(text, published)
-        if not dates and i + 1 < len(lines):
+        if not dates and i + 1 < len(lines) and pattern != PAYMENT_ACTION:
             text = lines[i + 1]
             dates = find_deadline_dates(text, published)
         if not dates:
@@ -1640,10 +1649,13 @@ def extract_deadlines(post, skipped=None):
         if m.group(0) == "販売開始" and not re.search(r"LINE|オンライン|WEB|Web|web|ストア|サイト", text):
             continue
         heading = find_heading(lines, i, published)
-        if PAYMENT_RE.search(heading):
+        if PAYMENT_RE.search(heading) and pattern != PAYMENT_ACTION:
             continue
         detail = heading or m.group(0)
-        note = re.sub(r"^[\s:：>＞】\]]+", "", text).strip()
+        if ROUND_RE.fullmatch(m.group(0)) and (not heading or normalize(heading) in normalize(event)):
+            # 見出しが予定名の一部（2 つの撮影会の受付が同じ日時）なら、どの回の受付かで区別する
+            detail = m.group(0)
+        note = re.sub(r"^[\s:：>＞】\]★◆■]+", "", text).strip()
         pairs = [(dates[0], first_kind)]
         if last_kind and len(dates) > 1:
             pairs.append((dates[-1], last_kind))
@@ -1826,9 +1838,14 @@ def write_deadline_warnings(warnings, path=WARNINGS_PATH):
 def deadline_event(event):
     """「11/20 ニューアルバム『…』発売記念オンラインサイン会」→「11/20 発売記念オンラインサイン会」。
     アルバム名などの共通部分だけを外し、何のイベントか分かる部分と会場は残す。"""
+    # グループ名で始まる先頭の「…」は外して中身を残す（「「高嶺のなでしこ」年末大感謝祭」「「高嶺のなでしこ Live Tour -…-」開催記念」）。
+    # 曲名など（「「花は誓いを忘れない」LINE MUSICキャンペーン」）のかっこは残す
+    event = re.sub(r"^(\d{1,2}/\d{1,2}\s*)?「(高嶺のなでしこ[^「」]*)」\s*(?!『)", r"\1\2 ", event)
+    event = re.sub(r"^(\d{1,2}/\d{1,2}\s*)?「(高嶺のなでしこ[^「」]*)」\s*", r"\1\2", event)
     text = re.sub(r"^(\d{1,2}/\d{1,2})?\s*(高嶺のなでしこ\s*)?(ニューアルバム\s*)?(『[^』]*』\s*)?", r"\1 ", event).strip()
     text = re.sub(r"\s+at\s+(.+)$", r"（\1）", text)  # 「… at 東京都内某所」→「…（東京都内某所）」
-    return text.strip("「」") or event
+    wrapped = re.fullmatch(r"「([^「」]*)」", text)  # 全体を囲むかっこだけ外す
+    return (wrapped.group(1) if wrapped else text) or event
 
 
 def deadline_label(row):
@@ -1841,7 +1858,7 @@ def deadline_label(row):
         return "先着販売の開始" if start else "先着販売の締切"
     if "抽選" in detail:
         return "抽選の受付開始" if start else "抽選の締切"
-    if "先行" in detail:
+    if "先行" in detail or ROUND_RE.fullmatch(detail):
         return f"{detail}の{'開始' if start else '締切'}"
     if "応募" in detail:
         return "応募の開始" if start else "応募の締切"
