@@ -14,26 +14,25 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5035b79d86218381@takaneko-data-mine
-DTSTAMP:20261203T111112Z
+DTSTAMP:20261203T142817Z
 DTSTART;TZID=Asia/Tokyo:20261205T133000
 DTEND;TZID=Asia/Tokyo:20261205T153000
 SUMMARY:TP Links vol.1
 LOCATION:KANDA SQUARE HALL
-DESCRIPTION:時間: OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30\
- n出演: グループ（全員）\nカテゴリ: ライブ／イベント\
- n情報元: https://takanenonadeshiko.jp/events/event/tp-links-vol-1/\n\n
- 【参加メモ】\n📍 会場: KANDA SQUARE HALL\n🕙 当日の流れ: 
- 2026年12月5日（土）OPEN 13:00／START 13:30\n🎫 参加方法・当
- 日券: ローソンチケット、イープラスで購入\n📣 公式 X
-  の最新情報: 高嶺のなでしこ出演 18:30〜19:00（12/3 20:03 
- の投稿）／14:30〜14:40 トークタイム①、19:00〜19:10 フィ
- ナーレ（12/3 20:03 の投稿）／19:20〜終演後物販。特典会
- ／ブースは19:20〜20:20、C（12/3 20:03 の投稿）／前売券7\,5
- 00円、一般券2\,500円、女性専用エリア1\,500円（各D代別
- ）（12/3 20:03 の投稿）\n🔗 公式 X: 12/3 20:03・出演時間 ht
- tps://x.com/takanenofficial/status/2128445062061428747\n🤖 公式の案
- 内と公式 X の投稿を AI が要約したものです。必ず情報
- 元で確認してください。
+DESCRIPTION:時間: OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30
+ 、18:30〜19:00\n出演: グループ（全員）\nカテゴリ: ライ
+ ブ／イベント\n情報元: https://takanenonadeshiko.jp/events/event/t
+ p-links-vol-1/\n\n【参加メモ】\n📍 会場: KANDA SQUARE HALL\n🕙
+  当日の流れ: 2026年12月5日（土）OPEN 13:00／START 13:30\n🎫 
+ 参加方法・当日券: ローソンチケット、イープラスで購
+ 入\n📣 公式 X の最新情報: 14:30〜14:40 トークタイム①（
+ 12/3 20:03 の投稿）／19:00〜19:10 フィナーレ（12/3 20:03 の
+ 投稿）／19:20〜 終演後物販（12/3 20:03 の投稿）／前売券
+ 7\,500円、一般券2\,500円、女性専用エリア1\,500円（各D代
+ 別）（12/3 20:03 の投稿）\n🔗 公式 X: 12/3 20:03・出演時間
+  https://x.com/takanenofficial/status/2128445062061428747\n🤖 公式の
+ 案内と公式 X の投稿を AI が要約したものです。必ず情
+ 報元で確認してください。
 URL:https://takanenonadeshiko.jp/events/event/tp-links-vol-1/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

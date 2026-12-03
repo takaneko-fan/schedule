@@ -14,12 +14,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3d98738e8bca1c4e@takaneko-data-mine
-DTSTAMP:20261203T090114Z
+DTSTAMP:20261203T142817Z
 DTSTART;TZID=Asia/Tokyo:20261226T110000
 DTEND;TZID=Asia/Tokyo:20261226T182000
 SUMMARY:「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショ
- ット撮影会』・『個別TikTok撮影会』：東京：TOC有明Conve
- ntion Hall WESTホール
+ ット撮影会』・『個別TikTok撮影会』
 LOCATION:TOC有明Convention Hall WESTホール
 DESCRIPTION:時間: 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6
  部 17:20~18:20 (受付終了：~18:00)\n出演: グループ（全員）\
