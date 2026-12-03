@@ -14,22 +14,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f5b90bb17c42ca47@takaneko-data-mine
-DTSTAMP:20261117T201612Z
+DTSTAMP:20261203T133156Z
 DTSTART;TZID=Asia/Tokyo:20261210T121500
 DTEND;TZID=Asia/Tokyo:20261210T141500
 SUMMARY:ッスッゴイライブ-8th Anniversary SP-
 LOCATION:Shibuya LOVEZ
-DESCRIPTION:時間: OPEN 11:30 / START 12:15\n出演: グループ（全員
- ）\nカテゴリ: ライブ／イベント\n情報元: https://takanenona
- deshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%8
- 3%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/\n\n【参加メモ】\n📍 会
- 場: Shibuya LOVEZ\n🕙 当日の流れ: 2026年12月10日（木）OPEN 1
- 1:30／START 12:15\n📣 公式 X の最新情報: チケット受付：11
- 月9日21:00〜12月9日23:59（11/8 の投稿）／チケット料金：
- 前方8\,000円、前売3\,500円、当日4\,500円（各1D別）（11/8 
- の投稿）\n🔗 公式 X: 11/8 https://x.com/takanenofficial/status/211
- 9404568174104839\n🤖 公式の案内と公式 X の投稿を AI が要
- 約したものです。必ず情報元で確認してください。
+DESCRIPTION:時間: OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45\
+ n出演: グループ（全員）\nカテゴリ: ライブ／イベント\
+ n情報元: https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e
+ 3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/\n
+ \n【参加メモ】\n📍 会場: Shibuya LOVEZ\n🕙 当日の流れ: 20
+ 26年12月10日（木）OPEN 11:15（12/3 の公式 X で変更）／START
+  12:15\n📣 公式 X の最新情報: 終演後物販は21:00〜22:15（1
+ 2/3 の投稿）／チケット受付は12月9日(水)23:59まで（12/3 
+ の投稿）／前売券3\,500円、前方券8\,000円。当日は各券
+ 種＋1\,000円、別途1ドリンク代（12/3 の投稿）\n🔗 公式 
+ X: 12/3・出演時間 https://x.com/takanenofficial/status/21284818868551
+ 02739\n🤖 公式の案内と公式 X の投稿を AI が要約したも
+ のです。必ず情報元で確認してください。
 URL:https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e
  3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/
 STATUS:CONFIRMED
