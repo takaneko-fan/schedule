@@ -340,7 +340,7 @@ function parseCSV(text) {
 function timeLabel(r) {
   const label = eventTimeLabel(r);
   if (!r.perform) return label;
-  const perform = `🎤 出演 ${r.perform.replace("-", "〜")}`;
+  const perform = `🎤 出演 ${r.perform.replaceAll("-", "〜")}`;
   return label ? `${label} ／ ${perform}` : perform;
 }
 
@@ -568,7 +568,7 @@ function deadlinesHTML(r, today) {
 
 // 出演時間。根拠の投稿があればリンクにする（参加メモの「🔗 公式 X」の「出演時間 …」）
 function performHTML(r) {
-  const text = `🎤 出演 ${esc(r.perform.replace("-", "〜"))}`;
+  const text = `🎤 出演 ${esc(r.perform.replaceAll("-", "〜"))}`;
   const links = memoLinks(r.memo);
   const url = Object.entries(links).find(([k]) => k.startsWith("出演時間"))?.[1];
   return url ? `<a class="perform" href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<b class="perform">${text}</b>`;

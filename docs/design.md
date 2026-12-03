@@ -361,7 +361,7 @@ AI には JSON スキーマで次の 10 項目を返させます（`MEMO_FIELDS`
 | 表示（`members_label`） | `add_media` が `image` の予定の category に `IMAGE_CATEGORY`（画像読み取り）を足す。`members_label` は、グループ（全員）で画像読み取りの予定を `IMAGE_MEMBERS_LABEL`（メンバー未記載）にする（md の出演列・カレンダーのメモ欄・通知の `member_names`・Web 版）。メンバー別の一覧・カレンダーにはグループの予定として出る |
 | 保存 | `save_x_texts` が `x_texts.json` の投稿に `image`（`perform`・`notes`）を足す。読み直した投稿でも前の `image` は残す |
 | 📣 への利用 | `x_related_posts` が、本文に日付がなくても画像の出演時間の日付で結び付け、本文の後に「［画像から読み取り］」と `notes` を付けて渡す |
-| 出演時間（`add_perform`） | これからの予定（`perform_target`）ごとに、投稿の古い順に、画像の出演時間（その日で開始・終了がそろい、1 通りだけ。投稿が予定名・会場を含むか、その日の対象の予定が 1 件だけ）か、本文の `PERFORM_TEXT_RE`（`perform_from_text`。違う時間が 2 つ以上なら読まない。結び付けは `x_related_posts`）を見て、新しいものを採る。結果を `perform.json` に保存し、投稿の記録がない環境ではそれを使う。`add_memos` より前に、`--no-memo` でも動かす |
+| 出演時間（`add_perform`） | これからの予定（`perform_target`）ごとに、投稿の古い順に、画像の出演時間（その日で開始・終了がそろったもの全部。投稿が予定名・会場を含むか、その日の対象の予定が 1 件だけ）か、本文の `PERFORM_TEXT_RE`（`perform_from_text`。続く行の時間だけの行（`PERFORM_MORE_RE`）を 2 回目以降の出演とする。`PERFORM_TEXT_RE` の当たりが 2 つ以上で時間が違えば読まない。結び付けは `x_related_posts`）を見て、新しいものを採る。同じ投稿で両方から読めたら、出演の回数が多い方（同じなら画像）。2 回以上の出演は `join_slots` で早い順に `PERFORM_SEP`（「、」）で並べる（表示は「-」を全部「〜」にする。Web 版は `replaceAll`）。結果を `perform.json` に保存し、投稿の記録がない環境ではそれを使う。`add_memos` より前に、`--no-memo` でも動かす |
 | 出力 | `time_label` がイベントの時間（`event_time_label`）の後に「 ／ 🎤 出演 19:50〜20:15」を付ける（md・カレンダーのメモ欄・通知）。Web 版の `timeLabel` も同じ規則で、表示では出演を強調する。CSV は最後の `perform` 列（`restval=""`）。ICS の時刻は変えない |
 | 通知 | `notify.classify` が `perform` の決定・変更を「出演時間決定」「出演時間変更」にする（列のない古い CSV は空とみなす） |
 

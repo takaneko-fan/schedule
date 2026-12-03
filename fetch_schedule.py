@@ -3055,11 +3055,31 @@ def x_names_row(row, flat, name=None, venue=None):
 
 # 本文の「#高嶺のなでしこ 出演 19:50〜20:15」「🎤19:55~20:25」
 PERFORM_TEXT_RE = re.compile(r"(?:高嶺のなでしこ|🎤)[^\n\d]{0,12}?(\d{1,2})[:：](\d{2})\s*[〜~～\-－]\s*(\d{1,2})[:：](\d{2})")
+# 「🎤14:20~14:30」の次の行に時間だけが続く 2 回目以降の出演（「🎤14:20~14:30\n　18:30~19:00」）
+PERFORM_MORE_RE = re.compile(r"\n[ \t]*(\d{1,2})[:：](\d{2})\s*[〜~～\-－]\s*(\d{1,2})[:：](\d{2})[ \t]*(?=\n|$)")
+PERFORM_SEP = "、"  # 出演が 2 回以上あるときの区切り（「14:20-14:30、18:30-19:00」）
+
+
+def join_slots(slots):
+    """出演時間（「14:20-14:30」）を早い順に並べて 1 つの値にする。"""
+    def minutes(slot):
+        h, m = slot.split("-")[0].split(":")
+        return int(h) * 60 + int(m)
+    return PERFORM_SEP.join(sorted(set(slots), key=minutes))
 
 
 def perform_from_text(text):
-    """本文から高嶺のなでしこの出演時間を読む。違う時間が 2 つ以上あれば（複数日・複数ステージ）読まない。"""
-    found = {f"{int(a)}:{b}-{int(c)}:{d}" for a, b, c, d in PERFORM_TEXT_RE.findall(unicodedata.normalize("NFKC", text))}
+    """本文から高嶺のなでしこの出演時間を読む。「🎤」の行の次の行に時間だけが続けば、同じ日の 2 回目以降の出演とする。
+    「🎤」の行が 2 つ以上あって時間が違えば（複数日・複数ステージ）読まない。"""
+    text = unicodedata.normalize("NFKC", text)
+    found = set()
+    for m in PERFORM_TEXT_RE.finditer(text):
+        slots = [m.groups()]
+        pos = text.find("\n", m.end())
+        while pos >= 0 and (more := PERFORM_MORE_RE.match(text, pos)):
+            slots.append(more.groups())
+            pos = more.end()
+        found.add(join_slots(f"{int(a)}:{b}-{int(c)}:{d}" for a, b, c, d in slots))
     return found.pop() if len(found) == 1 else ""
 
 
@@ -3068,7 +3088,7 @@ def perform_target(row):
 
 
 def add_perform(rows, today, path="perform.json", judged=None):
-    """これからの予定に、高嶺のなでしこの出演時間（row["perform"]、例「19:50-20:15」）を付ける。
+    """これからの予定に、高嶺のなでしこの出演時間（row["perform"]、例「19:50-20:15」、2 回以上なら「14:20-14:30、18:30-19:00」）を付ける。
     材料は公式 X の投稿の本文と、告知画像から読み取った出演時間（新しい投稿を優先）。
     投稿の記録がない環境（手元など）では、前回の結果（perform.json）を使う。"""
     try:
@@ -3095,10 +3115,12 @@ def add_perform(rows, today, path="perform.json", judged=None):
                 else:
                     named = x_names_row(r, flat) or len(same_day) == 1 and not any(x_names_row(x, flat) for x in rows
                                                                                   if x is not r and x["date"] == r["date"])
-                if image and named and len(set(image)) == 1:
-                    entry = {"perform": image[0], "posted": v["posted"], "url": f"https://x.com/takanenofficial/status/{pid}"}
-                elif any(post[1] == pid for post in x_related_posts(r, {pid: v}, judged)) and perform_from_text(v["text"]):
-                    entry = {"perform": perform_from_text(v["text"]), "posted": v["posted"],
+                # 画像と本文の両方から読めたら、出演の回数が多い方を使う（画像の 2 回の読み取りで 1 回分を読み落とすことがあるため）
+                found = [join_slots(image)] if image and named else []
+                if any(post[1] == pid for post in x_related_posts(r, {pid: v}, judged)) and perform_from_text(v["text"]):
+                    found.append(perform_from_text(v["text"]))
+                if found:
+                    entry = {"perform": max(found, key=lambda s: s.count(PERFORM_SEP)), "posted": v["posted"],
                              "url": f"https://x.com/takanenofficial/status/{pid}"}
         if entry:
             kept[cid] = entry
