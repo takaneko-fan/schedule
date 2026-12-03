@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-03T18:30",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2026-12-03",
+    "title": "TAKANEKO TUBE",
+    "change": "21:00",
+    "uid": "3bfaee2c1ae6d3d2",
+    "source": "https://x.com/takanenofficial/status/2128421488193839569"
+   }
+  ]
+ },
+ {
   "at": "2026-11-28T09:17",
   "items": [
    {
@@ -230,188 +244,6 @@
      "event": "12/20 YORU-FES vol.12",
      "url": "https://x.com/takanenofficial/status/2125771526616039804"
     }
-   }
-  ]
- },
- {
-  "at": "2026-11-25T21:18",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演決定",
-    "date": "2026-12-16",
-    "title": "イベント✿涼海・松本・城月・東山",
-    "change": "城月・涼海・東山・松本",
-    "uid": "7fd904f5ed4f850d",
-    "source": "https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/"
-   },
-   {
-    "level": "decided",
-    "kind": "出演決定",
-    "date": "2026-12-17",
-    "title": "イベント✿日向端・籾山・橋本・葉月",
-    "change": "橋本・葉月・日向端・籾山",
-    "uid": "1bac2ea99a8f6703",
-    "source": "https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/"
-   },
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-25",
-    "title": "SPACE MAKE✿城月・涼海・葉月",
-    "change": "①18:00-18:30 ／ … ／ ⑥21:00-21:30",
-    "uid": "4f91e77924fa5878",
-    "source": "https://takanenonadeshiko.jp/events/event/space-make%e2%9c%bf%e5%9f%8e%e6%9c%88%e3%83%bb%e6%b6%bc%e6%b5%b7%e3%83%bb%e8%91%89%e6%9c%88/"
-   },
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-26",
-    "title": "SPACE MAKE✿橋本・東山・日向端・松本・籾山",
-    "change": "①18:00-18:30 ／ … ／ ⑥21:00-21:30",
-    "uid": "b0d12c692880bcdf",
-    "source": "https://takanenonadeshiko.jp/events/event/space-make%e2%9c%bf%e6%a9%8b%e6%9c%ac%e3%83%bb%e6%9d%b1%e5%b1%b1%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af%e3%83%bb%e6%9d%be%e6%9c%ac%e3%83%bb%e7%b1%be%e5%b1%b1/"
-   }
-  ]
- },
- {
-  "at": "2026-11-25T16:17",
-  "items": [
-   {
-    "level": "important",
-    "kind": "時刻変更",
-    "date": "2026-11-25",
-    "title": "キャッチ！（e-radio）",
-    "change": "17:00〜17:55 → 14:00〜18:00",
-    "uid": "9db2209a0bfd01d9",
-    "source": "https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/"
-   }
-  ]
- },
- {
-  "at": "2026-11-25T14:30",
-  "items": [
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-03",
-    "title": "Ray 2月号",
-    "change": "受付締切（グッズ受注販売） 12/3(木) 23:59まで",
-    "source": "https://x.com/takanenofficial/status/2125461982761328890",
-    "deadline": {
-     "date": "2026-12-03",
-     "time": "23:59",
-     "kind": "受付締切",
-     "event": "Ray 2月号",
-     "url": "https://x.com/takanenofficial/status/2125461982761328890"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-11-25T09:17",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演決定",
-    "date": "2026-11-25",
-    "title": "HIT STREET（FM大阪）",
-    "change": "涼海・籾山",
-    "uid": "7d63deac12327123",
-    "source": "https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/"
-   },
-   {
-    "level": "decided",
-    "kind": "出演決定",
-    "date": "2026-11-26",
-    "title": "HIT STREET（FM大阪）",
-    "change": "涼海・籾山",
-    "uid": "d6521d4f46eb359a",
-    "source": "https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/"
-   },
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-25",
-    "title": "キャッチ！（e-radio）",
-    "change": "17:00〜17:55",
-    "uid": "9db2209a0bfd01d9",
-    "source": "https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/"
-   },
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-30",
-    "title": "ヒダミノ（岐阜放送）",
-    "change": "18:00〜18:25",
-    "uid": "0fba5755446a71b0",
-    "source": "https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/"
-   }
-  ]
- },
- {
-  "at": "2026-11-21T15:20",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "時刻決定",
-    "date": "2026-11-21",
-    "title": "ステラタウン大宮",
-    "change": "1部：12:45〜グループ握手会、グループ握手会終了し次第ミニライブ開催",
-    "uid": "ea2bb8a58d9224e6"
-   }
-  ]
- },
- {
-  "at": "2026-11-21T12:22",
-  "items": [
-   {
-    "level": "important",
-    "kind": "時刻変更",
-    "date": "2026-11-21",
-    "title": "ステラタウン大宮",
-    "change": "1部 12:00 START（優先エリア入場11:40） ／ 2部 15:30… → 1部：12:45〜グループ握手会、グループ握手会終了し次第ミニライブ開催",
-    "uid": "ea2bb8a58d9224e6"
-   }
-  ]
- },
- {
-  "at": "2026-11-21T02:25",
-  "items": [
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-11-30",
-    "title": "オシグラフ vol.5",
-    "change": "抽選の締切 11/30(月)",
-    "deadline": {
-     "date": "2026-11-30",
-     "time": "",
-     "kind": "受付締切",
-     "event": "オシグラフ vol.5",
-     "url": "https://x.com/takanenofficial/status/2120358355700977981"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-11-21T00:17",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-25",
-    "title": "メンバーとオンライン個別お話し会",
-    "change": "①18:00-18:30 ／ … ／ ⑥21:00-21:30",
-    "uid": "27e802f36047acb3"
-   },
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-26",
-    "title": "メンバーとオンライン個別お話し会",
-    "change": "①18:00-18:30 ／ … ／ ⑥21:00-21:30",
-    "uid": "ca7713122d0923c1"
    }
   ]
  }
