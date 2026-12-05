@@ -1,7 +1,7 @@
 # 高嶺のなでしこ 申込・締切一覧
 
 - 取得元: https://takanenonadeshiko.jp/news/ （お知らせ記事の「受付期間」「抽選結果」などの記載）、公式X @takanenofficial （記事にない受付・販売の告知。AI で読み取り）
-- 件数: 307 件（うち済 304 件）
+- 件数: 306 件（うち済 303 件）
 
 お知らせ記事と公式 X の告知から自動で読み取ったものです。読み取りの誤りや記事に書かれていない受付（FC サイト・プレイガイドのみの告知など）もあるので、申し込む前に必ず情報元の記事・受付ページを確認してください。
 
@@ -25,7 +25,6 @@
 | ✅ | 2025-12-21(日) | 各部開始10分後まで | 先着販売の締切 | [1st ALBUM「見上げるたびに、恋をする。」発売記念オンラインお話し会【12月21日(日)】](https://takanenonadeshiko.jp/miagerutabinikoiwosuru-1221-talk/) | 2025年12月17日(水) 14:00~2025年12月21日(日) 各部開始10分後まで |
 | ✅ | 2025-12-21(日) | 各部開始10分後まで | 先着販売の締切 | [1st ALBUM「見上げるたびに、恋をする。」発売記念オンラインサイン会【12月21日(日)】](https://takanenonadeshiko.jp/miagerutabinikoiwosuru-1221-sign/) | 2025年12月20日(土) 21:00~2025年12月21日(日) 各部開始10分後まで |
 | ✅ | 2025-12-31(水) | 23:59まで | 応募の締切 | [ダウンロードキャンペーン](https://takanenonadeshiko.jp/miagerutabinikoiwosuru-download-cp/) | 12月17日(水)0:00〜12月31日(水)23:59 |
-| ✅ | 2026-01-10(土) | 23:59まで | 応募の締切 | [「花は誓いを忘れない」LINE MUSICキャンペーン開催!](https://takanenonadeshiko.jp/hanawatikaiwowasurenai-linemusic-campaign/) | 2026年1月10日(土)23:59まで |
 | ✅ | 2026-01-19(月) | 17:00〜 | 1回目受付の開始 | [Live Tour -Bouquet of 9 Flowers- 開催記念『個別2ショット撮影会』・『個別TikTok撮影会』・『個別サイン会』キャラアニ・チャンス予約販売のご案内](https://takanenonadeshiko.jp/%e3%80%8c%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-live-tour-bouquet-of-9-flowers-%e3%80%8d%e9%96%8b%e5%82%ac%e8%a8%98%e5%bf%b5-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7/) | 2026年1月19日(月)17:00~1月20日(火)14:00 |
 | ✅ | 2026-01-20(火) | 14:00まで | 1回目受付の締切 | [Live Tour -Bouquet of 9 Flowers- 開催記念『個別2ショット撮影会』・『個別TikTok撮影会』・『個別サイン会』キャラアニ・チャンス予約販売のご案内](https://takanenonadeshiko.jp/%e3%80%8c%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-live-tour-bouquet-of-9-flowers-%e3%80%8d%e9%96%8b%e5%82%ac%e8%a8%98%e5%bf%b5-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7/) | 2026年1月19日(月)17:00~1月20日(火)14:00 |
 | ✅ | 2026-01-20(火) | 15:00 | 当落発表 | [Live Tour -Bouquet of 9 Flowers- 開催記念『個別2ショット撮影会』・『個別TikTok撮影会』・『個別サイン会』キャラアニ・チャンス予約販売のご案内](https://takanenonadeshiko.jp/%e3%80%8c%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-live-tour-bouquet-of-9-flowers-%e3%80%8d%e9%96%8b%e5%82%ac%e8%a8%98%e5%bf%b5-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7/) | 1月20日(火) 15:00以降 ご登録のメールにご案内。 |
