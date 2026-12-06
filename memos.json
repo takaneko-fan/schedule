@@ -253,5 +253,25 @@
     "url": "https://x.com/takanenofficial/status/2128413944150987135"
    }
   ]
+ },
+ "2027-01-16|https://x.com/takanenofficial/status/2129503613076791655": {
+  "generated": "2026-12-06",
+  "hash": "",
+  "memo": {},
+  "model": "gpt-5.6-luna",
+  "x_changes": [],
+  "x_hash": "e31c1d0ae78087abf8fed2445a2af64474042bcb",
+  "x_items": [
+   "前方エリア11,000円、一般5,000円（別途ドリンク代）（12/6 の投稿）",
+   "My-th抽選（前方・一般）は12月13日(日)23:59まで（12/6 の投稿）",
+   "一般発売は12月15日(火)21:00から公演前日23:59まで（12/6 の投稿）",
+   "My-th限定販売・優先入場あり（12/6 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/6",
+    "url": "https://x.com/takanenofficial/status/2129503613076791655"
+   }
+  ]
  }
 }

@@ -1,5 +1,49 @@
 [
  {
+  "at": "2026-12-06T18:11",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-01-16",
+    "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
+    "change": "OPEN 10:30 / START 11:00 ・ GORILLA HALL",
+    "uid": "390793e31e7fe0a4",
+    "source": "https://x.com/takanenofficial/status/2129503613076791655"
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-13",
+    "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
+    "change": "抽選の締切 12/13(日) 23:59まで",
+    "source": "https://x.com/takanenofficial/status/2129503613076791655",
+    "deadline": {
+     "date": "2026-12-13",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "1/16 My-thフェス -アイドル花火- SATELLITE vol.1",
+     "url": "https://x.com/takanenofficial/status/2129503613076791655"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-15",
+    "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
+    "change": "一般発売 12/15(火) 21:00〜",
+    "source": "https://x.com/takanenofficial/status/2129503613076791655",
+    "deadline": {
+     "date": "2026-12-15",
+     "time": "21:00",
+     "kind": "一般発売",
+     "event": "1/16 My-thフェス -アイドル花火- SATELLITE vol.1",
+     "url": "https://x.com/takanenofficial/status/2129503613076791655"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-03T23:28",
   "items": [
    {
@@ -81,240 +125,6 @@
     "change": "21:00",
     "uid": "3bfaee2c1ae6d3d2",
     "source": "https://x.com/takanenofficial/status/2128421488193839569"
-   }
-  ]
- },
- {
-  "at": "2026-11-28T09:17",
-  "items": [
-   {
-    "level": "important",
-    "kind": "削除",
-    "date": "2026-11-30",
-    "title": "ヒダノノ（岐阜放送）",
-    "change": "一覧から消えました",
-    "uid": "",
-    "source": ""
-   }
-  ]
- },
- {
-  "at": "2026-11-28T00:17",
-  "items": [
-   {
-    "level": "important",
-    "kind": "時刻変更",
-    "date": "2026-12-26",
-    "title": "「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショ…",
-    "change": "1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 1… → 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 1…",
-    "uid": "3d98738e8bca1c4e",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-02",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "当落発表 12/2(水) 15:00",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-02",
-     "time": "15:00",
-     "kind": "当落発表",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-02",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "受付開始（個別TikTok撮影会） 12/2(水) 17:00〜",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-02",
-     "time": "17:00",
-     "kind": "受付開始",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-03",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "受付締切（個別TikTok撮影会） 12/3(木) 14:00まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-03",
-     "time": "14:00",
-     "kind": "受付締切",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-03",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "当落発表 12/3(木) 15:00",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-03",
-     "time": "15:00",
-     "kind": "当落発表",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-03",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "受付開始（個別TikTok撮影会） 12/3(木) 17:00〜",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-03",
-     "time": "17:00",
-     "kind": "受付開始",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-04",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "受付締切（個別TikTok撮影会） 12/4(金) 14:00まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-04",
-     "time": "14:00",
-     "kind": "受付締切",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-04",
-    "title": "高嶺のなでしこ」年末大感謝祭 2026『個別2ショット…",
-    "change": "当落発表 12/4(金) 15:00",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-04",
-     "time": "15:00",
-     "kind": "当落発表",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-11-27T22:42",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "時刻決定",
-    "date": "2026-12-26",
-    "title": "個別2ショット撮影会",
-    "change": "1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 1…",
-    "uid": "3d98738e8bca1c4e",
-    "source": "https://x.com/takanenofficial/status/2126307994317279466"
-   }
-  ]
- },
- {
-  "at": "2026-11-27T22:31",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-26",
-    "title": "個別2ショット撮影会",
-    "change": "1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 1… ・ TOC有明Convention Hall WESTホール",
-    "uid": "3d98738e8bca1c4e",
-    "source": "https://x.com/takanenofficial/status/2126307558872731670"
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-01",
-    "title": "年末大感謝祭 2026 個別2ショット撮影会・個別Ti…",
-    "change": "受付開始（1次受付） 12/1(火) 17:00〜",
-    "source": "https://x.com/takanenofficial/status/2126307558872731670",
-    "deadline": {
-     "date": "2026-12-01",
-     "time": "17:00",
-     "kind": "受付開始",
-     "event": "12/26 年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
-     "url": "https://x.com/takanenofficial/status/2126307558872731670"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-02",
-    "title": "年末大感謝祭 2026 個別2ショット撮影会・個別Ti…",
-    "change": "受付締切（1次受付） 12/2(水) 14:00まで",
-    "source": "https://x.com/takanenofficial/status/2126307558872731670",
-    "deadline": {
-     "date": "2026-12-02",
-     "time": "14:00",
-     "kind": "受付締切",
-     "event": "12/26 年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
-     "url": "https://x.com/takanenofficial/status/2126307558872731670"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-11-26T21:51",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-11-27",
-    "title": "アイドルジェネレーション",
-    "change": "21:00〜22:00",
-    "uid": "56bc19291074c7b8",
-    "source": "https://x.com/takanenofficial/status/2125933841458094118"
-   }
-  ]
- },
- {
-  "at": "2026-11-26T11:00",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-20",
-    "title": "YORU-FES vol.12",
-    "change": "OPEN 11:00 / START 12:00 ・ KT Zepp Yokohama",
-    "uid": "73fa73568d1292df",
-    "source": "https://x.com/takanenofficial/status/2125771526616039804"
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-11-26",
-    "title": "YORU-FES vol.12",
-    "change": "受付開始（チケット受付） 11/26(木) 21:30〜",
-    "source": "https://x.com/takanenofficial/status/2125771526616039804",
-    "deadline": {
-     "date": "2026-11-26",
-     "time": "21:30",
-     "kind": "受付開始",
-     "event": "12/20 YORU-FES vol.12",
-     "url": "https://x.com/takanenofficial/status/2125771526616039804"
-    }
    }
   ]
  }

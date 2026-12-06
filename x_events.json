@@ -146,5 +146,24 @@
   "media": "",
   "ai": true,
   "station": ""
+ },
+ {
+  "date": "2027-01-16",
+  "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
+  "venue": "GORILLA HALL",
+  "open": "10:30",
+  "start": "11:00",
+  "end": "",
+  "time_note": "",
+  "members": "グループ（全員）",
+  "names": [
+   "My-thフェス -アイドル花火- SATELLITE vol.1"
+  ],
+  "url": "https://x.com/takanenofficial/status/2129503613076791655",
+  "post_id": "2129503613076791655",
+  "posted": "2026-12-06T18:10+09:00",
+  "media": "",
+  "ai": false,
+  "station": ""
  }
 ]
