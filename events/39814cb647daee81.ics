@@ -14,15 +14,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:39814cb647daee81@takaneko-data-mine
-DTSTAMP:20261207T103034Z
-DTSTART;TZID=Asia/Tokyo:20261221T200000
-DTEND;TZID=Asia/Tokyo:20261221T220000
-SUMMARY:【配信】【涼海・橋本】宮本佳林のボカロ部 12回
- 目生放送
-DESCRIPTION:時間: 20:00\n出演: 涼海すう、橋本桃呼\nカテゴ
- リ: 公式X / 配信\n情報元: https://x.com/takanenofficial/status/212
- 9886135933694460
-URL:https://x.com/takanenofficial/status/2129886135933694460
+DTSTAMP:20261207T131738Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:【配信】『 宮本佳林のボカロ部 』✿ 涼海・橋本
+DESCRIPTION:出演: 涼海すう、橋本桃呼\nカテゴリ: メディア
+  / 配信\n情報元: https://takanenonadeshiko.jp/events/event/%e3%80%8e-
+ %e5%ae%ae%e6%9c%ac%e4%bd%b3%e6%9e%97%e3%81%ae%e3%83%9c%e3%82%ab%e3%83%ad%e
+ 9%83%a8-1%e3%80%8f%e2%9c%bf-%e6%b6%bc%e6%b5%b7%e3%83%bb%e6%a9%8b%e6%9c%ac/
+URL:https://takanenonadeshiko.jp/events/event/%e3%80%8e-%e5%ae%ae%e6%9c%ac%
+ e4%bd%b3%e6%9e%97%e3%81%ae%e3%83%9c%e3%82%ab%e3%83%ad%e9%83%a8-1%e3%80%8f%
+ e2%9c%bf-%e6%b6%bc%e6%b5%b7%e3%83%bb%e6%a9%8b%e6%9c%ac/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
