@@ -181,7 +181,10 @@
   details.dl li:first-child { border-top: 0; }
   details.dl li.past { color: var(--muted); text-decoration: line-through; }
   details.dl li.next { font-weight: 700; }
-  details.dl .part { margin-right: .5em; padding: 0 .4em; border: 1px solid var(--line); border-radius: 4px; white-space: nowrap; }
+  details.dl .part {
+    margin-right: .5em; padding: 0 .4em; border: 1px solid var(--line); border-radius: 4px;
+    overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone;  /* 長くても画面の幅で折り返す */
+  }
   details.dl a { color: inherit; overflow-wrap: anywhere; }
   details.dl .ai { margin: 4px 0 0; color: var(--muted); font-size: .75rem; }
   @media (max-width: 600px) {
@@ -534,19 +537,40 @@ function deadlinesFor(r) {
   return dlLinks.get(r.uid) || [];
 }
 
-// 1 つの予定に別々のイベント（サイン会とお話し会など）の申込が結び付いているとき、どれの申込かを示す短い名前。
-// 共通の部分（日付やアルバム名など）を除いた残り。イベントが 1 つなら何も出さない
+// 1 つの予定に別々のイベント（サイン会とお話し会など）や別の告知（1 次と 2 次の受付）の申込が結び付いているとき、
+// どれの申込かを示す短い名前。先頭の月日・記号・空白・「のご案内」を除いて比べ、共通の部分を除いた残り。
+// 残りに「2次受付」のような受付の回の言葉があればそれだけにする。書き方が違うだけの同じイベントや、残りのない名前には何も出さない
+const PART_ROUND_RE = /(?:\d+次|最終|追加|一般|先行)(?:受付|抽選|販売)?/;
+const PART_MAX = 20;
+function deadlinePartKey(name) {
+  return name.replace(/^\d{1,2}\/\d{1,2}\s*/, "")
+    .replace(/の(?:ご案内|お知らせ)$/, "").replace(/[『』「」【】・\s]/g, "");
+}
 function deadlineParts(list) {
-  const names = [...new Set(list.map(d => d.event_short || d.event))];
+  const nameOf = d => d.event_short || d.event;
+  const dateOf = d => (nameOf(d).match(/^(\d{1,2}\/\d{1,2})\s/) || [])[1];
+  const dates = new Set(list.map(dateOf).filter(Boolean));
+  const keyOf = d => deadlinePartKey(nameOf(d));
+  const keys = [...new Set(list.map(keyOf))];
   const parts = new Map();
-  if (names.length < 2) return parts;
-  const dated = names.map(n => n.match(/^(\d{1,2}\/\d{1,2}) (.*)$/));
-  const sameDay = dated.every(x => x && x[1] === dated[0][1]);
-  const bodies = sameDay ? dated.map(x => x[2]) : names;
-  let n = 0;
-  while (bodies.every(b => b[n] !== undefined && b[n] === bodies[0][n])) n++;
-  const short = new Map(names.map((name, i) => [name, bodies[i].slice(n).trim() || name]));
-  for (const d of list) parts.set(d, short.get(d.event_short || d.event));
+  if (dates.size >= 2) {  // 開催日の違う申込が結び付いているときは、その月日で区別する
+    for (const d of list) if (dateOf(d)) parts.set(d, `${dateOf(d)} の回`);
+    return parts;
+  }
+  if (keys.length < 2) return parts;
+  const shortest = Math.min(...keys.map(k => k.length));
+  let head = 0, tail = 0;
+  while (head < shortest && keys.every(k => k[head] === keys[0][head])) head++;
+  // 末尾の共通部分は、4 文字以上（「受付のご案内」など）のときだけ除く（「握手会」「特典会」の「会」は残す）
+  while (head + tail < shortest && keys.every(k => k[k.length - 1 - tail] === keys[0][keys[0].length - 1 - tail])) tail++;
+  if (tail < 4) tail = 0;
+  for (const d of list) {
+    const key = keyOf(d);
+    const rest = key.slice(head, key.length - tail);
+    const round = rest.match(PART_ROUND_RE);
+    const part = round ? round[0] : rest.length > PART_MAX ? rest.slice(0, PART_MAX - 1) + "…" : rest;
+    if (part) parts.set(d, part);
+  }
   return parts;
 }
 
