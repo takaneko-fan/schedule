@@ -14,23 +14,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:390793e31e7fe0a4@takaneko-data-mine
-DTSTAMP:20261206T091127Z
+DTSTAMP:20261207T091750Z
 DTSTART;TZID=Asia/Tokyo:20270116T110000
 DTEND;TZID=Asia/Tokyo:20270116T130000
 SUMMARY:My-thフェス -アイドル花火- SATELLITE vol.1
-LOCATION:GORILLA HALL
+LOCATION:GORILLA HALL OSAKA
 DESCRIPTION:時間: OPEN 10:30 / START 11:00\n出演: グループ（全員
- ）\nカテゴリ: 公式X\n情報元: https://x.com/takanenofficial/statu
- s/2129503613076791655\n\n【参加メモ】\n📣 公式 X の最新情報
- : 前方エリア11\,000円、一般5\,000円（別途ドリンク代）
- （12/6 の投稿）／My-th抽選（前方・一般）は12月13日(日)2
- 3:59まで（12/6 の投稿）／一般発売は12月15日(火)21:00から
- 公演前日23:59まで（12/6 の投稿）／My-th限定販売・優先
- 入場あり（12/6 の投稿）\n🔗 公式 X: 12/6 https://x.com/takane
- nofficial/status/2129503613076791655\n🤖 公式の案内と公式 X の
- 投稿を AI が要約したものです。必ず情報元で確認して
- ください。
-URL:https://x.com/takanenofficial/status/2129503613076791655
+ ）\nカテゴリ: ライブ／イベント\n情報元: https://takanenona
+ deshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a
+ 4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/\n\n【参加メモ
+ 】\n📍 会場: GORILLA HALL OSAKA\n🕙 当日の流れ: 2027年1月16
+ 日（土）OPEN 10:30／START 11:00\n🎫 参加方法・当日券: チ
+ ケットは販売ページで確認・購入\n📣 公式 X の最新情
+ 報: 前方エリア11\,000円、一般5\,000円（別途ドリンク代
+ ）（12/6 の投稿）／My-th抽選（前方・一般）は12月13日(
+ 日)23:59まで（12/6 の投稿）／一般発売は12月15日(火)21:00
+ から公演前日23:59まで（12/6 の投稿）／My-th限定販売・
+ 優先入場あり（12/6 の投稿）\n🔗 公式 X: 12/6 https://x.com/
+ takanenofficial/status/2129503613076791655\n🤖 公式の案内と公式 
+ X の投稿を AI が要約したものです。必ず情報元で確認
+ してください。
+URL:https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82
+ %b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

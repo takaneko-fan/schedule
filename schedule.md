@@ -89,8 +89,8 @@
 |  | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ [🎤 出演 20:00〜20:25](https://x.com/takanenofficial/status/2128451687706972305) | [ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
 ## 城月菜央
@@ -191,8 +191,8 @@
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-25(金) |  | [✿城月菜央誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
 ## 涼海すう
@@ -290,8 +290,8 @@
 |  | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-22(日) |  | [✿涼海すう誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%b6%bc%e6%b5%b7%e3%81%99%e3%81%86%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -390,8 +390,8 @@
 |  | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-06-28(月) |  | [✿橋本桃呼誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%a9%8b%e6%9c%ac%e6%a1%83%e5%91%bc%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -504,8 +504,8 @@
 |  | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-03-03(水) |  | [✿葉月紗蘭誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e8%91%89%e6%9c%88%e7%b4%97%e8%98%ad%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -620,8 +620,8 @@
 |  | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-05-28(金) |  | [✿東山恵里沙誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%9d%b1%e5%b1%b1%e6%81%b5%e9%87%8c%e6%b2%99%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -726,8 +726,8 @@
 |  | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-10-30(土) |  | [✿日向端ひな誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%97%a5%e5%90%91%e7%ab%af%e3%81%b2%e3%81%aa%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -830,8 +830,8 @@
 |  | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-10-12(火) |  | [✿松本ももな誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%9d%be%e6%9c%ac%e3%82%82%e3%82%82%e3%81%aa%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -938,8 +938,8 @@
 |  | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-03-22(月) |  | [✿籾山ひめり誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e7%b1%be%e5%b1%b1%e3%81%b2%e3%82%81%e3%82%8a%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -1016,24 +1016,27 @@
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
 
-### 2026-12-26(土) [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/)
+### 2026-12-26(土) [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/)
 
 - 📍 会場: TOC有明Convention Hall WESTホール
-- 🕙 当日の流れ: 1部11:00-12:00（受付終了11:40）／2部12:10-13:10（12:50）／3部13:40-14:40（14:20）／4部14:50-15:50（15:30）／5部16:10-17:10（16:50）／6部17:20-18:20（18:00）
-- 👥 部とメンバー: 1・2・5・6部（11:00/12:10/16:10/17:20）：城月・橋本・東山・日向端／2・4・6部（12:10/14:50/17:20）：涼海・葉月・松本・籾山
-- 🎫 参加方法・当日券: キャラアニ・チャンスで購入した参加券をMeet Passアプリに表示して参加／参加券発券は12/24(木)18:00頃予定／紙の参加券はなし／受付終了後は参加不可
-- 💴 料金: 個別TikTok撮影会参加券：3,300円(税込)／個別2ショット撮影会参加券：2,500円(税込)
-- 💳 支払い: クレジットカードまたはPayPay／12/6(日)23:59までに決済処理が必要／未決済は全注文キャンセル
-- 🎒 持ち物: SMS認証可能なスマートフォン、インターネット環境、Meet Pass、指定の顔写真付き身分証原本1点、マスク
-- 📸 ルール: TikTok：指定楽曲を使用し、本人のスマートフォンでスタッフが撮影／2ショット：本人の携帯電話をスタッフが撮影。タブレット・デジカメ・フラッシュ・補助機材は禁止／ポーズ・表情の指定不可／両方とも撮影時は正面向き、握手・ハイタッチ・直接接触・声かけは禁止
-- ⚠️ 注意: 本人確認はパスポート、運転免許証、在留カード等の指定身分証のみ有効。写真・コピー・期限切れ・健康保険証・社員証・デジタル学生証は不可／本人確認や参加券を確認できない場合、振替・払い戻し不可／マスクは本人確認・撮影時以外必須／各部の受付終了時刻で締切／撮影前にTikTokまたはカメラアプリを起動／転売・譲渡・複数アカウントは禁止。違反時は参加券無効・返金不可
-- ℹ️ その他: Meet Passにメールアドレス・電話番号・顔写真を事前登録し、キャラアニ・チャンスIDでログイン／登録後の顔写真変更不可／顔写真は加工せず本人が登録／撮影に使うスマートフォンのみ会場の充電ブースで充電可
-- 📣 公式 X の最新情報: 着用衣装：1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（[12/7 の投稿](https://x.com/takanenofficial/status/2129848410652225967)）／TikTok撮影会は全枠完売（[12/3 の投稿](https://x.com/takanenofficial/status/2128413944150987135)）／キャラアニ・チャンス2次受付：12/8(火)14:00まで（[12/7 の投稿](https://x.com/takanenofficial/status/2129848410652225967)）
+- 🕙 当日の流れ: 12/24(木)18:00頃参加券発券開始／1部11:00-12:00（受付終了11:40）／2部12:10-13:10（12:50）／3部13:40-14:40（14:20）／4部14:50-15:50（15:30）／5部16:10-17:10（16:50）／6部17:20-18:20（18:00）
+- 👥 部とメンバー: 1・5部（11:00/16:10）：城月・橋本・東山・日向端／2・6部（12:10/17:20）：涼海・葉月・松本・籾山／3部（13:40）：城月・橋本・東山・日向端／4部（14:50）：涼海・葉月・松本・籾山
+- 🎫 参加方法・当日券: キャラアニ・チャンスで撮影会ごとの申込フォームから抽選申込／2次受付は12/7(月)17:00〜12/10(木)14:00／当選後、12/12(土)23:59までに決済／参加券はMeet Passアプリ内に表示
+- 💴 料金: 個別TikTok撮影会：3,300円(税込)／個別2ショット撮影会：2,500円(税込)
+- 💳 支払い: クレジットカードまたはPayPay／Vプリカギフト等のプリペイド式クレジットカードも可／決済は自動ではなく、マイページから手続き
+- 🎒 持ち物: SMS認証可能なスマートフォン、インターネット環境、Meet Pass、登録用メールアドレス・電話番号・顔写真／指定顔写真付き身分証の原本1点／マスク
+- 📸 ルール: TikTok：撮影前にTikTokアプリと指定楽曲を準備／2ショット：スマートフォンのみ可、タブレット・デジカメ・フラッシュ・補助機材不可／指定位置・正面撮影、ポーズ等のリクエスト不可／握手・ハイタッチ・声かけ不可
+- ⚠️ 注意: 各部の受付終了後は参加不可。参加券または本人確認ができない場合、参加・振替・払い戻し不可／身分証はパスポート、運転免許証、在留カード等の指定6種のみ。原本・有効期限内が必要／マスクは本人確認・撮影時以外必須／転売・譲渡・複数アカウント禁止／参加券無効時の返金不可／撮影用スマートフォン以外の充電不可
+- ℹ️ その他: Meet Passにキャラアニ・チャンスの登録メールアドレスと電話番号でログインし、参加券を表示／登録顔写真は変更不可。TikTokの楽曲・撮影パターンは当日案内／参加メンバー・スケジュール、受付終了時刻は変更の場合あり
+- 📣 公式 X の最新情報: 着用衣装：1〜2部はメンバーセレクト過去衣装、3〜4部は「純情乙女のイタズラ宣言」MV衣装、5〜6部は私服（[12/7 の投稿](https://x.com/takanenofficial/status/2129848410652225967)）／TikTok撮影会は全枠完売（[12/3 の投稿](https://x.com/takanenofficial/status/2128413944150987135)）
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
 
-### 2027-01-16(土) [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655)
+### 2027-01-16(土) [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/)
 
+- 📍 会場: GORILLA HALL OSAKA
+- 🕙 当日の流れ: 2027年1月16日（土）OPEN 10:30／START 11:00
+- 🎫 参加方法・当日券: チケットは販売ページで確認・購入
 - 📣 公式 X の最新情報: 前方エリア11,000円、一般5,000円（別途ドリンク代）（[12/6 の投稿](https://x.com/takanenofficial/status/2129503613076791655)）／My-th抽選（前方・一般）は12月13日(日)23:59まで（[12/6 の投稿](https://x.com/takanenofficial/status/2129503613076791655)）／一般発売は12月15日(火)21:00から公演前日23:59まで（[12/6 の投稿](https://x.com/takanenofficial/status/2129503613076791655)）／My-th限定販売・優先入場あり（[12/6 の投稿](https://x.com/takanenofficial/status/2129503613076791655)）
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
@@ -1151,8 +1154,8 @@
 |  | 2026-12-20(日) | OPEN 11:00 / START 12:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama | グループ（全員） |
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 | グループ（全員） |
 |  | 2026-12-25(金) |  | [✿城月菜央誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 城月菜央 |
-|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [「高嶺のなでしこ」年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/takaneko-satsueikai-261226/) | TOC有明Convention Hall WESTホール | グループ（全員） |
-|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://x.com/takanenofficial/status/2129503613076791655) | GORILLA HALL | グループ（全員） |
+|  | 2026-12-26(土) | 1部 11:00~12:00 (受付終了：~11:40) ／ … ／ 6部 17:20~18:20 (受付終了：~18:00) | [高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内](https://takanenonadeshiko.jp/takaneko-satsueikai-261226-2/) | TOC有明Convention Hall WESTホール | グループ（全員） |
+|  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA | グループ（全員） |
 |  | 2027-03-03(水) |  | [✿葉月紗蘭誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e8%91%89%e6%9c%88%e7%b4%97%e8%98%ad%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 葉月紗蘭 |
 |  | 2027-03-22(月) |  | [✿籾山ひめり誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e7%b1%be%e5%b1%b1%e3%81%b2%e3%82%81%e3%82%8a%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 籾山ひめり |
 |  | 2027-05-28(金) |  | [✿東山恵里沙誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%9d%b1%e5%b1%b1%e6%81%b5%e9%87%8c%e6%b2%99%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 東山恵里沙 |
