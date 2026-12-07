@@ -258,6 +258,17 @@ def clean_post_title(title):
     return re.sub(r"^✿|✿$|のお知らせ✿?$", "", title).strip() or title
 
 
+# 申込の記事のタイトルの後ろの「キャラアニ・チャンス 2次受付のご案内」「…5/16（土）東京流通センター ２次受付のご案内」
+# 「2次受付のご案内」など。予定名からは省く（申込・締切の名前は、1 次と 2 次を区別するため省かない）
+TICKET_SUFFIX_RE = re.compile(r"\s*(?:キャラアニ・チャンス.*|[\d０-９]+次受付|予約販売)の(?:ご案内|お知らせ)$")
+
+
+def post_event_title(title):
+    """記事のタイトルから作る予定名。"""
+    title = clean_post_title(title)
+    return TICKET_SUFFIX_RE.sub("", title).strip() or title
+
+
 def extract_post_items(post):
     """記事から (日付, タイトル, 付随行) の予定候補を取り出す。"""
     published = date.fromisoformat(post["date"][:10])
@@ -270,7 +281,7 @@ def extract_post_items(post):
     if title.startswith("【") and m and not is_non_event(title):
         items.append({
             "date": infer_date(*m.groups()[:3], published),
-            "title": clean_post_title(title),
+            "title": post_event_title(title),
             "context": lines,
         })
 
@@ -290,13 +301,13 @@ def extract_post_items(post):
         d = infer_date(*m.groups()[:3], published)
         if rest.startswith(("に", "より", "から", "は", "の")):
             # 「2026年11月18日(水)にニューアルバムのリリースが決定」のような文章
-            items.append({"date": d, "title": clean_post_title(title), "context": []})
+            items.append({"date": d, "title": post_event_title(title), "context": []})
         elif re.sub(r"[\d:：~〜～\-\s]", "", rest):
             # 2) 「10月11日(日)　ミニライブ&グループ特典会@イオンモール幕張新都心」形式
-            items.append({"date": d, "title": rest, "context": [], "post_title": clean_post_title(title)})
+            items.append({"date": d, "title": rest, "context": [], "post_title": post_event_title(title)})
         elif context and re.match(MEMBER_LINE_RE, context[0]):
             # 3) 日付行の直後に「実施メンバー：…」が続く形式（SPACE MAKE など）
-            items.append({"date": d, "title": clean_post_title(title), "context": context})
+            items.append({"date": d, "title": post_event_title(title), "context": context})
     for it in items:
         it["url"] = post["link"]
         it["post_text"] = " ".join(lines)
@@ -1331,6 +1342,12 @@ def same_slot(a, b):
         return False
     station = normalize(a.get("station", ""))
     return similar(a["title"], b["title"]) or bool(station) and station == normalize(b.get("station", ""))
+
+
+def oldest_post_first(post_rows, posts):
+    """記事の予定を、日付順・同じ日なら元の記事の公開日の古い順に並べる（記事は新しい順に届く）。"""
+    published = {p["link"]: p["date"] for p in posts}
+    return sorted(post_rows, key=lambda r: (r["date"], published.get(r["url"], "")))
 
 
 def merge_post_rows(rows, post_rows):
@@ -3685,8 +3702,8 @@ def main():
     post_rows = [post_item_to_row(it) for p in posts for it in extract_post_items(p)
                  if args.start <= it["date"] < args.end]
     post_rows += post_llm_rows(posts, args.start, args.end)  # ルールで読めない記事（ラジオ出演の一覧など）
-    # 同じ予定が複数記事に書かれている場合があるので、古い記事→新しい記事の順で統合
-    rows = merge_post_rows(rows, sorted(post_rows, key=lambda r: r["date"]))
+    # 同じ予定が複数記事に書かれている場合があるので、古い記事→新しい記事の順で統合（最初の記事の予定名・情報元を残す）
+    rows = merge_post_rows(rows, oldest_post_first(post_rows, posts))
     # 仮の会場は、公式 X の会場より先にお知らせ記事の会場で埋める（記事へのリンクを会場の情報元に残すため）
     fill_tbd_venues(rows, posts)
     # 公式 X の予定は古い投稿から順に統合する（ID の元になる情報元が、後の投稿で変わらないように）

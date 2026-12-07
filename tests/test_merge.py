@@ -363,6 +363,30 @@ class PostItemTest(unittest.TestCase):
         self.assertTrue(r["title"].endswith("：ミニライブ&グループ特典会@イオンモール津田沼"))
         self.assertEqual(fs.post_item_to_row(self.item("19:00～(予定)"))["venue"], "")  # 時刻を地名としない
 
+    def test_ticket_suffix_dropped_from_event_title(self):
+        """申込の記事のタイトルの後ろの「キャラアニ・チャンス 2次受付のご案内」などは予定名から省く。"""
+        for title, expected in (
+                ("高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内",
+                 "高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』"),
+                ("高嶺のなでしこ 4周年記念『個別サイン会』『グループショット会』2次受付のご案内",
+                 "高嶺のなでしこ 4周年記念『個別サイン会』『グループショット会』"),
+                ("『個別サイン会』キャラアニ・チャンス 5/16（土）東京流通センター ２次受付のご案内", "『個別サイン会』"),
+                ("高嶺のなでしこ Live Tour 海外受付に関してのお知らせ", "高嶺のなでしこ Live Tour 海外受付に関して")):
+            with self.subTest(title=title):
+                self.assertEqual(fs.post_event_title(title), expected)
+
+    def test_oldest_post_first(self):
+        """同じ日の予定は、新しい順に届いた記事を公開日の古い順に並べ直し、最初の記事の予定名・情報元を残す（12/26 の年末大感謝祭）。"""
+        first = row(date="2026-12-26", title="「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』", venue="TOC有明",
+                    url="https://example.invalid/news/1", category="お知らせ記事")
+        second = row(date="2026-12-26", title="高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』", venue="TOC有明",
+                     url="https://example.invalid/news/2", category="お知らせ記事")
+        posts = [{"link": second["url"], "date": "2026-12-07T18:00:00"}, {"link": first["url"], "date": "2026-11-27T18:00:00"}]
+        ordered = fs.oldest_post_first([second, first], posts)
+        self.assertEqual([r["url"] for r in ordered], [first["url"], second["url"]])
+        rows = quiet(fs.merge_post_rows, [], ordered)
+        self.assertEqual([r["url"] for r in rows], [first["url"]])
+
 
 class SameEventStrictlyTest(unittest.TestCase):
     def test_calendar_name_in_article_body(self):
