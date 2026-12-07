@@ -14,7 +14,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bf765884d54f589d@takaneko-data-mine
-DTSTAMP:20261207T040112Z
+DTSTAMP:20261207T114110Z
 DTSTART;TZID=Asia/Tokyo:20261207T143000
 DTEND;TZID=Asia/Tokyo:20261207T163000
 SUMMARY:MARQUEE祭 Vol.186
@@ -25,16 +25,15 @@ DESCRIPTION:時間: OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15\
  -186/\n\n【参加メモ】\n📍 会場: Spotify O-EAST\n🕙 当日の
  流れ: 2026年12月7日(月) OPEN 14:00／START 14:30\n🎫 参加方法
  ・当日券: チケットはイープラスで販売\n📣 公式 X の
- 最新情報: 当日券あり。前方エリア11\,000円、当日5\,500
- 円（各税込・別途1ドリンク）（12/7 の投稿）／終演後
- の特典会は20:45〜21:55、ブースAB（2F）で実施（12/7 の投
+ 最新情報: 当日券あり（12/7 13:00 の投稿）／終演後の特
+ 典会は20:45〜21:55、ブースAB（2F）で実施（12/7 13:00 の投
  稿）／物販＆特典会への参加にはチケットが必要（12/7 
- の投稿）／再入場時は、再入場時に使用した1D代が必要
- （12/7 の投稿）／未就学児入場不可。6歳以上の方はチ
- ケット購入が必要（12/7 の投稿）\n🔗 公式 X: 12/7・出演
- 時間 https://x.com/takanenofficial/status/2129787993204621503\n🤖 公
- 式の案内と公式 X の投稿を AI が要約したものです。必
- ず情報元で確認してください。
+ 13:00 の投稿）／物販ブースABでミニフォトカード販売。
+ 当たりはサイン入りチェキ（12/7 20:32 の投稿）\n🔗 公
+ 式 X: 12/7 13:00・出演時間 https://x.com/takanenofficial/status/2129
+ 787993204621503 ／ 12/7 20:32 https://x.com/takanenofficial/status/212990
+ 1967640314103\n🤖 公式の案内と公式 X の投稿を AI が要約
+ したものです。必ず情報元で確認してください。
 URL:https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
