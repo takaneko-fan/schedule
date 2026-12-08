@@ -1,5 +1,178 @@
 [
  {
+  "at": "2026-12-08T21:18",
+  "items": [
+   {
+    "level": "important",
+    "kind": "削除",
+    "date": "2027-01-03",
+    "title": "緊急開催",
+    "change": "一覧から消えました",
+    "uid": "",
+    "source": ""
+   },
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-01-03",
+    "title": "新春ライブ2027〜重大発表〜 開催決定：豊洲PIT",
+    "change": "豊洲PIT",
+    "uid": "2233bcb829af5a70",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/"
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-08",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付開始（受付期間） 12/8(火) 21:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-08",
+     "time": "21:00",
+     "kind": "受付開始",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-13",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付締切（受付期間） 12/13(日) 23:59まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-13",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-14",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付開始（受付期間） 12/14(月) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-14",
+     "time": "10:00",
+     "kind": "受付開始",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-16",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "当落発表 12/16(水) 13:00",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-16",
+     "time": "13:00",
+     "kind": "当落発表",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-17",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付締切（受付期間） 12/17(木) 23:59まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-17",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-18",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "入金締切 12/18(金) 21:00まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-18",
+     "time": "21:00",
+     "kind": "入金締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-19",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "当落発表 12/19(土) 13:00",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-19",
+     "time": "13:00",
+     "kind": "当落発表",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-21",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "入金締切 12/21(月) 21:00まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-21",
+     "time": "21:00",
+     "kind": "入金締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-26",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "販売開始 12/26(土) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-26",
+     "time": "10:00",
+     "kind": "受付開始",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-26",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "一般発売 12/26(土) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-26",
+     "time": "10:00",
+     "kind": "一般発売",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-08T21:01",
   "items": [
    {
