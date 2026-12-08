@@ -232,6 +232,23 @@
    }
   ]
  },
+ "2027-01-03|https://x.com/takanenofficial/status/2130271187809063007": {
+  "generated": "2026-12-08",
+  "hash": "",
+  "memo": {},
+  "model": "gpt-5.6-luna",
+  "x_changes": [],
+  "x_hash": "5a494bdd9d1d05aa53e6a90ac8296499035562d8",
+  "x_items": [
+   "チケットFC先行受付スタート（12/8 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/8",
+    "url": "https://x.com/takanenofficial/status/2130271187809063007"
+   }
+  ]
+ },
  "2027-01-16|https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/": {
   "generated": "2026-12-07",
   "hash": "4f63147c1444dc72b5b5fa46f6476614469caed0",

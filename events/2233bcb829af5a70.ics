@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//takaneko-data//fetch_schedule.py//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2233bcb829af5a70@takaneko-data-mine
+DTSTAMP:20261208T120057Z
+DTSTART;TZID=Asia/Tokyo:20270103T173000
+DTEND;TZID=Asia/Tokyo:20270103T193000
+SUMMARY:緊急開催
+LOCATION:豊洲PIT
+DESCRIPTION:時間: OPEN 16:30 / START 17:30\n出演: グループ（全員
+ ）\nカテゴリ: 公式X\n情報元: https://x.com/takanenofficial/statu
+ s/2130271187809063007\n\n【参加メモ】\n📣 公式 X の最新情報
+ : チケットFC先行受付スタート（12/8 の投稿）\n🔗 公式 
+ X: 12/8 https://x.com/takanenofficial/status/2130271187809063007\n🤖 公
+ 式の案内と公式 X の投稿を AI が要約したものです。必
+ ず情報元で確認してください。
+URL:https://x.com/takanenofficial/status/2130271187809063007
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
