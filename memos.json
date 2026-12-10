@@ -1,45 +1,4 @@
 {
- "2026-12-10|https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/": {
-  "generated": "2026-11-18",
-  "hash": "041aa6952acd6d1e46a18cded70147df601d8596",
-  "memo": {
-   "flow": "2026年12月10日（木）OPEN 11:30／START 12:15",
-   "items": "",
-   "join": "",
-   "notes": "",
-   "other": "",
-   "parts": "",
-   "payment": "",
-   "price": "",
-   "rules": "",
-   "venue": "Shibuya LOVEZ"
-  },
-  "model": "gpt-5.6-luna",
-  "x_changes": [
-   {
-    "field": "flow",
-    "old": "OPEN 11:30",
-    "posted": "12/9",
-    "text": "OPEN 11:15"
-   }
-  ],
-  "x_hash": "a8af510f232c4a8542c863a268f43565a54b3e0d",
-  "x_items": [
-   "終演後物販は21:00〜22:15（12/3 の投稿）",
-   "チケット受付は12月9日23:59まで（12/9 の投稿）",
-   "前方8,000円、前売3,500円、当日券は各料金＋1,000円。別途1ドリンク代（12/9 の投稿）"
-  ],
-  "x_sources": [
-   {
-    "label": "12/3",
-    "url": "https://x.com/takanenofficial/status/2128481886855102739"
-   },
-   {
-    "label": "12/9",
-    "url": "https://x.com/takanenofficial/status/2130656207702519923"
-   }
-  ]
- },
  "2026-12-15|https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/": {
   "generated": "2026-11-25",
   "hash": "c6ef297ec63a1d2a8f171aec308f402cb15c91f4",
@@ -212,27 +171,16 @@
    "venue": "TOC有明Convention Hall WESTホール"
   },
   "model": "gpt-5.6-luna",
-  "x_changes": [
-   {
-    "field": "join",
-    "old": "2次受付は12/7 17:00～12/10 14:00",
-    "posted": "12/9",
-    "text": "2次3回目受付：12/9 17:00～12/10 14:00"
-   }
-  ],
-  "x_hash": "8c4f3110bd76ab770df819df5dfb4d055f814d5b",
+  "x_changes": [],
+  "x_hash": "ace3789f30ef4cc8c10ed35fd542294f44e1950d",
   "x_items": [
-   "着用衣装：1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（12/9 の投稿）",
+   "1～2部：メンバーセレクト過去衣装、3～4部：「純情乙女のイタズラ宣言」MV衣装、5～6部：私服（12/3 の投稿）",
    "TikTok撮影会は全枠完売（12/3 の投稿）"
   ],
   "x_sources": [
    {
     "label": "12/3",
     "url": "https://x.com/takanenofficial/status/2128413944150987135"
-   },
-   {
-    "label": "12/9",
-    "url": "https://x.com/takanenofficial/status/2130573170143027210"
    }
   ]
  },
