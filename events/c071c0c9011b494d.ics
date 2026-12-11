@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//takaneko-data//fetch_schedule.py//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c071c0c9011b494d@takaneko-data-mine
+DTSTAMP:20261211T082039Z
+DTSTART;TZID=Asia/Tokyo:20270314T140500
+DTEND;TZID=Asia/Tokyo:20270314T160500
+SUMMARY:大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 As
+ temoリヴァーレ茨城 vs 大阪マーヴェラス
+LOCATION:日立市池の川さくらアリーナ
+DESCRIPTION:時間: 14:05\n出演: グループ（全員）\nカテゴリ: 
+ 公式X\n情報元: https://x.com/takanenofficial/status/21313017110797026
+ 14\n\n【参加メモ】\n📣 公式 X の最新情報: チケットは20
+ 27年2月1日(月)から販売開始（12/11 の投稿）\n🔗 公式 X: 
+ 12/11 https://x.com/takanenofficial/status/2131301711079702614\n🤖 公
+ 式の案内と公式 X の投稿を AI が要約したものです。必
+ ず情報元で確認してください。
+URL:https://x.com/takanenofficial/status/2131301711079702614
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

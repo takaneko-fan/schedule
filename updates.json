@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-11T17:20",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-03-14",
+    "title": "大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節…",
+    "change": "14:05 ・ 日立市池の川さくらアリーナ",
+    "uid": "c071c0c9011b494d",
+    "source": "https://x.com/takanenofficial/status/2131301711079702614"
+   }
+  ]
+ },
+ {
   "at": "2026-12-10T21:31",
   "items": [
    {
@@ -452,91 +466,6 @@
      "event": "1/16 My-thフェス -アイドル花火- SATELLITE vol.1",
      "url": "https://x.com/takanenofficial/status/2129503613076791655"
     }
-   }
-  ]
- },
- {
-  "at": "2026-12-03T23:28",
-  "items": [
-   {
-    "level": "important",
-    "kind": "出演時間変更",
-    "date": "2026-12-05",
-    "title": "TP Links vol.1",
-    "change": "14:20〜14:30 → 14:20〜14:30、18:30〜19:00",
-    "uid": "5035b79d86218381",
-    "source": "https://x.com/takanenofficial/status/2128445062061428747"
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-06",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』・『個別…",
-    "change": "入金締切 12/6(日) 23:59まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-06",
-     "time": "23:59",
-     "kind": "入金締切",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-12-03T22:31",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演時間決定",
-    "date": "2026-12-10",
-    "title": "ッスッゴイライブ-8th Anniversary SP-",
-    "change": "20:20〜20:45",
-    "uid": "f5b90bb17c42ca47",
-    "source": "https://x.com/takanenofficial/status/2128481886855102739"
-   }
-  ]
- },
- {
-  "at": "2026-12-03T20:31",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演時間決定",
-    "date": "2026-12-15",
-    "title": "ドラマチックレコードpresents 『 DRAMAT…",
-    "change": "20:00〜20:25",
-    "uid": "3eeb8ec2d016cf84",
-    "source": "https://x.com/takanenofficial/status/2128451687706972305"
-   }
-  ]
- },
- {
-  "at": "2026-12-03T20:01",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演時間決定",
-    "date": "2026-12-05",
-    "title": "TP Links vol.1",
-    "change": "14:20〜14:30",
-    "uid": "5035b79d86218381",
-    "source": "https://x.com/takanenofficial/status/2128444134902185991"
-   }
-  ]
- },
- {
-  "at": "2026-12-03T18:30",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-03",
-    "title": "TAKANEKO TUBE",
-    "change": "21:00",
-    "uid": "3bfaee2c1ae6d3d2",
-    "source": "https://x.com/takanenofficial/status/2128421488193839569"
    }
   ]
  }

@@ -235,5 +235,22 @@
     "url": "https://x.com/takanenofficial/status/2129503613076791655"
    }
   ]
+ },
+ "2027-03-14|https://x.com/takanenofficial/status/2131301711079702614": {
+  "generated": "2026-12-11",
+  "hash": "",
+  "memo": {},
+  "model": "gpt-5.6-luna",
+  "x_changes": [],
+  "x_hash": "938e19d87f15a711ab33212aae0745b12b91998b",
+  "x_items": [
+   "チケットは2027年2月1日(月)から販売開始（12/11 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/11",
+    "url": "https://x.com/takanenofficial/status/2131301711079702614"
+   }
+  ]
  }
 }
