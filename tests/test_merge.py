@@ -9,6 +9,7 @@ import os
 import sys
 import unittest
 from datetime import date
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
@@ -257,6 +258,25 @@ class NewYearLiveTest(unittest.TestCase):
         rows = quiet(fs.merge_post_rows, [article], [x])
         self.assertEqual((len(rows), rows[0]["open"], rows[0]["start"], rows[0]["sources"]["start"]),
                          (1, "16:30", "17:30", x["url"]))
+
+    def event_row(self, *body):
+        ev = {"title": "高嶺のなでしこ 新春ライブ2027 〜重大発表〜", "start": "2027-01-03T00:00:00",
+              "url": "https://example.invalid/events/event/newyear/", "category": []}
+        with mock.patch.object(fs, "fetch_detail", return_value={"本文": list(body)}), \
+                mock.patch.object(fs.time, "sleep"):
+            return quiet(fs.build_rows, [ev])[0]
+
+    def test_event_page_labeled_times(self):
+        """公式カレンダーのイベントページの「[開場/開演/終演予定]」の行も時刻として読む。"""
+        r = self.event_row("高嶺のなでしこ新春ライブ2027〜重大発表〜", "2027年1月3日(日) 豊洲PIT",
+                           "[開場/開演/終演予定] 16:30/17:30/19:30", "※整理番号付き・整理番号順入場　（集合時間17:00予定）")
+        self.assertEqual((r["open"], r["start"], r["end"], r["time_note"]), ("16:30", "17:30", "19:30", ""))
+
+    def test_event_page_parts_are_not_labeled_times(self):
+        """部ごとの時間がある予定は、見出しの時刻ではなく部ごとの時間（time_note）にする。"""
+        r = self.event_row("1部 開場 12:30／開演 13:00", "2部 開場 16:30／開演 17:00")
+        self.assertEqual((r["open"], r["start"]), ("", ""))
+        self.assertTrue(r["time_note"])
 
 
 class VenueFromPostTest(unittest.TestCase):

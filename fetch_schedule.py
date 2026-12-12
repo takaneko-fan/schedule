@@ -209,6 +209,9 @@ def build_rows(events, with_detail=True):
             times = find_times([ln for ln in detail.get("本文", []) if "OPEN" in ln and "START" in ln][:1])
         if not times:
             times = find_time_line(detail.get("本文", []))
+        if not times and not find_part_times(detail.get("本文", [])):
+            # 「[開場/開演/終演予定] 16:30/17:30/19:30」（部ごとの時間がある予定は time_note に任せる）
+            times = find_labeled_times([ln for ln in detail.get("本文", []) if re.search(r"開場|開演|終演", ln)][:1])
         # 全メンバーが対象なら個別扱いせずグループ扱いにする
         if len(members) == len(MEMBERS):
             members = []
