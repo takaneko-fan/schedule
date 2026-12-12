@@ -119,6 +119,15 @@ class DiffScheduleTest(unittest.TestCase):
         changed = notify.diff_schedule(old, [row(venue="ヒューリックホール東京", start="18:00")], TODAY)[1]
         self.assertEqual(len(changed), 1)  # ほかの項目も変わっていれば知らせる
 
+    def test_same_uid_date_and_venue_is_update(self):
+        """同じ ID・同じ日・同じ会場なら、予定名がまったく違っても削除と新規に分けない（1/3 の「緊急開催」→「新春ライブ2027〜重大発表〜」）。"""
+        old = [row(uid="a", title="緊急開催", venue="豊洲PIT", start="17:30")]
+        new = [row(uid="a", title="高嶺のなでしこ新春ライブ2027〜重大発表〜", venue="豊洲PIT", start="17:30")]
+        added, updated, removed = notify.diff_schedule(old, new, TODAY)
+        self.assertEqual((added, removed, [n["title"] for _, n in updated]), ([], [], [new[0]["title"]]))
+        other = [row(uid="a", title="高嶺のなでしこ新春ライブ2027〜重大発表〜", venue="Zepp Haneda")]
+        self.assertEqual([len(x) for x in notify.diff_schedule(old, other, TODAY)], [1, 0, 1])  # 会場も違えば別の予定
+
     def test_added_updated_removed(self):
         old = [row(uid="a", title="A公演"), row(uid="b", title="B公演")]
         new = [row(uid="a", title="A公演", start="13:00"), row(uid="c", title="C公演", url="https://example.invalid/c")]

@@ -87,16 +87,22 @@ def shorter_venue_only(old, new):
     return changed == {"venue"} and bool(b) and b != a and b in a
 
 
+def same_place(a, b):
+    """同じ日・同じ会場か。同じ ID で予定名がまったく違っても（公式 X の「緊急開催」→記事の「新春ライブ2027〜重大発表〜」）、
+    同じ予定の変更とみなす。会場のない予定（番組など）は予定名で判断する。"""
+    return a["date"] == b["date"] and bool(normalize(a["venue"])) and normalize(a["venue"]) == normalize(b["venue"])
+
+
 def diff_schedule(old_rows, new_rows, today):
     """(追加, 変更の (前, 後) の組, 削除) を返す。
     ID は日付と情報元から作るので、日付や情報元が変わると削除と追加に見え、同じ記事・同じ日の予定が複数あると
-    並びの変化で ID が入れ替わることもある。予定名が違う同じ ID は別の予定とし、削除と追加のうち
+    並びの変化で ID が入れ替わることもある。予定名が違う同じ ID は、同じ日・同じ会場でなければ別の予定とし、削除と追加のうち
     同じ情報元か同じ日付で予定名の近い組を、同じ予定の変更として扱う。
     記事とカレンダーで分かれていた同じ予定がまとまって消えた方は、削除に入れない。"""
     old = {r["uid"]: r for r in old_rows}
     new = {r["uid"]: r for r in new_rows}
     same = {uid for uid in old.keys() & new.keys() if shares_phrase(old[uid]["title"], new[uid]["title"])
-            or old[uid]["title"] == new[uid]["title"]}
+            or old[uid]["title"] == new[uid]["title"] or same_place(old[uid], new[uid])}
     added = [r for uid, r in new.items() if uid not in same and r["date"] >= today]
     updated = [(old[uid], r) for uid, r in new.items() if uid in same and content(r) != content(old[uid]) and r["date"] >= today
                and not shorter_venue_only(old[uid], r)]
