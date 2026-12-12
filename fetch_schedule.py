@@ -157,6 +157,24 @@ def find_times(lines):
     return times
 
 
+# 「[開場/開演/終演予定] 16:30/17:30/19:30」「開場 16:30／開演 17:30」のように、日本語の見出しで書かれた時刻
+LABELED_TIME_KEYS = {"開場": "OPEN", "開演": "START", "終演": "END"}
+LABELED_TIMES_RE = re.compile(r"[\[［【]?((?:開場|開演|終演)(?:予定)?(?:\s*[/／・]\s*(?:開場|開演|終演)(?:予定)?)*)[\]］】]?\s*[:：]?\s*"
+                              r"(\d{1,2}[:：]\d{2}(?:\s*[/／]\s*\d{1,2}[:：]\d{2})*)")
+
+
+def find_labeled_times(lines):
+    """日本語の見出し（開場・開演・終演）で書かれた時刻を {OPEN, START, END} にする。見出しと時刻の数が合わなければ読まない。"""
+    times = {}
+    for m in LABELED_TIMES_RE.finditer(" ".join(lines)):
+        keys = re.findall(r"開場|開演|終演", m.group(1))
+        values = re.findall(r"\d{1,2}[:：]\d{2}", m.group(2))
+        if len(keys) == len(values):
+            for k, v in zip(keys, values):
+                times.setdefault(LABELED_TIME_KEYS[k], v.replace("：", ":"))
+    return times
+
+
 def detect_members(title, detail):
     """タイトルの「✿姓」やフルネーム、出演メンバー欄から該当メンバーを判定する。"""
     found = []
@@ -254,6 +272,7 @@ def infer_date(year, month, day, published):
 
 def clean_post_title(title):
     title = re.sub(r"^【[^】]*】", "", title)
+    title = re.sub(r"^✿|✿$", "", title).strip()  # 「…開催決定✿」の「開催決定」も省けるよう、先に外す
     title = re.sub(r"\s*(\d+月)?スケジュール公開！?$|\s*(開催|詳細)?決定！?$", "", title)
     return re.sub(r"^✿|✿$|のお知らせ✿?$", "", title).strip() or title
 
@@ -302,6 +321,9 @@ def extract_post_items(post):
         if rest.startswith(("に", "より", "から", "は", "の")):
             # 「2026年11月18日(水)にニューアルバムのリリースが決定」のような文章
             items.append({"date": d, "title": post_event_title(title), "context": []})
+        elif context and find_labeled_times(context[:1]) and re.sub(r"[\d:：~〜～\-\s]", "", rest):
+            # 「2027年1月3日(日) 豊洲PIT」の次の行が「[開場/開演/終演予定] 16:30/17:30/19:30」: 日付の後ろは会場
+            items.append({"date": d, "title": post_event_title(title), "context": context[:1], "venue": rest})
         elif re.sub(r"[\d:：~〜～\-\s]", "", rest):
             # 2) 「10月11日(日)　ミニライブ&グループ特典会@イオンモール幕張新都心」形式
             items.append({"date": d, "title": rest, "context": [], "post_title": post_event_title(title)})
@@ -319,6 +341,9 @@ def extract_post_items(post):
 AREA_VENUE_RE = re.compile(r"^[^\s\d:：@＠&＆/／]{1,4}[:：]\s*(.+?)(?:\s+\d{1,2}\s*[:：]\s*\d{2}\s*[~〜～].*)?$")
 
 
+POST_CATEGORY = "お知らせ記事"
+
+
 def post_item_to_row(item):
     ctx = item["context"]
     detail = {"本文": ctx, "メンバー": [ln for ln in ctx if re.match(MEMBER_LINE_RE, ln)]}
@@ -326,8 +351,8 @@ def post_item_to_row(item):
     members = detect_members(text, detail)
     if len(members) == len(MEMBERS):
         members = []
-    times = find_times([ln for ln in ctx if "OPEN" in ln and "START" in ln][:1])
-    venue = find_venue(detail)
+    times = find_times([ln for ln in ctx if "OPEN" in ln and "START" in ln][:1]) or find_labeled_times(ctx[:1])
+    venue = item.get("venue") or find_venue(detail)
     title = text
     area = AREA_VENUE_RE.match(text) if item.get("post_title") else None
     if area and not venue:
@@ -345,7 +370,7 @@ def post_item_to_row(item):
         "end": times.get("END", ""),
         "time_note": "" if times else find_part_times(ctx),
         "title": title,
-        "category": "お知らせ記事",
+        "category": POST_CATEGORY,
         "members": "、".join(members) if members else GROUP,
         "venue": venue,
         "url": item["url"],
@@ -1391,6 +1416,13 @@ def merge_post_rows(rows, post_rows):
             # 公式の予定に置き換わっても X の予定の ID を引き継げるよう、元の投稿を残す
             dup.setdefault("x_urls", []).append(pr["url"])
             dup["media"] = dup.get("media") or pr["media"]
+            if dup["category"] == POST_CATEGORY and not any(dup[k] for k in ("open", "start", "end", "time_note")):
+                # お知らせ記事の予定に時刻がなければ、公式 X の時刻で埋める（1/3 の新春ライブ。公式のカレンダーに載れば置き換わる。
+                # カレンダーの予定は、イベントページの時刻を優先するので埋めない）
+                for key in ("open", "start", "end"):
+                    if pr[key]:
+                        dup[key] = pr[key]
+                        note_source(dup, [key], pr["url"])
             if dup["category"] == X_CATEGORY:
                 # 同じ予定を告知した別の投稿: 先の投稿で空いている項目を後の投稿で埋める
                 for key in ("open", "start", "end", "time_note", "venue"):
