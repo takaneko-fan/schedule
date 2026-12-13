@@ -96,6 +96,14 @@ class RecordTest(unittest.TestCase):
         with open(self.path, encoding="utf-8") as f:
             self.assertEqual([json.loads(line)["kind"] for line in f], ["比較", "AI のみ"])
 
+    def test_read_x_with_llm_collects_ai_reads(self):
+        """AI が読んだ予定は、ルールで読めた投稿の分も ai_reads に集める（出演メンバーの食い違いの判定用）。"""
+        reads = []
+        with mock.patch.object(fs, "x_llm_candidates", return_value=[cand(members="城月菜央")]):
+            with contextlib.redirect_stdout(io.StringIO()):
+                fs.read_x_with_llm(TWEET, [cand()], "openai", "key", {}, [0, 0], reads)
+        self.assertEqual([c["members"] for c in reads], ["城月菜央"])
+
 
 class ReportTest(unittest.TestCase):
     def test_report(self):

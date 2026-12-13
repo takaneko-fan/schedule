@@ -104,6 +104,7 @@ class NotifyMissedTest(unittest.TestCase):
         for patcher in (mock.patch.object(notify, "MISSED_PATH", self.missed_path),
                         mock.patch.object(notify, "WARNINGS_PATH", os.path.join(tmp.name, "warnings.json")),
                         mock.patch.object(notify, "WARNED_PATH", os.path.join(tmp.name, "warned.json")),
+                        mock.patch.object(notify, "MEMBER_CONFLICTS_PATH", os.path.join(tmp.name, "conflicts.json")),
                         mock.patch.dict(os.environ, {"NTFY_TOPIC": "test-topic"})):
             patcher.start()
             self.addCleanup(patcher.stop)

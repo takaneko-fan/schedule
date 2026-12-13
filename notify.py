@@ -25,7 +25,7 @@ import re
 import subprocess
 from datetime import date, datetime, timedelta
 
-from fetch_schedule import (GROUP, IMAGE_MEMBERS_LABEL, JST, MEMBERS, MISSED_PATH, NOTICE_PREFIX_RE, TBD_VENUE_RE, WARN_DAYS, WARNINGS_PATH, deadline_event, load_env,
+from fetch_schedule import (GROUP, IMAGE_MEMBERS_LABEL, JST, MEMBER_CONFLICTS_PATH, MEMBERS, MISSED_PATH, NOTICE_PREFIX_RE, TBD_VENUE_RE, WARN_DAYS, WARNINGS_PATH, deadline_event, load_env,
                             media_prefix, members_label, normalize, same_kind, same_slot_key, shares_phrase, time_label)
 
 NTFY_URL = "https://ntfy.sh/"
@@ -42,6 +42,7 @@ MAX_LABEL_LENGTH = 40  # スマホの通知の一覧で 2 行ほど。Watch で�
 MAX_CHANGE_NOTES = 2  # 「変更」の予定名の後に添える、変わった項目の数
 WARNINGS_TITLE = "高嶺のなでしこ 記載ミスの可能性"
 MISSED_TITLE = "高嶺のなでしこ 会場を取り込めていない可能性"
+CONFLICTS_TITLE = "高嶺のなでしこ 出演メンバーの食い違いの可能性"
 UPDATES_PATH = "updates.json"  # Web 版の「最近の更新」（公開する。予定の情報だけを書く）
 UPDATES_DAYS = 7  # この日数より古い記録は捨てる
 SOURCES_PATH = "sources.json"  # fetch_schedule.py が書く、予定の項目ごとの元の発表
@@ -406,14 +407,29 @@ def build_missed_message(items):
     return "\n".join(lines)
 
 
+def build_conflict_message(items):
+    """予定ごとに、予定の出演と、公式 X の投稿で読んだ出演を並べる。"""
+    lines = []
+    for c in items:
+        posted = datetime.fromisoformat(c["posted"])
+        lines.append(f"{month_day(c['date'])} {short_title(c['title'])}")
+        lines.append(f"・予定: {c['members']}")
+        lines.append(f"・公式 X {posted.month}/{posted.day} {posted:%H:%M}: {c['x_members']}")
+    lines.append("公式の記事・投稿で出演を確かめてください（予定は変えていません）")
+    return "\n".join(lines)
+
+
 def notify_warnings(dry_run, today):
-    """まだ知らせていない、申込・締切の記載ミスの可能性と、会場を取り込めていない可能性を、それぞれ 1 件の通知で送る。"""
+    """まだ知らせていない、申込・締切の記載ミスの可能性、会場を取り込めていない可能性、出演メンバーの食い違いの可能性を、
+    それぞれ 1 件の通知で送る。"""
     sent = load_json(WARNED_PATH, {})  # 項目 → 記録の日付（記事の公開日、または予定の日付）
     kinds = [
         ("記載ミスの可能性", load_json(WARNINGS_PATH, []), warning_key, build_warning_message, WARNINGS_TITLE,
          lambda w: w["published"]),
         ("会場を取り込めていない可能性", load_json(MISSED_PATH, []), lambda m: m["key"], build_missed_message, MISSED_TITLE,
          lambda m: m["date"]),
+        ("出演メンバーの食い違いの可能性", load_json(MEMBER_CONFLICTS_PATH, []), lambda m: m["key"], build_conflict_message,
+         CONFLICTS_TITLE, lambda m: m["date"]),
     ]
     recorded = {}
     for label, items, key, build, title, stamp in kinds:
