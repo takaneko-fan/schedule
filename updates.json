@@ -1,5 +1,25 @@
 [
  {
+  "at": "2026-12-13T20:17",
+  "items": [
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-24",
+    "title": "年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
+    "change": "参加券の発券開始 12/24(木) 18:00頃",
+    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
+    "deadline": {
+     "date": "2026-12-24",
+     "time": "18:00",
+     "kind": "発券開始",
+     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
+     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-12T17:13",
   "items": [
    {
