@@ -31,10 +31,11 @@ Actions の checkout で消えないよう、リポジトリの外（`~/.local/s
 | `remind_state.json` | たかねこリマインドで送った項目（日付ごと） | `REMIND_STATE_PATH` |
 | `deadline_warnings.json` | 記載ミスの可能性（毎回置き換える） | `WARNINGS_PATH` |
 | `missed_info.json` | 会場を取り込めていない可能性（毎回置き換える） | `MISSED_PATH` |
+| `member_conflicts.json` | 出演メンバーの食い違いの可能性（毎回置き換える） | `MEMBER_CONFLICTS_PATH` |
 | `perform.json` | 予定ごとの出演時間（予定のキー → 出演時間・根拠の投稿の日時と URL）。投稿の記録がない環境で使う。リポジトリに入る（本文は含まない） | `add_perform` の引数 |
 | `official_texts.json` | 公式の記事・イベントページの本文の版（URL → [{seen: 初めて見た日時, text}]。値が出た日時を決めるのに使う。最新の版は残し、それ以外は 400 日で捨てる。公開しない） | `OFFICIAL_TEXTS_PATH` |
 | `x_texts.json` | 読んだ公式 X の投稿の本文（投稿 ID → 投稿日時・本文。参加メモの「📣 公式 X の最新情報」の材料。投稿日から 400 日で捨てる。公開しない） | `X_TEXTS_PATH` |
-| `warned.json` | 記載ミスの可能性・会場を取り込めていない可能性で送った項目と、記録の日付（記事の公開日、または予定の日付） | `WARNED_PATH` |
+| `warned.json` | 記載ミスの可能性・会場を取り込めていない可能性・出演メンバーの食い違いの可能性で送った項目と、記録の日付（記事の公開日、または予定の日付） | `WARNED_PATH` |
 
 ## 予定の ID（F-07）
 
@@ -440,6 +441,13 @@ CSV の列が変わったコミットでは、そのファイルは比較しま�
 - 記事の手がかりは `article_venue_hints`。`dated_posts` で日付と予定名が一致した記事のタイトルの「at …」と、本文の `VENUE_HINT_RE` に一致する行（会場の語の後ろが行の終わり・「：」・閉じかっこだけ。値がなければ次の行）。
 - 公式 X の手がかりは `x_venue_hints`。`read_x_posts` で読んだ投稿の「📍」の行を、直前の `X_DATE_RE` の日付と組にする。投稿は一度しか読まないので、手がかりは保存せず、読んだ回だけで判定する。
 - 通知は `notify.py --warnings` が、記載ミスの可能性とは別の通知（`MISSED_TITLE`）で送る。送った項目は `warned.json` に予定の日付と一緒に記録する。
+
+## 出演メンバーの食い違いの可能性（F-20）
+
+- `read_x_with_llm` が、AI が読んだ予定（`x_llm_candidates` の結果。ルールで読めた投稿の分も）を `ai_reads` に集め、`read_x_posts`・`update_x_events` が返す。投稿は一度しか読まないので、保存せず、読んだ回だけで判定する（F-18 の公式 X の手がかりと同じ）。
+- `find_member_conflicts` が、統合と告知の反映の後に、`ai_reads` の予定ごとに `x_listed_rows` で同じ予定を探す（その投稿の予定・終わった予定を除く。2 件以上なら `event_phrase` を通した予定名が重なるものに絞り、1 件に決まるときだけ）。どちらの出演も `GROUP` でなく、AI の出演に予定の出演にいないメンバーがいれば、`member_conflicts.json`（`MEMBER_CONFLICTS_PATH`）に書き出す。部ごとの出演（予定の出演の一部）は除く。予定は変えない。
+- ルールで読んだ出演は使わない。ルールは 1 つの投稿に番組が並ぶとき、投稿全体のメンバーを付けるため（2026-12-08 の比べ合わせで、出演の食い違い 7 件はどれもこれだった）。
+- 通知は `notify.py --warnings` が、別の通知（`CONFLICTS_TITLE`、`build_conflict_message`）で送る。送った項目は `warned.json` に予定の日付と一緒に記録する。
 
 ## たかねこリマインド（F-15、`remind.py`）
 

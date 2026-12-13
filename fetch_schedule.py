@@ -721,7 +721,7 @@ def print_x_usage(token):
 
 def update_x_events(rows, today, recheck_days=None):
     """公式 X の新しい投稿から予定を読み取って x_events.json に足し、保存済みの予定を行データで返す。
-    中止・欠席の告知は x_notices.json に足し、保存済みの告知と一緒に (予定の行, 告知, 会場の手がかり) で返す。
+    中止・欠席の告知は x_notices.json に足し、保存済みの告知と一緒に (予定の行, 告知, 会場の手がかり, AI で読んだ予定) で返す。
 
     実行ログには読み取った候補すべてを、公式サイト（カレンダー・お知らせ記事）に同じ予定があるかを付けて出す。
     予定一覧に入れるのは x_publishable の予定（◎ のうち当日の告知を除いたものと、当日の番組）。
@@ -731,18 +731,19 @@ def update_x_events(rows, today, recheck_days=None):
     events = load_x_events()
     notices = load_x_events(X_NOTICES_PATH)
     hints = []  # 今回読んだ投稿の「📍…」の行（取り込めていない可能性の判定用。保存しない）
+    ai_reads = []  # 今回 AI で読んだ予定（出演メンバーの食い違いの判定用。保存しない）
     token = os.environ.get("X_BEARER_TOKEN")
     if not token:
         print("X: X_BEARER_TOKEN が未設定のため新しい投稿は確認しません")
     else:
         try:
-            events = read_x_posts(token, rows, events, notices, recheck_days, hints)
+            events = read_x_posts(token, rows, events, notices, recheck_days, hints, ai_reads)
         except Exception as e:  # noqa: BLE001 — 補助ソースなので失敗しても保存済みの予定で続行
             print(f"  ! X 取得失敗: {e}")
         print_x_usage(token)
     save_x_events(events, today)
     save_x_events(notices, today, X_NOTICES_PATH)
-    return [x_event_to_row(e) for e in events if e["date"] >= today.isoformat()], notices, hints
+    return [x_event_to_row(e) for e in events if e["date"] >= today.isoformat()], notices, hints, ai_reads
 
 
 def x_notice(tweet):
@@ -964,9 +965,9 @@ def x_ai_extra(cands, ai, tweet):
     return extra
 
 
-def read_x_with_llm(tweet, cands, provider, key, pending, tokens):
+def read_x_with_llm(tweet, cands, provider, key, pending, tokens, ai_reads=None):
     """ルールで読めなかった投稿は LLM の読み取りに置き換えて返す。読めた投稿は比べた結果を記録し（record_ai_compare）、
-    ルールが取りこぼした予定だけを AI の読み取りから足す（x_ai_extra）。"""
+    ルールが取りこぼした予定だけを AI の読み取りから足す（x_ai_extra）。ai_reads を渡すと、AI が読んだ予定をすべて足す。"""
     if provider:
         try:
             ai = x_llm_candidates(tweet, provider, key, tokens)
@@ -975,6 +976,8 @@ def read_x_with_llm(tweet, cands, provider, key, pending, tokens):
             ai = None
     else:
         ai = None
+    if ai and ai_reads is not None:
+        ai_reads += ai  # 出演メンバーの食い違いの判定用（find_member_conflicts。保存しない）
     if any(c["sure"] for c in cands):  # 当日の番組（sure でない）は AI の読み取りを優先し、ルールは予備にする
         pending.pop(tweet["id"], None)
         if ai is not None:
@@ -994,7 +997,7 @@ def read_x_with_llm(tweet, cands, provider, key, pending, tokens):
     return cands
 
 
-def read_x_posts(token, rows, events, notices, recheck_days, hints=None):
+def read_x_posts(token, rows, events, notices, recheck_days, hints=None, ai_reads=None):
     state = {} if recheck_days else load_x_state()
     tweets, newest = fetch_x_posts(token, state.get("since_id"), recheck_days or X_FIRST_DAYS)
     print(f"X（@takanenofficial）: {len(tweets)} 件の{'投稿を読み直し' if recheck_days else '新しい投稿を確認'}")
@@ -1024,7 +1027,7 @@ def read_x_posts(token, rows, events, notices, recheck_days, hints=None):
         # この投稿から保存する予定。投稿を読み直したときは、保存済みのこの投稿の予定をまとめて置き換える
         # （1 つの投稿に同じ日の予定が複数あっても、すべて残すため）
         post_events, published = [], False
-        for c in read_x_with_llm(t, extract_x_candidates(t), provider, key, pending, tokens):
+        for c in read_x_with_llm(t, extract_x_candidates(t), provider, key, pending, tokens, ai_reads):
             d = c["date"]
             listed_rows = x_listed_rows(c, official)
             listed = bool(listed_rows)
@@ -1223,6 +1226,33 @@ def x_venue_hints(tweet):
                           "url": f"https://x.com/takanenofficial/status/{tweet['id']}",
                           "posted": posted.isoformat(timespec="minutes")})
     return hints
+
+
+MEMBER_CONFLICTS_PATH = (os.environ.get("MEMBER_CONFLICTS_PATH")
+                         or os.path.expanduser("~/.local/state/takaneko-fan/member_conflicts.json"))
+
+
+def find_member_conflicts(rows, ai_reads, today):
+    """公式 X の投稿を AI で読んだ出演メンバーに、まとめた予定の出演にいないメンバーがいるもの
+    （公式の記事の後に公式 X だけで出演が変わった、または記事の誤りの可能性）を返す。予定は変えない。
+    部ごとの出演（予定の出演の一部）は食い違いとしない。比べるのは、どちらも個別のメンバーが書かれた、これからの予定で、
+    同じ予定が 1 件に決まるときだけ。"""
+    out = []
+    for c in ai_reads:
+        day = c["date"].isoformat()
+        if c["members"] == GROUP or day < today.isoformat():
+            continue
+        same = [r for r in x_listed_rows(c, rows) if r["url"] != c["url"]]
+        if len(same) > 1:  # 番組「Colors」とアルバム名『A World in Our Colors』の予定のように、どの予定にも付く語だけで重なるものは除く
+            same = [r for r in same if shares_phrase(event_phrase(c["title"]), event_phrase(r["title"]))]
+        if len(same) != 1 or same[0]["members"] == GROUP:
+            continue
+        r = same[0]
+        extra = [m for m in c["members"].split("、") if m not in r["members"].split("、")]
+        if extra:
+            out.append({"key": f"{day}|{r.get('event_url', r['url'])}|{c['url']}", "date": day, "title": r["title"],
+                        "members": r["members"], "x_members": c["members"], "url": c["url"], "posted": c["posted"]})
+    return out
 
 
 def find_missed_venues(rows, posts, x_hints, today):
@@ -3759,7 +3789,7 @@ def main():
     # 仮の会場は、公式 X の会場より先にお知らせ記事の会場で埋める（記事へのリンクを会場の情報元に残すため）
     fill_tbd_venues(rows, posts)
     # 公式 X の予定は古い投稿から順に統合する（ID の元になる情報元が、後の投稿で変わらないように）
-    x_rows, x_notices, x_hints = update_x_events(rows, today, args.x_recheck)
+    x_rows, x_notices, x_hints, x_ai_reads = update_x_events(rows, today, args.x_recheck)
     x_rows = [r for r in x_rows if args.start.isoformat() <= r["date"] < args.end.isoformat()]
     rows = merge_post_rows(rows, sorted(x_rows, key=lambda r: (r["date"], int(r["url"].rsplit("/", 1)[1]))))
     fill_tbd_venues(rows, posts)
@@ -3767,6 +3797,7 @@ def main():
     apply_x_notices(rows, x_notices)
     warn_duplicates(rows)
     write_deadline_warnings(find_missed_venues(rows, posts, x_hints, today), MISSED_PATH)
+    write_deadline_warnings(find_member_conflicts(rows, x_ai_reads, today), MEMBER_CONFLICTS_PATH)
     prev = load_prev_rows(args.csv)
     problem = None if args.force else check_drop(prev, rows, args.start, args.end, events_count)
     if problem:
