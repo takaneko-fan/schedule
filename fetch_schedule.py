@@ -1786,6 +1786,10 @@ def collect_deadlines(posts, end, today, warnings=None):
                and posted[o["url"]] < posted[r["url"]] and shares_phrase(deadline_event(o["event"]), deadline_event(r["event"]), 6)
                for o in issue):
             rows.remove(r)
+    # 同じ発売が「販売期間 12/26(土)10:00〜」（受付開始）と「[チケット一般発売] 12/26(土)10:00〜」の 2 か所に書かれることがあるので、
+    # 同じイベント・日時の一般発売があれば受付開始は除く（same_kind と同じく、どちらも「始まり」とみなす）
+    general = {(r["date"], r["time"], r["event"]) for r in rows if r["kind"] == "一般発売"}
+    rows = [r for r in rows if not (r["kind"] == "受付開始" and (r["date"], r["time"], r["event"]) in general)]
     rows.sort(key=lambda r: (r["date"], time_key(r["time"]), DEADLINE_KINDS.index(r["kind"]), r["event"]))
     if skipped:
         print(f"  記事の公開日より前の日付 {len(skipped)} 件を除外")

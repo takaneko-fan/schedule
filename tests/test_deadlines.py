@@ -192,6 +192,14 @@ class CollectDeadlinesTest(unittest.TestCase):
         rows = self.collect([first, second])
         self.assertEqual([(r["kind"], r["url"]) for r in rows], [("発券開始", "https://example.invalid/news/first")])
 
+    def test_same_sale_kept_once_as_general(self):
+        """同じ発売が「販売期間」と「チケット一般発売」の 2 か所にあれば、一般発売の 1 件にする（ほかの受付開始は残す）。"""
+        rows = self.collect([post("＜受付期間＞12/14(月)10:00〜12/17(木)23:59", "＜販売期間＞12/26(土)10:00〜",
+                                  "[チケット一般発売] 2026/12/26(土)10:00〜", published="2026-12-08T12:00:00")])
+        self.assertEqual([(r["date"], r["kind"], r["detail"]) for r in rows],
+                         [("2026-12-14", "受付開始", "受付期間"), ("2026-12-17", "受付締切", "受付期間"),
+                          ("2026-12-26", "一般発売", "チケット一般発売")])
+
     def test_sorted_and_cut_at_end(self):
         rows = self.collect([post("＜支払期日＞11月27日(金)", "受付締め切り：11月15日(日)23:59",
                                   "[チケット一般発売] 2027年1月5日(火)10:00〜")])
