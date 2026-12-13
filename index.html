@@ -18,7 +18,7 @@
     --today: #fff3c4;
     --sat: #2f6fb5;
     --sun: #c8402f;
-    --warn: #b3261e; --warn-soft: #fdecea; --ok: #2e7d4f; --ok-soft: #e7f4ec; --new: #8a5a00; --new-soft: #fff4d6; --flash: #ffe28a;
+    --warn: #b3261e; --warn-soft: #fdecea; --ok: #2e7d4f; --ok-soft: #e7f4ec; --new: #8a5a00; --new-soft: #fff4d6; --flash: #ffe28a; --mark: #ffe9a8;
     color-scheme: light;
   }
   @media (prefers-color-scheme: dark) {
@@ -34,7 +34,7 @@
       --today: #3d3520;
       --sat: #7fb2ef;
       --sun: #f08a7a;
-      --warn: #ff8a80; --warn-soft: #3e2022; --ok: #7fd3a0; --ok-soft: #1f3328; --new: #f2c86b; --new-soft: #3a3120; --flash: #6b5a1e;
+      --warn: #ff8a80; --warn-soft: #3e2022; --ok: #7fd3a0; --ok-soft: #1f3328; --new: #f2c86b; --new-soft: #3a3120; --flash: #6b5a1e; --mark: #5c4a14;
       color-scheme: dark;
     }
   }
@@ -58,6 +58,20 @@
     border-bottom: 1px solid var(--line);
   }
   .row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .search { position: relative; margin-bottom: 8px; }
+  .search input {
+    width: 100%; padding: 7px 36px 7px 12px;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--text); font: inherit; font-size: .9rem;
+  }
+  .search input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .search input::-webkit-search-cancel-button { display: none; }  /* 自前の ✕ を使う */
+  .search button {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    border: 0; background: none; color: var(--muted); font-size: 1rem; padding: 2px 6px; cursor: pointer;
+  }
+  .count button { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }
+  mark { background: var(--mark); color: inherit; border-radius: 2px; }
   .label { font-size: .75rem; color: var(--muted); width: 100%; margin-bottom: -2px; }
   .chip {
     border: 1px solid var(--line);
@@ -220,6 +234,10 @@
   <details class="updates" id="updates" hidden></details>
 
   <div class="controls">
+    <div class="search">
+      <input type="search" id="search" placeholder="🔍 予定名・会場・メモなどで探す（例: 豊洲、撮影会 12月）" aria-label="予定を言葉で探す" autocomplete="off">
+      <button type="button" id="searchClear" aria-label="検索の語を消す" hidden>✕</button>
+    </div>
     <div class="row" id="members"><span class="label">メンバー</span></div>
     <div class="row" id="categories"><span class="label">カテゴリ（複数選択可）</span></div>
     <div class="toggles">
@@ -279,6 +297,7 @@ const UPDATES_DAYS = 7;  // notify.py の UPDATES_DAYS と同じ
 const UPDATES_FIRST = 5;  // 最初に見せる数
 let rows = [];
 let deadlines = [];
+let searchTerms = [];  // 検索の語（正規化済み）。保存しない
 let updates = [];
 let forceShow = "";  // 「最近の更新」から飛んだ予定は、絞り込みで隠れていても表示する
 let going = new Set();
@@ -402,9 +421,49 @@ function renderControls() {
   document.querySelectorAll("#members .chip, #categories .chip").forEach(b => { b.disabled = state.goingOnly; });
 }
 
-function visible(r, today) {
+// 検索で比べる形。全角・半角、大文字・小文字、空白、カタカナとひらがなの違いをなくす
+const searchNorm = s => s.normalize("NFKC").toLowerCase().replace(/\s+/g, "")
+  .replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+
+function setSearch(text) {
+  searchTerms = text.split(/[\s\u3000]+/).map(searchNorm).filter(Boolean);
+}
+
+// 予定名・会場・メンバー・カテゴリ・日付・時間・参加メモ・結び付いた申込・締切の名前
+function searchText(r) {
+  const [, m, d] = r.date.split("-").map(Number);
+  const dl = deadlinesFor(r).map(x => [x.label, x.kind, x.detail, x.event_short || x.event].join(" "));
+  return searchNorm([mediaPrefix(r) + r.title, r.venue, r.members === GROUP ? "全員" : r.members, ...categoriesOf(r),
+    `${m}/${d}`, `${m}月${d}日`, r.weekday, timeLabel(r), r.memo, ...dl].join(" "));
+}
+
+const matchesSearch = r => { const t = searchText(r); return searchTerms.every(w => t.includes(w)); };
+
+// 当たった語に <mark> を付けてエスケープする。1 文字ずつ正規化し、正規化した文字列の位置から元の位置に戻す
+function highlight(text) {
+  if (!searchTerms.length || !text) return esc(text || "");
+  let norm = "";
+  const from = [];  // 正規化した文字列の各位置が、元の文字列のどの文字から来たか
+  [...text].forEach((ch, i) => { for (const c of searchNorm(ch)) { norm += c; from.push(i); } });
+  const chars = [...text];
+  const marked = new Array(chars.length).fill(false);
+  for (const w of searchTerms) {
+    for (let at = norm.indexOf(w); at !== -1; at = norm.indexOf(w, at + 1)) {
+      for (let k = at; k < at + w.length; k++) marked[from[k]] = true;
+    }
+  }
+  let html = "", open = false;
+  chars.forEach((ch, i) => {
+    if (marked[i] !== open) { html += marked[i] ? "<mark>" : "</mark>"; open = marked[i]; }
+    html += esc(ch);
+  });
+  return open ? html + "</mark>" : html;
+}
+
+function visible(r, today, showDone = state.showDone) {
   if (r.uid && r.uid === forceShow) return true;
-  if (!state.showDone && r.date < today) return false;
+  if (!showDone && r.date < today) return false;
+  if (searchTerms.length && !matchesSearch(r)) return false;
   if (state.goingOnly) return going.has(r.uid) && r.date >= today;
   if (state.member) {
     const isGroup = r.members === GROUP;
@@ -613,13 +672,13 @@ function eventHTML(r, today) {
     <div class="date">${m}/${d}<span class="wd ${wdClass}">(${esc(r.weekday)})</span>${r.date === today ? '<span class="badge">今日</span>' : ""}</div>
     <div>
       <div class="head">
-        <div class="title">${esc(mediaPrefix(r) + r.title)}</div>
+        <div class="title">${highlight(mediaPrefix(r) + r.title)}</div>
         ${r.uid && r.date >= today  // 終わった予定は選べない
           ? `<button type="button" class="go" data-uid="${esc(r.uid)}" aria-pressed="${isGoing}">${isGoing ? "★ 行く" : "☆ 行く"}</button>`
           : ""}
       </div>
       <div class="meta">${time ? esc(eventTimeLabel(r)) + (r.perform ? `${eventTimeLabel(r) ? " ／ " : ""}${performHTML(r)}` : "") : "時間未定・終日"}</div>
-      ${r.venue ? `<div class="meta">📍 ${esc(r.venue)}</div>` : ""}
+      ${r.venue ? `<div class="meta">📍 ${highlight(r.venue)}</div>` : ""}
       <div class="tags">
         <span class="tag">${esc(members)}</span>
         ${categoriesOf(r).map(c => `<span class="tag">${esc(c)}</span>`).join("")}
@@ -639,12 +698,20 @@ function eventHTML(r, today) {
 function renderList() {
   const today = todayJST();
   const shown = rows.filter(r => visible(r, today));
-  document.getElementById("count").textContent = `${shown.length} 件の予定`;
+  const count = document.getElementById("count");
+  if (searchTerms.length) {
+    // 終わった予定にも当たるものがあれば知らせ、押すと「終わった予定も表示」にする
+    const past = state.showDone ? 0 : rows.filter(r => r.date < today && visible(r, today, true)).length;
+    count.innerHTML = `「${esc(document.getElementById("search").value.trim())}」で ${shown.length} 件の予定`
+      + (past ? `（終わった予定にも ${past} 件 <button type="button" id="showPast">表示する</button>）` : "");
+  } else {
+    count.textContent = `${shown.length} 件の予定`;
+  }
   renderGoingBar(today);
   const list = document.getElementById("list");
   if (!shown.length) {
-    list.innerHTML = state.goingOnly
-      ? '<p class="empty">行く予定はまだありません。予定の「☆ 行く」を押すとここに集まります。</p>'
+    list.innerHTML = searchTerms.length ? '<p class="empty">当てはまる予定はありません。</p>'
+      : state.goingOnly ? '<p class="empty">行く予定はまだありません。予定の「☆ 行く」を押すとここに集まります。</p>'
       : '<p class="empty">条件に合う予定はありません。</p>';
     return;
   }
@@ -828,6 +895,19 @@ function update() {
   renderUpdates(todayJST());
 }
 
+const searchBox = document.getElementById("search");
+function onSearch() {
+  setSearch(searchBox.value);
+  document.getElementById("searchClear").hidden = !searchBox.value;
+  if (rows.length) renderList();  // 読み込み前に描くと申込・締切の結び付けが空のまま残るので、読み込み後に任せる
+}
+searchBox.addEventListener("input", e => { if (!e.isComposing) onSearch(); });  // 日本語は変換を確定してから絞る
+searchBox.addEventListener("compositionend", onSearch);
+searchBox.addEventListener("keydown", e => { if (e.key === "Escape" && searchBox.value) { searchBox.value = ""; onSearch(); } });
+document.getElementById("searchClear").addEventListener("click", () => { searchBox.value = ""; onSearch(); searchBox.focus(); });
+document.getElementById("count").addEventListener("click", e => {
+  if (e.target.id === "showPast") { state.showDone = true; update(); }
+});
 document.getElementById("includeGroup").addEventListener("change", e => { state.includeGroup = e.target.checked; update(); });
 document.getElementById("showDone").addEventListener("change", e => { state.showDone = e.target.checked; update(); });
 document.getElementById("goingOnly").addEventListener("change", e => { state.goingOnly = e.target.checked; update(); });
@@ -876,6 +956,7 @@ Promise.all([fetch("schedule.csv", { cache: "no-cache" }), loadDeadlines, loadUp
     rows = parseCSV(text);  // fetch_schedule.py が日付順に並べて出力している
     state.categories = state.categories.filter(c => rows.some(r => categoriesOf(r).includes(c)));
     pruneMarks(todayJST());
+    onSearch();  // 読み込み中に打った語や、ブラウザが戻したときの語を使う
     if (imported) {
       const notice = document.getElementById("notice");
       notice.textContent = `リンクから行く予定を読み込みました（これからの行く予定は ${rows.filter(r => going.has(r.uid)).length} 件になりました）。`;
