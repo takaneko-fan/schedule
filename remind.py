@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""今日締切の申込と、今日始まる先着販売を ntfy で知らせる「たかねこリマインド」（run_update.sh が毎回実行する）。
+"""今日締切の申込と、今日始まる先着販売・一般発売を ntfy で知らせる「たかねこリマインド」（run_update.sh が毎回実行する）。
 
 日本時間 REMIND_HOUR 時以降の最初の実行で、deadlines.csv の今日の分をまとめて送る。同じ日にあとから増えた分は、
 次の実行でその分だけ送る（送った項目を REMIND_STATE_PATH に記録し、二重に送らない）。
@@ -25,8 +25,8 @@ REMIND_STATE_PATH = os.environ.get("REMIND_STATE_PATH") or os.path.expanduser("~
 
 
 def is_target(row):
-    """知らせる項目か。締切と、先着販売の受付開始（開始直後に売り切れることがあるため）。"""
-    return row["kind"] in REMIND_KINDS or row["kind"] == "受付開始" and "先着" in row["detail"]
+    """知らせる項目か。締切と、先着販売の受付開始・一般発売（開始直後に売り切れることがあるため）。"""
+    return row["kind"] in REMIND_KINDS or row["kind"] == "一般発売" or row["kind"] == "受付開始" and "先着" in row["detail"]
 
 
 def item_key(row):
