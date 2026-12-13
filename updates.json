@@ -1,5 +1,254 @@
 [
  {
+  "at": "2026-12-13T20:17",
+  "items": [
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-24",
+    "title": "年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
+    "change": "参加券の発券開始 12/24(木) 18:00頃",
+    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
+    "deadline": {
+     "date": "2026-12-24",
+     "time": "18:00",
+     "kind": "発券開始",
+     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
+     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
+    }
+   }
+  ]
+ },
+ {
+  "at": "2026-12-12T17:13",
+  "items": [
+   {
+    "level": "decided",
+    "kind": "時刻決定",
+    "date": "2027-01-03",
+    "title": "新春ライブ2027 〜重大発表〜",
+    "change": "OPEN 16:30 / START 17:30",
+    "uid": "2233bcb829af5a70",
+    "source": "https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-11T17:20",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-03-14",
+    "title": "大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節…",
+    "change": "14:05 ・ 日立市池の川さくらアリーナ",
+    "uid": "c071c0c9011b494d",
+    "source": "https://x.com/takanenofficial/status/2131301711079702614"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-10T21:31",
+  "items": [
+   {
+    "level": "decided",
+    "kind": "出演時間決定",
+    "date": "2026-12-20",
+    "title": "YORU-FES vol.12",
+    "change": "19:30〜20:00",
+    "uid": "73fa73568d1292df",
+    "source": "https://x.com/takanenofficial/status/2131003499978821851"
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T21:18",
+  "items": [
+   {
+    "level": "important",
+    "kind": "削除",
+    "date": "2027-01-03",
+    "title": "緊急開催",
+    "change": "一覧から消えました",
+    "uid": "",
+    "source": ""
+   },
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-01-03",
+    "title": "新春ライブ2027〜重大発表〜 開催決定：豊洲PIT",
+    "change": "豊洲PIT",
+    "uid": "2233bcb829af5a70",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/"
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-08",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付開始（受付期間） 12/8(火) 21:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-08",
+     "time": "21:00",
+     "kind": "受付開始",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-13",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付締切（受付期間） 12/13(日) 23:59まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-13",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-14",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付開始（受付期間） 12/14(月) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-14",
+     "time": "10:00",
+     "kind": "受付開始",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-16",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "当落発表 12/16(水) 13:00",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-16",
+     "time": "13:00",
+     "kind": "当落発表",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-17",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "受付締切（受付期間） 12/17(木) 23:59まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-17",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-18",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "入金締切 12/18(金) 21:00まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-18",
+     "time": "21:00",
+     "kind": "入金締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-19",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "当落発表 12/19(土) 13:00",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-19",
+     "time": "13:00",
+     "kind": "当落発表",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-21",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "入金締切 12/21(月) 21:00まで",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-21",
+     "time": "21:00",
+     "kind": "入金締切",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-26",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "販売開始 12/26(土) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-26",
+     "time": "10:00",
+     "kind": "受付開始",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-26",
+    "title": "新春ライブ2027〜重大発表〜 開催決定",
+    "change": "一般発売 12/26(土) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-26",
+     "time": "10:00",
+     "kind": "一般発売",
+     "event": "新春ライブ2027〜重大発表〜 開催決定",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T21:01",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-01-03",
+    "title": "緊急開催",
+    "change": "OPEN 16:30 / START 17:30 ・ 豊洲PIT",
+    "uid": "2233bcb829af5a70",
+    "source": "https://x.com/takanenofficial/status/2130271187809063007"
+   }
+  ]
+ },
+ {
   "at": "2026-12-07T23:53",
   "items": [
    {
@@ -251,91 +500,6 @@
      "event": "1/16 My-thフェス -アイドル花火- SATELLITE vol.1",
      "url": "https://x.com/takanenofficial/status/2129503613076791655"
     }
-   }
-  ]
- },
- {
-  "at": "2026-12-03T23:28",
-  "items": [
-   {
-    "level": "important",
-    "kind": "出演時間変更",
-    "date": "2026-12-05",
-    "title": "TP Links vol.1",
-    "change": "14:20〜14:30 → 14:20〜14:30、18:30〜19:00",
-    "uid": "5035b79d86218381",
-    "source": "https://x.com/takanenofficial/status/2128445062061428747"
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-06",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』・『個別…",
-    "change": "入金締切 12/6(日) 23:59まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/",
-    "deadline": {
-     "date": "2026-12-06",
-     "time": "23:59",
-     "kind": "入金締切",
-     "event": "「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226/"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-12-03T22:31",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演時間決定",
-    "date": "2026-12-10",
-    "title": "ッスッゴイライブ-8th Anniversary SP-",
-    "change": "20:20〜20:45",
-    "uid": "f5b90bb17c42ca47",
-    "source": "https://x.com/takanenofficial/status/2128481886855102739"
-   }
-  ]
- },
- {
-  "at": "2026-12-03T20:31",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演時間決定",
-    "date": "2026-12-15",
-    "title": "ドラマチックレコードpresents 『 DRAMAT…",
-    "change": "20:00〜20:25",
-    "uid": "3eeb8ec2d016cf84",
-    "source": "https://x.com/takanenofficial/status/2128451687706972305"
-   }
-  ]
- },
- {
-  "at": "2026-12-03T20:01",
-  "items": [
-   {
-    "level": "decided",
-    "kind": "出演時間決定",
-    "date": "2026-12-05",
-    "title": "TP Links vol.1",
-    "change": "14:20〜14:30",
-    "uid": "5035b79d86218381",
-    "source": "https://x.com/takanenofficial/status/2128444134902185991"
-   }
-  ]
- },
- {
-  "at": "2026-12-03T18:30",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-03",
-    "title": "TAKANEKO TUBE",
-    "change": "21:00",
-    "uid": "3bfaee2c1ae6d3d2",
-    "source": "https://x.com/takanenofficial/status/2128421488193839569"
    }
   ]
  }
