@@ -58,6 +58,15 @@ class ExtractKindsTest(unittest.TestCase):
         self.assertEqual(extract("抽選結果発表：11月25日(水)18時以降"),
                          [("2026-11-25", "18:00", "当落発表", "抽選結果発表")])
 
+    def test_ticket_issue(self):
+        """「※参加券の発券開始は」の次の行の日時を発券開始にする。区分は見出しではなく何を発券するか。"""
+        rows = fs.extract_deadlines(post("◆1回目受付", "2026年12月1日(火)17:00~12月2日(水)14:00",
+                                         "※参加券の発券開始は", "12/24（木）18:00頃", "を予定しております。"))
+        self.assertEqual([(r["date"], r["time"], r["kind"], r["detail"], r["note"]) for r in rows][-1],
+                         ("2026-12-24", "18:00", "発券開始", "参加券", "12/24(木)18:00頃"))
+        self.assertEqual(extract("※参加券の発券開始は2026年12月24日(木)18:00頃を予定しております。"),
+                         [("2026-12-24", "18:00", "発券開始", "参加券")])
+
     def test_payment_deadline(self):
         self.assertEqual(extract("＜支払期日＞11月27日(金)"), [("2026-11-27", "", "入金締切", "支払期日")])
 
@@ -172,6 +181,17 @@ class CollectDeadlinesTest(unittest.TestCase):
             fs.collect_deadlines([recent, old], date(2027, 1, 1), date(2026, 11, 12), warnings)
         self.assertEqual([(w["date"], w["published"]) for w in warnings], [("2026-10-12", "2026-10-14")])
 
+    def test_ticket_issue_kept_once_from_first_post(self):
+        """1 次・2 次の受付の記事のどれにもある同じ発券開始は、最初の記事の 1 件にする。"""
+        first = post("※参加券の発券開始は", "12/24（木）18:00頃", published="2026-11-27T12:00:00",
+                     title="「高嶺のなでしこ」年末大感謝祭 2026『個別2ショット撮影会』・『個別TikTok撮影会』開催決定",
+                     link="https://example.invalid/news/first")
+        second = post("※参加券の発券開始は", "12/24（木）18:00頃", published="2026-12-07T12:00:00",
+                      title="高嶺のなでしこ 年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 2次受付のご案内",
+                      link="https://example.invalid/news/second")
+        rows = self.collect([first, second])
+        self.assertEqual([(r["kind"], r["url"]) for r in rows], [("発券開始", "https://example.invalid/news/first")])
+
     def test_sorted_and_cut_at_end(self):
         rows = self.collect([post("＜支払期日＞11月27日(金)", "受付締め切り：11月15日(日)23:59",
                                   "[チケット一般発売] 2027年1月5日(火)10:00〜")])
@@ -192,6 +212,8 @@ class LabelTest(unittest.TestCase):
         self.assertEqual(self.label("受付開始", "販売期間", "10:00"), ("販売開始", "10:00〜"))
         self.assertEqual(self.label("受付開始", "2回目受付", "17:00"), ("2回目受付の開始", "17:00〜"))
         self.assertEqual(self.label("入金締切", "決済処理を行"), ("入金締切", "23:59まで"))
+        self.assertEqual(self.label("発券開始", "参加券", "18:00", note="12/24(木)18:00頃"), ("参加券の発券開始", "18:00頃"))
+        self.assertEqual(self.label("発券開始", "チケット", "12:00"), ("チケットの発券開始", "12:00〜"))
 
     def test_deadline_time_from_note(self):
         _, text = self.label("受付締切", "受付期間", time="", note="2026年11月10日(火) 20:00~2026年11月20日(金) 各部開始10分後まで")

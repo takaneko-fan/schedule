@@ -1626,13 +1626,14 @@ DEADLINE_LABELS = [
     (PAYMENT_ACTION, "入金締切", None),
     (r"チケット一般発売", "一般発売", None),
     (r"販売開始", "受付開始", None),
+    (r"発券開始", "発券開始", None),  # 「※参加券の発券開始は 12/24（木）18:00頃 を予定しております。」
 ]
 DEADLINE_LABEL_RE = re.compile("|".join(f"({p})" for p, _, _ in DEADLINE_LABELS))
 DEADLINE_DT_RE = re.compile(
     r"(?:(\d{4})[年/]\s*)?(\d{1,2})[月/]\s*(\d{1,2})日?\s*(?:[(（][^)）]{1,6}[)）])?\s*"
     r"(?:(\d{1,2})(?:[:：]\s?(\d{2})|時(?:(\d{2})分)?))?"
 )
-DEADLINE_KINDS = ["受付開始", "受付締切", "当落発表", "入金締切", "一般発売"]
+DEADLINE_KINDS = ["受付開始", "受付締切", "当落発表", "入金締切", "一般発売", "発券開始"]
 # 日時が言葉より前にある支払いの締切（「12月6日(日)23:59までに支払方法で…決済処理を行って」）。言葉より前の「…までに」を読む
 PAYMENT_BEFORE_RE = re.compile(r"までに[^。]{0,40}$")
 # 「◆1回目受付」のような回の見出し。見出し（「★『個別TikTok撮影会』」）が予定名の一部なら、回の方で区別する
@@ -1712,10 +1713,14 @@ def extract_deadlines(post, skipped=None):
         if PAYMENT_RE.search(heading) and pattern != PAYMENT_ACTION:
             continue
         detail = heading or m.group(0)
+        if first_kind == "発券開始":  # 受付の区分の見出しではなく、何を発券するか
+            detail = "参加券" if "参加券" in line else "チケット"
         if ROUND_RE.fullmatch(m.group(0)) and (not heading or normalize(heading) in normalize(event)):
             # 見出しが予定名の一部（2 つの撮影会の受付が同じ日時）なら、どの回の受付かで区別する
             detail = m.group(0)
         note = re.sub(r"^[\s:：>＞】\]★◆■]+", "", text).strip()
+        if first_kind == "発券開始":
+            note = re.sub(r"を予定.*$", "", re.sub(r"^は", "", note)).strip()
         pairs = [(dates[0], first_kind)]
         if last_kind and len(dates) > 1:
             pairs.append((dates[-1], last_kind))
@@ -1737,12 +1742,20 @@ def collect_deadlines(posts, end, today, warnings=None):
     """全記事の申込・締切を、同じもの（種別・日時・イベントが同じ）をまとめて日付順に返す。
     最近の記事で公開日より前の日付として除外したもの（公式の記載ミスの可能性）は warnings に入れる。"""
     seen, rows, skipped = set(), [], []
+    posted = {p["link"]: p["date"] for p in posts}
     for p in sorted(posts, key=lambda p: p["date"], reverse=True):  # 新しい記事の記載を優先
         for r in extract_deadlines(p, skipped):
             key = (r["kind"], r["date"], r["time"], r["event"])
             if r["date"] < end.isoformat() and key not in seen:
                 seen.add(key)
                 rows.append(r)
+    # 発券開始は 1 次・2 次の受付の記事のどれにも同じ日時で書かれるので、同じイベントのものは最初の記事の 1 件にする
+    issue = [r for r in rows if r["kind"] == "発券開始"]
+    for r in issue:
+        if any(o is not r and o in rows and o["date"] == r["date"] and o["time"] == r["time"] and o["url"] != r["url"]
+               and posted[o["url"]] < posted[r["url"]] and shares_phrase(deadline_event(o["event"]), deadline_event(r["event"]), 6)
+               for o in issue):
+            rows.remove(r)
     rows.sort(key=lambda r: (r["date"], time_key(r["time"]), DEADLINE_KINDS.index(r["kind"]), r["event"]))
     if skipped:
         print(f"  記事の公開日より前の日付 {len(skipped)} 件を除外")
@@ -1761,14 +1774,15 @@ X_DEADLINES_PATH = "x_deadlines.json"  # 投稿ごとの読み取り結果（本
 X_DEADLINE_VERSION = 3  # 指示文を変えたら上げる（読み直す）
 X_DEADLINE_MAX_CALLS = 20  # 1 回の更新で AI を呼ぶ上限
 X_DEADLINE_DAYS = 120  # 投稿日からこの日数以内の投稿だけ読む
-X_DEADLINE_WORDS_RE = re.compile(r"受付|販売|先行|抽選|締切|締め切り|予約|申し?込")
+X_DEADLINE_WORDS_RE = re.compile(r"受付|販売|先行|抽選|締切|締め切り|予約|申し?込|発券")
 X_DEADLINE_INSTRUCTION = """あなたはアイドルグループ「高嶺のなでしこ」の公式 X の投稿から、申込・締切（チケットや特典会の受付、抽選、先着販売、
 追加販売、グッズの通信販売の期間など）を読み取る係です。投稿に書かれた日時だけを使い、推測しないでください。
 
-- kind は「受付開始」「受付締切」「当落発表」「入金締切」「一般発売」のどれか。期間（「11/9 21:00〜12/9 23:59」）は受付開始と受付締切の 2 つにする。
+- kind は「受付開始」「受付締切」「当落発表」「入金締切」「一般発売」「発券開始」のどれか。期間（「11/9 21:00〜12/9 23:59」）は受付開始と受付締切の 2 つにする。
   「〜11/23 23:59」のように終わりだけなら受付締切だけ。「抽選販売スタート」など、開始の日時が書かれていないものは入れない。
   一般発売は、投稿に「一般発売」「一般販売」と書かれているときだけ。「販売開始」「発売開始」などは受付開始にする。
   一般発売の期間（「11/7 10:00〜12/6 23:59」）も、始まりを一般発売、終わりを受付締切にする。
+  発券開始は、チケット・参加券の発券（引き取り・分配・表示）の開始の日時が書かれているときだけ。detail は「チケット」か「参加券」。
 - date は YYYY-MM-DD（年が書かれていなければ投稿日から決める）、time は HH:MM（なければ空）。
 - event はイベント名（『』は付けない。グループ名は付けない）、held はイベントの開催日 YYYY-MM-DD（分からなければ空）。
 - detail は受付の区分を短く（「抽選」「先着」「注釈付き指定席」「プラチナ会員先行」「グッズ受注販売」など）。
@@ -1914,6 +1928,8 @@ def deadline_label(row):
     start = kind == "受付開始"
     if kind in ("入金締切", "当落発表", "一般発売") or detail == "支払期日":
         return kind
+    if kind == "発券開始":
+        return f"{detail}の発券開始" if detail in ("参加券", "チケット") else kind
     if "先着" in detail:
         return "先着販売の開始" if start else "先着販売の締切"
     if "抽選" in detail:
@@ -1930,7 +1946,8 @@ def deadline_label(row):
 def deadline_time_text(row):
     """時刻の表記。「21:00〜」「23:59まで」。締切の時刻が記事になければ「各部開始10分後まで」のような原文の表記。"""
     if row["time"]:
-        return row["time"] + ("〜" if row["kind"] in ("受付開始", "一般発売") else "まで" if "締切" in row["kind"] else "")
+        return row["time"] + ("頃" if row["kind"] == "発券開始" and "頃" in row["note"]
+                            else "〜" if row["kind"] in ("受付開始", "一般発売", "発券開始") else "まで" if "締切" in row["kind"] else "")
     if "締切" not in row["kind"]:
         return ""
     m = re.search(r"[~〜～]\s*([^~〜～]+)$", row["note"])
