@@ -32,7 +32,7 @@
 | [`events/`](events/) | これからの予定を 1 件ずつ入れた iCalendar ファイル（Web 版の「カレンダーに追加」用） |
 | [`fetch_schedule.py`](fetch_schedule.py) | 上記のファイルを生成するスクリプト |
 | [`notify.py`](notify.py) | 更新の内容を ntfy で通知するスクリプト |
-| [`remind.py`](remind.py) | 今日締切の申込と、今日始まる先着販売を ntfy で知らせるスクリプト（たかねこリマインド） |
+| [`remind.py`](remind.py) | 今日締切の申込と、今日始まる先着販売・一般発売を ntfy で知らせるスクリプト（たかねこリマインド） |
 | [`CHANGELOG.md`](CHANGELOG.md) | 変更履歴（バージョンごとの主な変更） |
 | [`CLAUDE.md`](CLAUDE.md) | 開発の決まり（言葉、ブランチ、コミット・push の手順など）。Claude Code が自動で読む |
 | [`docs/concept.md`](docs/concept.md) | 構想書（なぜ作るか・基本の考え方） |
@@ -110,7 +110,7 @@ python fetch_schedule.py --start 2026-09-01    # 開始日を指定
 - 上の「安全策」で止まったときなど、実行に失敗すると GitHub から通知メールが届きます。
 - Secrets に `NTFY_TOPIC` を登録すると、予定の追加・変更・削除、申込・締切の追加と記載ミスの可能性、実行の失敗を [ntfy](https://ntfy.sh/) で通知します。トピック名を知っていれば誰でも読めるので、推測されにくい名前にして公開しないでください。
 - Secrets に `HC_PING_URL`（[healthchecks.io](https://healthchecks.io/) の Ping URL）を登録すると、更新のたびに成功・失敗を連絡し、VPS やランナーが止まって更新が動かないときに healthchecks.io から知らせが届きます。実行時刻を変えたら、healthchecks.io の Cron も合わせてください。
-- Secrets に `NTFY_REMIND_TOPIC` を登録すると、毎日 9 時以降の最初の更新で、今日締切の申込（受付締切・入金締切）と今日始まる先着販売を別のトピックに知らせます（たかねこリマインド）。
+- Secrets に `NTFY_REMIND_TOPIC` を登録すると、毎日 9 時以降の最初の更新で、今日締切の申込（受付締切・入金締切）と今日始まる先着販売・一般発売を別のトピックに知らせます（たかねこリマインド）。
 
 ## Web 版で行く予定を決める
 

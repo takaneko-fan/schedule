@@ -37,11 +37,12 @@ class IsTargetTest(unittest.TestCase):
         self.assertTrue(remind.is_target(deadline(kind="受付締切")))
         self.assertTrue(remind.is_target(deadline(kind="入金締切")))
         self.assertTrue(remind.is_target(deadline(kind="受付開始", detail="先着販売期間")))
+        self.assertTrue(remind.is_target(deadline(kind="一般発売", detail="チケット一般発売")))
 
     def test_not_targets(self):
         self.assertFalse(remind.is_target(deadline(kind="受付開始", detail="抽選受付")))
         self.assertFalse(remind.is_target(deadline(kind="当落発表")))
-        self.assertFalse(remind.is_target(deadline(kind="一般発売")))
+        self.assertFalse(remind.is_target(deadline(kind="発券開始")))
 
 
 class BuildMessageTest(unittest.TestCase):
