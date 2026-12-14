@@ -205,9 +205,16 @@
   },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "9c691e5964af604d87771ab9aa44a612f885fcce",
-  "x_items": [],
-  "x_sources": []
+  "x_hash": "fedf191ece25c1a6c35cca0f5a5c743bab6d94ba",
+  "x_items": [
+   "オフィシャル先行はどなたでも申込可能。カメねこエリア指定席・新春チケット（スタンディング）は受付対象外（12/14 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/14",
+    "url": "https://x.com/takanenofficial/status/2132294509077709089"
+   }
+  ]
  },
  "2027-01-16|https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/": {
   "generated": "2026-12-07",
