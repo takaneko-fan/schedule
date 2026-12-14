@@ -14,20 +14,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c071c0c9011b494d@takaneko-data-mine
-DTSTAMP:20261211T082039Z
+DTSTAMP:20261214T091820Z
 DTSTART;TZID=Asia/Tokyo:20270314T140500
 DTEND;TZID=Asia/Tokyo:20270314T160500
-SUMMARY:大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 As
- temoリヴァーレ茨城 vs 大阪マーヴェラス
+SUMMARY:大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 
+ 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJEC
+ T
 LOCATION:日立市池の川さくらアリーナ
 DESCRIPTION:時間: 14:05\n出演: グループ（全員）\nカテゴリ: 
- 公式X\n情報元: https://x.com/takanenofficial/status/21313017110797026
- 14\n\n【参加メモ】\n📣 公式 X の最新情報: チケットは20
- 27年2月1日(月)から販売開始（12/11 の投稿）\n🔗 公式 X: 
- 12/11 https://x.com/takanenofficial/status/2131301711079702614\n🤖 公
- 式の案内と公式 X の投稿を AI が要約したものです。必
- ず情報元で確認してください。
-URL:https://x.com/takanenofficial/status/2131301711079702614
+ ライブ／イベント\n情報元: https://takanenonadeshiko.jp/events/e
+ vent/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%a
+ e%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac
+ 18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/\n\n【参加メモ
+ 】\n📍 会場: 日立市池の川さくらアリーナ\n🕙 当日の
+ 流れ: 14:05 START\nℹ️ その他: 詳細は主催者サイト（https
+ ://www.rivale.astemo.com/）で確認\n📣 公式 X の最新情報: チ
+ ケットは2027年2月1日から販売開始（12/11 の投稿）／高
+ 嶺のなでしこがゲスト出演・パフォーマンスを実施（12
+ /11 の投稿）\n🔗 公式 X: 12/11 https://x.com/takanenofficial/statu
+ s/2131301711079702614\n🤖 公式の案内と公式 X の投稿を AI が
+ 要約したものです。必ず情報元で確認してください。
+URL:https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e
+ 5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82
+ %b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%
+ aa%e3%83%b4%e3%82%a1/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

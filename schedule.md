@@ -92,7 +92,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
 ## 城月菜央
@@ -196,7 +196,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
 ## 涼海すう
@@ -299,7 +299,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-22(日) |  | [✿涼海すう誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%b6%bc%e6%b5%b7%e3%81%99%e3%81%86%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -403,7 +403,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-06-28(月) |  | [✿橋本桃呼誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%a9%8b%e6%9c%ac%e6%a1%83%e5%91%bc%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -518,7 +518,7 @@
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-03-03(水) |  | [✿葉月紗蘭誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e8%91%89%e6%9c%88%e7%b4%97%e8%98%ad%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
 ## 東山恵里沙
@@ -635,7 +635,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-05-28(金) |  | [✿東山恵里沙誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%9d%b1%e5%b1%b1%e6%81%b5%e9%87%8c%e6%b2%99%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -745,7 +745,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-10-30(土) |  | [✿日向端ひな誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%97%a5%e5%90%91%e7%ab%af%e3%81%b2%e3%81%aa%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -851,7 +851,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-10-12(火) |  | [✿松本ももな誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%9d%be%e6%9c%ac%e3%82%82%e3%82%82%e3%81%aa%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -961,7 +961,7 @@
 |  | 2026-12-26(土) | 1部 11:00-12:00（受付終了11:40) 『個別2ショット撮影会』 ／ … ／ 6部 17:20-18:20（受付終了18:00) 『個別2ショット撮影会』 | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ |
 |  | 2027-03-22(月) |  | [✿籾山ひめり誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e7%b1%be%e5%b1%b1%e3%81%b2%e3%82%81%e3%82%8a%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2027-08-07(土) |  | [✿高嶺のなでしこ誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
@@ -1060,9 +1060,12 @@
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
 
-### 2027-03-14(日) [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614)
+### 2027-03-14(日) [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/)
 
-- 📣 公式 X の最新情報: チケットは2027年2月1日(月)から販売開始（[12/11 の投稿](https://x.com/takanenofficial/status/2131301711079702614)）
+- 📍 会場: 日立市池の川さくらアリーナ
+- 🕙 当日の流れ: 14:05 START
+- ℹ️ その他: 詳細は主催者サイト（https://www.rivale.astemo.com/）で確認
+- 📣 公式 X の最新情報: チケットは2027年2月1日から販売開始（[12/11 の投稿](https://x.com/takanenofficial/status/2131301711079702614)）／高嶺のなでしこがゲスト出演・パフォーマンスを実施（[12/11 の投稿](https://x.com/takanenofficial/status/2131301711079702614)）
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
 
@@ -1184,7 +1187,7 @@
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT | グループ（全員） |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA | グループ（全員） |
 |  | 2027-03-03(水) |  | [✿葉月紗蘭誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e8%91%89%e6%9c%88%e7%b4%97%e8%98%ad%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 葉月紗蘭 |
-|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 Astemoリヴァーレ茨城 vs 大阪マーヴェラス](https://x.com/takanenofficial/status/2131301711079702614) | 日立市池の川さくらアリーナ | グループ（全員） |
+|  | 2027-03-14(日) | 14:05 | [大同生命SV.LEAGUE WOMEN レギュラーシーズン 第18節 「Astemoリヴァーレ茨城 vs 大阪マーヴェラス」THANKS PROJECT](https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/) | 日立市池の川さくらアリーナ | グループ（全員） |
 |  | 2027-03-22(月) |  | [✿籾山ひめり誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e7%b1%be%e5%b1%b1%e3%81%b2%e3%82%81%e3%82%8a%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 籾山ひめり |
 |  | 2027-05-28(金) |  | [✿東山恵里沙誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%9d%b1%e5%b1%b1%e6%81%b5%e9%87%8c%e6%b2%99%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 東山恵里沙 |
 |  | 2027-06-28(月) |  | [✿橋本桃呼誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e6%a9%8b%e6%9c%ac%e6%a1%83%e5%91%bc%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 橋本桃呼 |

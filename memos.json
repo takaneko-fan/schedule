@@ -247,15 +247,27 @@
    }
   ]
  },
- "2027-03-14|https://x.com/takanenofficial/status/2131301711079702614": {
-  "generated": "2026-12-11",
-  "hash": "",
-  "memo": {},
+ "2027-03-14|https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/": {
+  "generated": "2026-12-14",
+  "hash": "9ce4a02f92b976ae0f60342b045b6a046a638056",
+  "memo": {
+   "flow": "14:05 START",
+   "items": "",
+   "join": "",
+   "notes": "",
+   "other": "詳細は主催者サイト（https://www.rivale.astemo.com/）で確認",
+   "parts": "",
+   "payment": "",
+   "price": "",
+   "rules": "",
+   "venue": "日立市池の川さくらアリーナ"
+  },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "938e19d87f15a711ab33212aae0745b12b91998b",
+  "x_hash": "239995a03969228eeb6c63cff7751c3ad338d206",
   "x_items": [
-   "チケットは2027年2月1日(月)から販売開始（12/11 の投稿）"
+   "チケットは2027年2月1日から販売開始（12/11 の投稿）",
+   "高嶺のなでしこがゲスト出演・パフォーマンスを実施（12/11 の投稿）"
   ],
   "x_sources": [
    {
