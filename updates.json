@@ -1,5 +1,25 @@
 [
  {
+  "at": "2026-12-14T21:00",
+  "items": [
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-15",
+    "title": "年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
+    "change": "受付締切（3次1回目受付） 12/15(火) 14:00まで",
+    "source": "https://x.com/takanenofficial/status/2132445505867173954",
+    "deadline": {
+     "date": "2026-12-15",
+     "time": "14:00",
+     "kind": "受付締切",
+     "event": "12/26 年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
+     "url": "https://x.com/takanenofficial/status/2132445505867173954"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-13T20:17",
   "items": [
    {
@@ -455,50 +475,6 @@
      "kind": "受付締切",
      "event": "12/26 年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
      "url": "https://x.com/takanenofficial/status/2129848410652225967"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-12-06T18:11",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2027-01-16",
-    "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
-    "change": "OPEN 10:30 / START 11:00 ・ GORILLA HALL",
-    "uid": "390793e31e7fe0a4",
-    "source": "https://x.com/takanenofficial/status/2129503613076791655"
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-13",
-    "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
-    "change": "抽選の締切 12/13(日) 23:59まで",
-    "source": "https://x.com/takanenofficial/status/2129503613076791655",
-    "deadline": {
-     "date": "2026-12-13",
-     "time": "23:59",
-     "kind": "受付締切",
-     "event": "1/16 My-thフェス -アイドル花火- SATELLITE vol.1",
-     "url": "https://x.com/takanenofficial/status/2129503613076791655"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-15",
-    "title": "My-thフェス -アイドル花火- SATELLITE vol.1",
-    "change": "一般発売 12/15(火) 21:00〜",
-    "source": "https://x.com/takanenofficial/status/2129503613076791655",
-    "deadline": {
-     "date": "2026-12-15",
-     "time": "21:00",
-     "kind": "一般発売",
-     "event": "1/16 My-thフェス -アイドル花火- SATELLITE vol.1",
-     "url": "https://x.com/takanenofficial/status/2129503613076791655"
     }
    }
   ]

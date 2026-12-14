@@ -179,16 +179,27 @@
    "venue": "TOC有明Convention Hall WESTホール"
   },
   "model": "gpt-5.6-luna",
-  "x_changes": [],
-  "x_hash": "ace3789f30ef4cc8c10ed35fd542294f44e1950d",
+  "x_changes": [
+   {
+    "field": "join",
+    "old": "2次受付は12/7 17:00～12/10 14:00",
+    "posted": "12/14",
+    "text": "3次1回目受付は12/15(火)14:00まで"
+   }
+  ],
+  "x_hash": "f68363bc27db153bdac5d714d942b53468980d83",
   "x_items": [
-   "1～2部：メンバーセレクト過去衣装、3～4部：「純情乙女のイタズラ宣言」MV衣装、5～6部：私服（12/3 の投稿）",
+   "1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（12/14 の投稿）",
    "TikTok撮影会は全枠完売（12/3 の投稿）"
   ],
   "x_sources": [
    {
     "label": "12/3",
     "url": "https://x.com/takanenofficial/status/2128413944150987135"
+   },
+   {
+    "label": "12/14",
+    "url": "https://x.com/takanenofficial/status/2132445505867173954"
    }
   ]
  },
