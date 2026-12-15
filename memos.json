@@ -1,38 +1,4 @@
 {
- "2026-12-15|https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/": {
-  "generated": "2026-11-25",
-  "hash": "c6ef297ec63a1d2a8f171aec308f402cb15c91f4",
-  "memo": {
-   "flow": "2026年12月15日（火）17:30開場／18:15開演",
-   "items": "",
-   "join": "",
-   "notes": "",
-   "other": "",
-   "parts": "",
-   "payment": "",
-   "price": "",
-   "rules": "",
-   "venue": "ステラボール"
-  },
-  "model": "gpt-5.6-luna",
-  "x_changes": [],
-  "x_hash": "96b0c37ccc0a637e83473ca5dc53fbd58dd654de",
-  "x_items": [
-   "21:00〜終演後物販（12/14 22:15 の投稿）",
-   "終演後特典会は21:00〜22:30（12/14 22:15 の投稿）",
-   "入場時に1ドリンク代が別途必要（12/14 22:15 の投稿）"
-  ],
-  "x_sources": [
-   {
-    "label": "12/14 22:15",
-    "url": "https://x.com/takanenofficial/status/2132464372333375550"
-   },
-   {
-    "label": "12/14 22:15",
-    "url": "https://x.com/takanenofficial/status/2132464541632213433"
-   }
-  ]
- },
  "2026-12-16|https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/": {
   "generated": "2026-11-25",
   "hash": "0163eab6d9452e3bc2dfa81870fa41f8a8f83add",
@@ -183,12 +149,18 @@
    "venue": "TOC有明Convention Hall WESTホール"
   },
   "model": "gpt-5.6-luna",
-  "x_changes": [],
-  "x_hash": "0347b6edb688bc48961ff6bcad11234cb3cd6f52",
+  "x_changes": [
+   {
+    "field": "join",
+    "old": "2次受付は12/7 17:00～12/10 14:00",
+    "posted": "12/15",
+    "text": "3次2回目受付：12/16(水)14:00まで"
+   }
+  ],
+  "x_hash": "11ac6d683b24805c9a3ef7c341cf408fb7a1761f",
   "x_items": [
-   "1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（12/14 の投稿）",
-   "TikTok撮影会は全枠完売（12/3 の投稿）",
-   "キャラアニ・チャンス3次2回目受付：12/16(水)14:00まで（12/15 の投稿）"
+   "着用衣装：1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（12/14 の投稿）",
+   "TikTok撮影会は全枠完売（12/3 の投稿）"
   ],
   "x_sources": [
    {
