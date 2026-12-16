@@ -108,6 +108,9 @@
   .date .wd.sun { color: var(--sun); }
   .badge { display: inline-block; font-size: .7rem; border-radius: 4px; padding: 0 6px; margin-top: 2px; background: var(--accent); color: var(--accent-text); font-weight: 400; }
   .title { font-weight: 600; overflow-wrap: anywhere; }
+  .flag { display: inline-block; font-size: .72rem; font-weight: 700; border-radius: 4px; padding: 0 6px; margin-right: 6px; vertical-align: 1px; border: 1px solid var(--warn); }
+  .flag.stop { background: var(--warn); color: var(--surface); }  /* 中止・延期 */
+  .flag.absent { background: var(--warn-soft); color: var(--warn); }  /* 欠席 */
   .meta { font-size: .85rem; color: var(--muted); overflow-wrap: anywhere; }
   .meta a { color: inherit; }
   .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
@@ -376,6 +379,15 @@ function eventTimeLabel(r) {
 const categoriesOf = r => r.category.split(" / ");
 const MEDIA = ["ラジオ", "テレビ", "配信"];  // fetch_schedule.py の MEDIA_WORDS と同じ種別
 const mediaPrefix = r => categoriesOf(r).filter(c => MEDIA.includes(c)).slice(0, 1).map(c => `【${c}】`).join("");
+// 予定名の先頭の中止・欠席・延期の印（fetch_schedule.py の NOTICE_PREFIX_RE と同じ）。Web 版では予定名から外して札で出す
+const NOTICE_PREFIX_RE = /^【([^】]*(?:中止|欠席|延期))】/;
+function splitNotice(title) {
+  const flags = [];
+  let rest = title, m;
+  while ((m = rest.match(NOTICE_PREFIX_RE))) { flags.push(m[1]); rest = rest.slice(m[0].length).trimStart(); }
+  return { flags, rest };
+}
+const flagHTML = f => `<span class="flag ${/欠席/.test(f) ? "absent" : "stop"}">${esc(f)}</span>`;
 const todayJST = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 
 function esc(s) {
@@ -665,6 +677,7 @@ function eventHTML(r, today) {
   const members = r.members === GROUP ? (categoriesOf(r).includes("画像読み取り") ? "メンバー未記載" : "全員")
     : r.members.split("、").join("・");
   const isGoing = going.has(r.uid);
+  const notice = splitNotice(r.title);
   const cls = ["event", r.date === today && "today", r.date < today && "done", isGoing && "going"].filter(Boolean).join(" ");
   // 「東京都内某所」「オンライン」などは地図で探せないのでリンクを付けない
   const map = r.venue && !/某所|オンライン|未定/.test(r.venue) && `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.venue)}`;
@@ -672,7 +685,7 @@ function eventHTML(r, today) {
     <div class="date">${m}/${d}<span class="wd ${wdClass}">(${esc(r.weekday)})</span>${r.date === today ? '<span class="badge">今日</span>' : ""}</div>
     <div>
       <div class="head">
-        <div class="title">${highlight(mediaPrefix(r) + r.title)}</div>
+        <div class="title">${notice.flags.map(flagHTML).join("")}${highlight(mediaPrefix(r) + notice.rest)}</div>
         ${r.uid && r.date >= today  // 終わった予定は選べない
           ? `<button type="button" class="go" data-uid="${esc(r.uid)}" aria-pressed="${isGoing}">${isGoing ? "★ 行く" : "☆ 行く"}</button>`
           : ""}
