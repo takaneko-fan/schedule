@@ -244,6 +244,15 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class WebNoticePrefixTest(unittest.TestCase):
+    def test_web_uses_same_notice_prefix(self):
+        """Web 版で札にする中止・欠席・延期の印は、fetch_schedule.py が予定名に付ける印と同じ決まりで見分ける。"""
+        import re
+        with open(os.path.join(os.path.dirname(__file__), "..", "index.html"), encoding="utf-8") as f:
+            js = re.search(r"const NOTICE_PREFIX_RE = /(.*)/;", f.read()).group(1)
+        self.assertEqual(js, fs.NOTICE_PREFIX_RE.pattern)
+
+
 class WebGenericWordsTest(unittest.TestCase):
     def test_web_uses_same_generic_words(self):
         """Web 版の申込・締切の結び付けは、どの予定にも付く語を fetch_schedule.py と同じ決まりで除く。"""

@@ -30,7 +30,7 @@ class WebSearchTest(unittest.TestCase):
 
     def test_title_and_venue_are_highlighted_and_escaped(self):
         """予定名と会場は highlight を通す（highlight はエスケープも行う）。"""
-        self.assertIn("${highlight(mediaPrefix(r) + r.title)}", PAGE)
+        self.assertIn("${highlight(mediaPrefix(r) + notice.rest)}", PAGE)  # 中止・欠席の印は札にして外す
         self.assertIn("${highlight(r.venue)}", PAGE)
         body = re.search(r"function highlight\(text\) \{(.*?)\n\}", PAGE, re.S).group(1)
         self.assertIn("esc(ch)", body)
