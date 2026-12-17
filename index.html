@@ -115,8 +115,9 @@
   .meta a { color: inherit; }
   .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
   .tag { font-size: .72rem; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; color: var(--muted); }
-  .links { font-size: .8rem; margin-top: 4px; display: flex; gap: 12px; }
+  .links { font-size: .8rem; margin-top: 4px; display: flex; flex-wrap: wrap; gap: 0 12px; }
   .links a { color: var(--accent); }
+  .links button { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }
   .meta .perform { color: var(--accent); font-weight: 700; white-space: nowrap; }
   details.memo { margin-top: 6px; font-size: .82rem; }
   details.memo summary { cursor: pointer; color: var(--accent); width: fit-content; }
@@ -279,6 +280,7 @@
     <a href="https://github.com/takaneko-fan/schedule">GitHub</a> ・ <a href="schedule.csv">CSV</a> ・ <a class="version" href="https://github.com/takaneko-fan/schedule/blob/main/CHANGELOG.md">v1.4.1</a>
     <p class="legal">
       本サイトは公式・所属事務所とは関係のない非公式のファンメイドサイトです。
+      「経路」を押すと、現在地（または入力した出発駅）を Yahoo!乗換案内に渡して検索します。現在地は保存しません。
       公式・権利者の方から掲載停止等のご要望があった場合は、速やかに対応・削除いたします。
       連絡先: <a href="mailto:takaneko-fan@proton.me">takaneko-fan@proton.me</a>
       詳しくは <a href="https://github.com/takaneko-fan/schedule#情報の取り扱いについて">情報の取り扱いについて</a> をご覧ください。
@@ -292,6 +294,8 @@ const GROUP = "グループ（全員）";
 const PREFS_KEY = "takaneko-schedule-prefs";
 const GOING_KEY = "takaneko-schedule-going";  // 「行く」の印を付けた予定の uid（このブラウザの中だけに保存）
 const ADDED_KEY = "takaneko-schedule-added";  // 「カレンダーに追加」を押した予定の uid（二重登録を避けるため）
+
+const STATION_KEY = "takaneko-schedule-station";  // 現在地を使えないときに入力した出発駅（このブラウザの中だけに保存）
 
 const state = { member: "", categories: [], includeGroup: true, showDone: false, goingOnly: false };
 const UPDATES_SEEN_KEY = "takaneko-schedule-updates-seen";  // 前に「最近の更新」を見たときの一番新しい記録の時刻（新着の印に使う）
@@ -669,6 +673,109 @@ function performHTML(r) {
   return url ? `<a class="perform" href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<b class="perform">${text}</b>`;
 }
 
+// ---- 経路（Yahoo!乗換案内） ----
+// [会場名に含まれる語, Yahoo!乗換案内に渡す名前]。会場名をそのまま渡すと、エラーにならずに別の場所（「イオンモール常滑 …」→ 長野市など）へ
+// 案内されることがあるので、行き先が合うと確かめた会場だけに「経路」を出す。足し方は docs/operations.md の「経路を出す会場を足す」
+const ROUTE_PLACES = [
+  ["豊洲PIT", "豊洲PIT"],
+  ["ヒューリックホール東京", "ヒューリックホール東京"],
+  ["KT Zepp Yokohama", "KTZeppYokohama"],
+  ["Zepp Shinjuku", "ZeppShinjuku"],
+  ["Zepp DiverCity", "Zepp DiverCity"],
+  ["HMV&BOOKS SHIBUYA", "HMV&BOOKS SHIBUYA"],
+  ["TOC有明", "TOC有明"],
+  ["GORILLA HALL OSAKA", "GORILLA HALL OSAKA"],
+  ["池の川さくらアリーナ", "池の川さくらアリーナ"],
+  ["Spotify O-EAST", "Spotify O-EAST"],
+  ["Spotify O-WEST", "Spotify O-WEST"],
+  ["Veats Shibuya", "Veats Shibuya"],
+  ["GARDEN 新木場 FACTORY", "GARDEN 新木場 FACTORY"],
+  ["横浜アリーナ", "横浜アリーナ"],
+  ["東京ガーデンシアター", "東京ガーデンシアター"],
+  ["ステラボール", "ステラボール"],
+  ["大崎ブライトコアホール", "大崎ブライトコアホール"],
+  ["シティホール&ギャラリー五反田", "シティホール&ギャラリー五反田"],
+  ["ベルサール西新宿", "ベルサール西新宿"],
+  ["ベルサール飯田橋駅前", "ベルサール飯田橋駅前"],
+  ["埼玉スタジアム2002", "埼玉スタジアム2002"],
+  ["イオンレイクタウンmori", "イオンレイクタウンmori"],
+  ["イオンモールむさし村山", "イオンモールむさし村山"],
+  ["イオンモール常滑", "イオンモール常滑"],
+  ["ららぽーとTOKYO-BAY North Gate", "ららぽーとTOKYO-BAY North Gate"],
+  ["ららぽーと立川立飛", "ららぽーと立川立飛"],
+  ["アリオ橋本", "アリオ橋本"],
+];
+// 経路の行き先。番組、中止・延期の予定、会場が複数の予定（「A / B」）、確かめていない会場には出さない
+function routePlace(r) {
+  if (!r.venue || r.venue.includes(" / ") || mediaPrefix(r)) return "";
+  if (splitNotice(r.title).flags.some(f => !/欠席/.test(f))) return "";
+  const venue = searchNorm(r.venue);
+  return ROUTE_PLACES.find(([key]) => venue.includes(searchNorm(key)))?.[1] || "";
+}
+// 到着時刻。開場の 30 分前、開場がなければ開始の 60 分前。部ごとの時刻（time_note）は最初の部で決める。
+// 時刻がないとき、当日でその時刻を過ぎたときは空（時刻を指定せずに検索する）
+function routeArrival(r) {
+  let time = r.open || r.start, isOpen = Boolean(r.open);
+  if (r.time_note) {
+    const part = r.time_note.split("／")[0];
+    const m = part.match(/\d{1,2}:\d{2}/);
+    time = m ? m[0] : "";
+    isOpen = Boolean(m) && /OPEN|開場/.test(part.slice(0, m.index));
+  }
+  if (!time) return "";
+  const [h, m] = time.split(":").map(Number);
+  const t = h * 60 + m - (isOpen ? 30 : 60);
+  if (!(t >= 0 && t < 24 * 60)) return "";
+  const at = `${String(Math.floor(t / 60)).padStart(2, "0")}:${String(t % 60).padStart(2, "0")}`;
+  const now = new Date().toLocaleTimeString("sv-SE", { timeZone: "Asia/Tokyo", hour: "2-digit", minute: "2-digit" });
+  return r.date === todayJST() && at <= now ? "" : at;
+}
+const routeLabel = r => { const at = routeArrival(r); return at ? `経路(${at}着)` : "経路"; };
+// from は { from: "現在地", flatlon: "緯度,経度" } か { from: 駅名 }
+function routeURL(r, from) {
+  const q = new URLSearchParams({ ...from, to: routePlace(r) });
+  const at = routeArrival(r);
+  if (at) {
+    const [y, m, d] = r.date.split("-");
+    Object.entries({ y, m, d, hh: at.slice(0, 2), m1: at[3], m2: at[4], type: "4" }).forEach(([k, v]) => q.set(k, v));  // type=4 は到着時刻の指定
+  }
+  return `https://transit.yahoo.co.jp/search/result?${q}`;
+}
+function openRoute(r, btn) {
+  // 新しいタブで開く。現在地を待つ間に押してから時間がたつと、ブラウザがタブを開くのを止めることがある。
+  // そのときは、押せば開くリンクに置き換える（先に空のタブを開くと、位置情報の許可の画面が隠れるので開かない）
+  const go = from => {
+    btn.disabled = false;
+    btn.textContent = routeLabel(r);
+    const url = routeURL(r, from);
+    const tab = window.open("", "_blank");
+    if (tab) { tab.opener = null; tab.location.href = url; return; }
+    const link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "経路を開く ↗";
+    btn.replaceWith(link);
+  };
+  const askStation = () => {
+    btn.disabled = false;
+    btn.textContent = routeLabel(r);
+    let saved = "";
+    try { saved = localStorage.getItem(STATION_KEY) || ""; } catch (e) { /* 無視 */ }
+    const station = (window.prompt("現在地を取得できませんでした。出発駅を入力してください", saved) || "").trim();
+    if (!station) return;
+    try { localStorage.setItem(STATION_KEY, station); } catch (e) { /* 無視 */ }
+    go({ from: station });
+  };
+  if (!navigator.geolocation) { askStation(); return; }
+  btn.disabled = true;
+  btn.textContent = "現在地を確認中…";
+  // 渡す位置は小数 4 桁（10m ほど）まで。確認を待つ間に位置を保存したり、ほかへ送ったりはしない
+  navigator.geolocation.getCurrentPosition(
+    pos => go({ from: "現在地", flatlon: `${pos.coords.latitude.toFixed(4)},${pos.coords.longitude.toFixed(4)}` }),
+    askStation, { timeout: 10000, maximumAge: 60000 });
+}
+
 function eventHTML(r, today) {
   const [, m, d] = r.date.split("-").map(Number);
   const wdClass = r.weekday === "土" ? "sat" : r.weekday === "日" ? "sun" : "";
@@ -700,6 +807,7 @@ function eventHTML(r, today) {
         ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">情報元</a>` : ""}
         ${r.venue_url ? `<a href="${esc(r.venue_url)}" target="_blank" rel="noopener">会場の情報元</a>` : ""}
         ${map ? `<a href="${esc(map)}" target="_blank" rel="noopener">地図</a>` : ""}
+        ${r.uid && r.date >= today && routePlace(r) ? `<button type="button" class="route" data-uid="${esc(r.uid)}">${routeLabel(r)}</button>` : ""}
         ${r.uid && r.date >= today ? `<a href="events/${esc(r.uid)}.ics" class="add" data-uid="${esc(r.uid)}">${added.has(r.uid) ? "カレンダーに追加済み" : "カレンダーに追加"}</a>` : ""}
       </div>
       ${deadlinesHTML(r, today)}
@@ -930,6 +1038,12 @@ document.getElementById("list").addEventListener("click", e => {
     added.add(link.dataset.uid);
     savePrefs();
     setTimeout(update, 0);
+    return;
+  }
+  const route = e.target.closest("button.route");
+  if (route) {
+    const r = rows.find(x => x.uid === route.dataset.uid);
+    if (r) openRoute(r, route);
     return;
   }
   const btn = e.target.closest("button.go");
