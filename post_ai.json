@@ -1117,37 +1117,5 @@
  "https://takanenonadeshiko.jp/%e7%b1%be%e5%b1%b1%e3%81%b2%e3%82%81%e3%82%8a%e3%81%ae%e6%b4%bb%e5%8b%95%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%94%e5%a0%b1%e5%91%8a/": {
   "hash": "6b95369b3e668f620b3da56825a42f73136dd3ab",
   "events": []
- },
- "https://takanenonadeshiko.jp/miagerutabinikoiwosuru-1221-talk/": {
-  "hash": "569555f955bc7b7c44b14bbcb875158944b18760",
-  "events": []
- },
- "https://takanenonadeshiko.jp/miagerutabinikoiwosuru-1221-sign/": {
-  "hash": "cd8acd6b5f849fd6f0aa17cdace986f370de861b",
-  "events": [
-   {
-    "date": "2025-12-21",
-    "weekday": "日",
-    "open": "",
-    "start": "14:20",
-    "end": "15:20",
-    "time_note": "",
-    "title": "高嶺のなでしこ 1st ALBUM 「見上げるたびに、恋をする。」発売記念オンラインサイン会",
-    "category": "お知らせ記事",
-    "members": "涼海すう、橋本桃呼、東山恵里沙、籾山ひめり",
-    "venue": "",
-    "url": "https://takanenonadeshiko.jp/miagerutabinikoiwosuru-1221-sign/",
-    "names": [
-     "高嶺のなでしこ 1st ALBUM 「見上げるたびに、恋をする。」発売記念オンラインサイン会"
-    ],
-    "media": "配信",
-    "station": "SHOWROOM",
-    "ai": true
-   }
-  ]
- },
- "https://takanenonadeshiko.jp/miagerutabinikoiwosuru-1221-tyuusen/": {
-  "hash": "f20a40e58994a5fa33337f211b2b79c643875acf",
-  "events": []
  }
 }

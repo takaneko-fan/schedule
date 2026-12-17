@@ -1,39 +1,4 @@
 {
- "2026-12-17|https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/": {
-  "generated": "2026-11-25",
-  "hash": "a5cb932cc9d0c35d0dce5466a62f89778884d9b8",
-  "memo": {
-   "flow": "18:30〜／19:30〜",
-   "items": "",
-   "join": "",
-   "notes": "",
-   "other": "詳細は主催者サイト（https://www.hmv.co.jp/）で確認",
-   "parts": "18:30〜：日向端・籾山／19:30〜：橋本・葉月",
-   "payment": "",
-   "price": "",
-   "rules": "",
-   "venue": "HMV&BOOKS SHIBUYA 6FイベントスペースA"
-  },
-  "model": "gpt-5.6-luna",
-  "x_changes": [],
-  "x_hash": "d80c698a67460b381ab71a5355bc66ae52d32227",
-  "x_items": [
-   "当日券を16:00から販売（12/17 の投稿）",
-   "1冊券：サインなし通常本をメンバー1人から手渡し（11/20 の投稿）",
-   "2冊券：事前サイン本1冊をメンバー1人から手渡し、通常本1冊をスタッフからお渡し。ポストカード1枚付き（11/20 の投稿）",
-   "3冊券：2ショットスマホ撮影、事前サイン本1冊、通常本2冊、ポストカード1枚（11/20 の投稿）"
-  ],
-  "x_sources": [
-   {
-    "label": "11/20",
-    "url": "https://x.com/takanenofficial/status/2123665141783019785"
-   },
-   {
-    "label": "12/17",
-    "url": "https://x.com/takanenofficial/status/2133419417686172106"
-   }
-  ]
- },
  "2026-12-20|https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/": {
   "generated": "2026-11-26",
   "hash": "7180f4cc1a5f5f204aee8398993a049a3bfdcdf5",
@@ -123,13 +88,17 @@
   },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "dde7d8795ecf65f8288c10cbbfea2faf8a6dcc69",
+  "x_hash": "d3a545ae2310a7daa80e9486bd5a815f1f2aaa0e",
   "x_items": [
-   "1～2部：メンバーセレクト過去衣装、3～4部：「純情乙女のイタズラ宣言」MV衣装、5～6部：私服（12/16 の投稿）",
+   "着用衣装：1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（12/1 の投稿）",
    "TikTok撮影会は全枠完売（12/3 の投稿）",
-   "参加券の残り枠がわずか（12/16 の投稿）"
+   "参加券の枠数は残りわずか（12/16 の投稿）"
   ],
   "x_sources": [
+   {
+    "label": "12/1",
+    "url": "https://x.com/takanenofficial/status/2127674057730486686"
+   },
    {
     "label": "12/3",
     "url": "https://x.com/takanenofficial/status/2128413944150987135"
@@ -157,16 +126,9 @@
   },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "fedf191ece25c1a6c35cca0f5a5c743bab6d94ba",
-  "x_items": [
-   "オフィシャル先行はどなたでも申込可能。カメねこエリア指定席・新春チケット（スタンディング）は受付対象外（12/14 の投稿）"
-  ],
-  "x_sources": [
-   {
-    "label": "12/14",
-    "url": "https://x.com/takanenofficial/status/2132294509077709089"
-   }
-  ]
+  "x_hash": "f001444821a5416518b6f44de2be1df969cb9fd2",
+  "x_items": [],
+  "x_sources": []
  },
  "2027-01-16|https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/": {
   "generated": "2026-12-07",
