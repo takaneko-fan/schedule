@@ -71,6 +71,8 @@ Actions の checkout で消えないよう、リポジトリの外（`~/.local/s
 
 Web 版の申込・締切の一覧、たかねこリマインド、`deadlines.md`・`deadlines.ics` の予定名は `label`・`time_text`・`event_short` を使います。Web 版では、1 つの予定に別々のイベント（サイン会とお話し会など）の申込が結び付いているとき、共通部分を除いた名前（「サイン会」「お話し会」）を添えます（`deadlineParts`）。名前は先頭の月日・『』「」・・空白・末尾の「のご案内」を除いて比べ、先頭の共通部分と、4 文字以上なら末尾の共通部分も除きます。残りに「2次受付」のような受付の回の言葉があればそれだけを、なければ 20 文字までを出し、残りがなければ付けません。開催日の違う申込が結び付いたときは「11/20 の回」のように月日で区別します。
 
+経路: `ROUTE_PLACES`（会場名に含まれる語 → Yahoo!乗換案内に渡す名前）に当たる会場だけに出す（`routePlace`。比べ方は検索と同じ `searchNorm`）。到着時刻は `routeArrival` が `open`・`start`・`time_note` の最初の部から決め、`routeURL` が `https://transit.yahoo.co.jp/search/result` の `from`・`flatlon`（緯度,経度）・`to`・`y`・`m`・`d`・`hh`・`m1`・`m2`・`type=4`（到着時刻の指定）にする。押すと `openRoute` が位置情報を聞き、新しいタブで開く。現在地を待つ間に時間がたってブラウザがタブを止めたときは、ボタンを「経路を開く ↗」のリンクに置き換える（先に空のタブを開くと位置情報の許可の画面が隠れるので、待った後に開く）。位置を使えなければ出発駅を聞き、localStorage（`takaneko-schedule-station`）に覚える。この URL の形は公式の仕様が見つからず、実際の動きで確かめたもの。
+
 印の保存と片付け:
 
 - 「行く」と「追加済み」は localStorage（`takaneko-schedule-going`、`takaneko-schedule-added`）に uid の配列で保存する。サーバーには送らない。端末・ブラウザごとに別。
