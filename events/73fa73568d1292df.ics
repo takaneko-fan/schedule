@@ -14,7 +14,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:73fa73568d1292df@takaneko-data-mine
-DTSTAMP:20261210T123118Z
+DTSTAMP:20261219T145112Z
 DTSTART;TZID=Asia/Tokyo:20261220T120000
 DTEND;TZID=Asia/Tokyo:20261220T140000
 SUMMARY:YORU-FES vol.12
@@ -24,13 +24,13 @@ DESCRIPTION:時間: OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00\
  n情報元: https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/\n\n
  【参加メモ】\n📍 会場: KT Zepp Yokohama\n🕙 当日の流れ: 2
  026年12月20日（日）OPEN 11:00／START 12:00\n📣 公式 X の最新
- 情報: チケット料金：前方8\,500円、一般3\,500円、女性3\,
- 000円。早割2\,000円（14時までの入場必須）（12/10 の投稿
- ）／高嶺のなでしこ出演後、20:30から終演後物販。終演
- 後特典会の予定あり（12/10 の投稿）\n🔗 公式 X: 12/10・
- 出演時間 https://x.com/takanenofficial/status/2131003499978821851\n
- 🤖 公式の案内と公式 X の投稿を AI が要約したもので
- す。必ず情報元で確認してください。
+ 情報: 前方チケット8\,500円、一般3\,500円、女性3\,000円（
+ 12/19 の投稿）／早割チケットは2\,000円（14時までの入場
+ 必須）（12/19 の投稿）／20:30〜終演後物販（12/19 の投稿
+ ）／終演後特典会は20:30〜21:55の予定（12/19 の投稿）\n
+ 🔗 公式 X: 12/19・出演時間 https://x.com/takanenofficial/status/2
+ 134298960898691317\n🤖 公式の案内と公式 X の投稿を AI が要
+ 約したものです。必ず情報元で確認してください。
 URL:https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
