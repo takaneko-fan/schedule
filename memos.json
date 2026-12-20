@@ -1,35 +1,4 @@
 {
- "2026-12-20|https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/": {
-  "generated": "2026-11-26",
-  "hash": "7180f4cc1a5f5f204aee8398993a049a3bfdcdf5",
-  "memo": {
-   "flow": "2026年12月20日（日）OPEN 11:00／START 12:00",
-   "items": "",
-   "join": "",
-   "notes": "",
-   "other": "",
-   "parts": "",
-   "payment": "",
-   "price": "",
-   "rules": "",
-   "venue": "KT Zepp Yokohama"
-  },
-  "model": "gpt-5.6-luna",
-  "x_changes": [],
-  "x_hash": "21cf04228c82241accb9a06010d2e325b7cbc8a0",
-  "x_items": [
-   "前方チケット8,500円、一般3,500円、女性3,000円（12/19 の投稿）",
-   "早割チケットは2,000円（14時までの入場必須）（12/19 の投稿）",
-   "20:30〜終演後物販（12/19 の投稿）",
-   "終演後特典会は20:30〜21:55の予定（12/19 の投稿）"
-  ],
-  "x_sources": [
-   {
-    "label": "12/19",
-    "url": "https://x.com/takanenofficial/status/2134298960898691317"
-   }
-  ]
- },
  "2026-12-24|https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/": {
   "generated": "2026-11-22",
   "hash": "f38f3195f58f99aaa16636251a27ede4801790b4",
