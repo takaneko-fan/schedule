@@ -473,6 +473,41 @@ class SameEventStrictlyTest(unittest.TestCase):
         self.assertFalse(fs.same_event_strictly(news, row(title="ニューアルバム『A World in Our Colors』リリース記念イベント")))
 
 
+class SpaceMakeGroupsTest(unittest.TestCase):
+    """12/27 の SPACE MAKE: 「✿開催日：」の行の後ろに、昼の 5 人と夜の 3 人の「実施メンバー」と時間が続く記事。"""
+
+    def article(self):
+        lines = ["1対1のコミュニケーションが実現するライブトーク（ビデオ通話）サービス「SPACE MAKE」にて開催致します。",
+                 "✿開催日：2026年12月27日(日)",
+                 "実施メンバー：涼海すう、橋本桃呼、葉月紗蘭、松本ももな、籾山ひめり",
+                 *[f"{c}{t}" for c, t in zip("①②③④⑤⑥⑦⑧", ["11:30~12:00", "12:05~12:35", "12:45~13:15", "13:20~13:50",
+                                                          "14:00~14:30", "14:35~15:05", "15:15~15:45", "15:50~16:20"])],
+                 "実施メンバー：城月菜央、東山恵里沙、日向端ひな",
+                 *[f"{c}{t}" for c, t in zip("①②③④⑤⑥⑦⑧", ["17:00~17:30", "17:35~18:05", "18:15~18:45", "18:50~19:20",
+                                                          "19:30~20:00", "20:05~20:35", "20:45~21:15", "21:20~21:50"])],
+                 "✿開催形式", "SPACE MAKEを使用して行います。",
+                 "✿販売開始", "2026年12月22日(火)21:00~ 高嶺のなでしこ公式LINE上より販売。"]
+        return {"date": "2026-12-21T21:24:55", "link": "https://example.invalid/news/45",
+                "title": {"rendered": "✿高嶺のなでしこメンバーとオンライン個別お話し会のお知らせ✿"},
+                "content": {"rendered": "".join(f"<p>{ln}</p>" for ln in lines)}}
+
+    def test_each_group_is_own_event(self):
+        rows = [fs.post_item_to_row(it) for it in fs.extract_post_items(self.article())]
+        self.assertEqual([(r["date"], r["members"], r["time_note"]) for r in rows], [
+            ("2026-12-27", "涼海すう、橋本桃呼、葉月紗蘭、松本ももな、籾山ひめり", "①11:30~12:00 ／ … ／ ⑧15:50~16:20"),
+            ("2026-12-27", "城月菜央、東山恵里沙、日向端ひな", "①17:00~17:30 ／ … ／ ⑧21:20~21:50"),
+        ])
+
+    def test_groups_are_not_merged(self):
+        rows = [fs.post_item_to_row(it) for it in fs.extract_post_items(self.article())]
+        merged = quiet(fs.merge_post_rows, [], rows)
+        self.assertEqual([r["members"] for r in merged], [r["members"] for r in rows])
+
+    def test_member_groups_stop_at_other_line(self):
+        self.assertEqual(fs.member_groups(["実施メンバー：城月菜央", "①18:00-18:30", "✿開催形式", "実施メンバー：涼海すう"]),
+                         [["実施メンバー：城月菜央", "①18:00-18:30"]])
+
+
 class WarnDuplicatesTest(unittest.TestCase):
     def test_same_members_and_times_are_reported(self):
         parts = "①18:00-18:30 ／ … ／ ⑥21:00-21:30"

@@ -237,7 +237,8 @@ def build_rows(events, with_detail=True):
 # ---- お知らせ記事（カレンダー未掲載の予定）からの抽出 ----
 
 POST_DATE_RE = re.compile(
-    r"^[■◆●・\s【]*(?:(\d{4})年\s*)?(\d{1,2})月\s*(\d{1,2})日\s*[(（]([^)）]{1,6})[)）]】?\s*"
+    # 「✿開催日：2026年12月27日(日)」のような見出し付きの日付の行も読む（SPACE MAKE の記事）
+    r"^[■◆●・\s【]*(?:✿?開催日\s*[:：]\s*)?(?:(\d{4})年\s*)?(\d{1,2})月\s*(\d{1,2})日\s*[(（]([^)）]{1,6})[)）]】?\s*"
 )
 ANY_DATE_RE = re.compile(r"\d{1,2}月\s*\d{1,2}日|\d{1,2}/\d{1,2}")
 # 予定ではなく販売・受付・締切などの告知行
@@ -331,12 +332,28 @@ def extract_post_items(post):
             # 2) 「10月11日(日)　ミニライブ&グループ特典会@イオンモール幕張新都心」形式
             items.append({"date": d, "title": rest, "context": [], "post_title": post_event_title(title)})
         elif context and re.match(MEMBER_LINE_RE, context[0]):
-            # 3) 日付行の直後に「実施メンバー：…」が続く形式（SPACE MAKE など）
-            items.append({"date": d, "title": post_event_title(title), "context": context})
+            # 3) 日付行の直後に「実施メンバー：…」が続く形式（SPACE MAKE など）。
+            # 「実施メンバー：…」と時間の行の組が複数続くとき（12/27 の SPACE MAKE: 昼の 5 人・夜の 3 人）は、組ごとに別の予定にする
+            for group in member_groups(lines[i + 1:]):
+                items.append({"date": d, "title": post_event_title(title), "context": group})
     for it in items:
         it["url"] = post["link"]
         it["post_text"] = " ".join(lines)
     return items
+
+
+def member_groups(lines):
+    """日付行の後ろの「実施メンバー：…」と、それに続く時間の行（「①11:30~12:00」など）を組ごとに分ける。
+    メンバーの行でも時間の行でもない行（「✿開催形式」など）で終わる。"""
+    groups = []
+    for ln in lines:
+        if re.match(MEMBER_LINE_RE, ln):
+            groups.append([ln])
+        elif groups and (PART_RE.match(ln) or re.match(r"^\d{1,2}[:：]\d{2}", ln)):
+            groups[-1].append(ln)
+        else:
+            break
+    return groups
 
 
 # 日付の後ろが「東京：TOC有明Convention Hall WESTホール」「大阪：難波御堂筋ホール ホール10　10：00～」のような
@@ -1408,6 +1425,12 @@ def oldest_post_first(post_rows, posts):
     return sorted(post_rows, key=lambda r: (r["date"], published.get(r["url"], "")))
 
 
+def same_post_other_group(a, b):
+    """同じ記事から読んだ、担当メンバーの違う組の予定か（12/27 の SPACE MAKE: 昼の 5 人・夜の 3 人）。別の予定として残す。"""
+    return (a["url"] == b["url"] and a["category"] == b["category"] == POST_CATEGORY
+            and GROUP not in (a["members"], b["members"]) and a["members"] != b["members"])
+
+
 def merge_post_rows(rows, post_rows):
     """カレンダーと同じ予定は統合し、カレンダーにないものだけ追加する。"""
     added = []
@@ -1415,7 +1438,7 @@ def merge_post_rows(rows, post_rows):
         # 発売日とその日のリリースイベントは別の予定として残す
         # 発売日の行・店舗のキャンペーンと、その日のイベントは別の予定として残す
         same_day = [r for r in rows + added if r["date"] == pr["date"] and is_release(r) == is_release(pr)
-                    and is_campaign(r) == is_campaign(pr)]
+                    and is_campaign(r) == is_campaign(pr) and not same_post_other_group(r, pr)]
         # 同じ予定の候補は 2 段階で探す。まず、どの予定にも付く語を除いた予定名・会場で（strict）。
         # なければ、除かずに比べる（loose。「個別特典会」と「個別イベント」のような言い換えを拾う）が、
         # 候補が 1 件に決まるときだけ使う。2 件以上なら取り違えないよう、まとめずに別の予定として残す
