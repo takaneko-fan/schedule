@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-22T09:17",
+  "items": [
+   {
+    "level": "important",
+    "kind": "時刻変更",
+    "date": "2026-12-27",
+    "title": "メンバーとオンライン個別お話し会",
+    "change": "11:30〜16:20 → ①11:30~12:00 ／ … ／ ⑧15:50~16:20",
+    "uid": "a3b5c794516980c9",
+    "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
+   },
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2026-12-27",
+    "title": "メンバーとオンライン個別お話し会",
+    "change": "①17:00~17:30 ／ … ／ ⑧21:20~21:50",
+    "uid": "c702f7b737763fbb",
+    "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
+   }
+  ]
+ },
+ {
   "at": "2026-12-21T22:18",
   "items": [
    {
@@ -58,166 +81,6 @@
     "change": "",
     "uid": "3eeb8ec2d016cf84",
     "source": "https://x.com/takanenofficial/status/2132702227357909422"
-   }
-  ]
- },
- {
-  "at": "2026-12-14T21:17",
-  "items": [
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-14",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "1回目受付の開始 12/14(月) 17:00〜",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-14",
-     "time": "17:00",
-     "kind": "受付開始",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-15",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "当落発表 12/15(火) 15:00",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-15",
-     "time": "15:00",
-     "kind": "当落発表",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-15",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "2回目受付の開始 12/15(火) 17:00〜",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-15",
-     "time": "17:00",
-     "kind": "受付開始",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-16",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "2回目受付の締切 12/16(水) 14:00まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-16",
-     "time": "14:00",
-     "kind": "受付締切",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-16",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "当落発表 12/16(水) 15:00",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-16",
-     "time": "15:00",
-     "kind": "当落発表",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-16",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "3回目受付の開始 12/16(水) 17:00〜",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-16",
-     "time": "17:00",
-     "kind": "受付開始",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-17",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "3回目受付の締切 12/17(木) 14:00まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-17",
-     "time": "14:00",
-     "kind": "受付締切",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-17",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "当落発表 12/17(木) 15:00",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-17",
-     "time": "15:00",
-     "kind": "当落発表",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   },
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-19",
-    "title": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラ…",
-    "change": "入金締切 12/19(土) 23:59まで",
-    "source": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/",
-    "deadline": {
-     "date": "2026-12-19",
-     "time": "23:59",
-     "kind": "入金締切",
-     "event": "年末大感謝祭 2026『個別2ショット撮影会』『個別TikTok撮影会』キャラアニ・チャンス 3次受付のご案内",
-     "url": "https://takanenonadeshiko.jp/takaneko-satsueikai-261226-3/"
-    }
-   }
-  ]
- },
- {
-  "at": "2026-12-14T21:00",
-  "items": [
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-15",
-    "title": "年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
-    "change": "受付締切（3次1回目受付） 12/15(火) 14:00まで",
-    "source": "https://x.com/takanenofficial/status/2132445505867173954",
-    "deadline": {
-     "date": "2026-12-15",
-     "time": "14:00",
-     "kind": "受付締切",
-     "event": "12/26 年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
-     "url": "https://x.com/takanenofficial/status/2132445505867173954"
-    }
    }
   ]
  }
