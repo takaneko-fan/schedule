@@ -14,22 +14,26 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d8aafc203918efc6@takaneko-data-mine
-DTSTAMP:20261222T125117Z
+DTSTAMP:20261223T071734Z
 DTSTART;TZID=Asia/Tokyo:20270117T110000
 DTEND;TZID=Asia/Tokyo:20270117T130000
-SUMMARY:IDOL ∞ INFINITY KYOTO SP
+SUMMARY:IDOL∞INFINITY KYOTO SP
 LOCATION:KBSホール
 DESCRIPTION:時間: OPEN 10:30 / START 11:00 ／ 🎤 出演 17:20〜17:45\
- n出演: グループ（全員）\nカテゴリ: 公式X\n情報元: https
- ://x.com/takanenofficial/status/2135355926840545354\n\n【参加メモ】\
- n📣 公式 X の最新情報: 高嶺のなでしこ並行物販：17:50
- 〜18:50、物販場所：C（12/22 の投稿）／前売り券：一般3\
- ,000円、前方7\,000円。当日は各券種＋1\,000円（12/22 の投
- 稿）／入場時に別途1ドリンク代が必要（12/22 の投稿）\
- n🔗 公式 X: 12/22・出演時間 https://x.com/takanenofficial/status/
- 2135355926840545354\n🤖 公式の案内と公式 X の投稿を AI が
- 要約したものです。必ず情報元で確認してください。
-URL:https://x.com/takanenofficial/status/2135355926840545354
+ n出演: グループ（全員）\nカテゴリ: ライブ／イベント\
+ n情報元: https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinit
+ y-kyoto-sp/\n\n【参加メモ】\n📍 会場: KBSホール\n🕙 当日
+ の流れ: 2027年1月17日（日）OPEN 10:30／START 11:00\n🎫 参加
+ 方法・当日券: チケットはTicketDiveで販売\n📣 公式 X の
+ 最新情報: 高嶺のなでしこ並行物販：17:50〜18:50、物販
+ 場所：C（12/22 の投稿）／前売り券は一般3\,000円、前方7
+ \,000円。当日は各券種＋1\,000円（12/22 の投稿）／入場時
+ に別途1ドリンク代が必要（12/22 の投稿）\n🔗 公式 X: 12
+ /22・出演時間 https://x.com/takanenofficial/status/213535592684054535
+ 4\n🤖 公式の案内と公式 X の投稿を AI が要約したもの
+ です。必ず情報元で確認してください。
+URL:https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-s
+ p/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
