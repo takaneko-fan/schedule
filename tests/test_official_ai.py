@@ -97,6 +97,13 @@ class ReaderTest(unittest.TestCase):
             self.assertIsNone(r.post_events(SPACE_MAKE))
 
 
+class InstructionTest(unittest.TestCase):
+    def test_online_talk_is_not_program(self):
+        """オンラインのお話し会は配信（番組）にしない。番組には参加メモを作らないため（12/27 の SPACE MAKE で消えた）。"""
+        self.assertIn("配信ではありません", fs.ARTICLE_EVENT_INSTRUCTION)
+        self.assertIn("SPACE MAKE", fs.ARTICLE_EVENT_INSTRUCTION)
+
+
 class PartsTest(unittest.TestCase):
     def test_circled_numbers_and_runs(self):
         """丸数字は正規化で数字にしない（「①11:30」が「111:30」になって時刻が本文にないとされた不具合）。
