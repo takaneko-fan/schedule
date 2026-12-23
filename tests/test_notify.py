@@ -53,6 +53,13 @@ class ClassifyTest(unittest.TestCase):
         self.assertEqual(kinds(row(venue="ヒューリックホール東京"), row(venue="ヒューリックホール東京（HULIC HALL TOKYO）")),
                          [("decided", "会場の追記")])
 
+    def test_time_note_only_appended_is_decided(self):
+        """部制の時間の書き方が変わった・部ごとのメンバーが付いただけなら「時刻の追記」。書かれていた時刻が変われば「時刻変更」。"""
+        old = row(time_note="1部 11:00-12:00 ／ 2部 13:00-14:00")
+        self.assertEqual(kinds(old, row(time_note="1部 11:00-12:00（城月） ／ 2部 13:00-14:00（涼海）")),
+                         [("decided", "時刻の追記")])
+        self.assertEqual(kinds(old, row(time_note="1部 11:30-12:30 ／ 2部 13:00-14:00")), [("important", "時刻変更")])
+
     def test_no_change(self):
         self.assertEqual(kinds(row(), row()), [])
 
@@ -236,6 +243,7 @@ class RecordUpdatesTest(unittest.TestCase):
         pairs = {"schedule.csv": ([row()], [row(), row(uid="u2", title="新しいライブ")]),
                  "deadlines.csv": ([], [deadline(), deadline(event="12/1 ライブ", url="https://example.invalid/news/2")])}
         with mock.patch.object(notify, "read_pair", side_effect=lambda a, b, p: pairs[p]), \
+                mock.patch.object(notify, "switched_reading", return_value=False), \
                 contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(notify.record_updates(TODAY, "2026-11-11T09:17", path), 2)
         with open(path, encoding="utf-8") as f:

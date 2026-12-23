@@ -25,7 +25,7 @@ import re
 import subprocess
 from datetime import date, datetime, timedelta
 
-from fetch_schedule import (GROUP, IMAGE_MEMBERS_LABEL, JST, MEMBER_CONFLICTS_PATH, MEMBERS, MISSED_PATH, NOTICE_PREFIX_RE, TBD_VENUE_RE, WARN_DAYS, WARNINGS_PATH, deadline_event, load_env,
+from fetch_schedule import (GROUP, IMAGE_MEMBERS_LABEL, JST, MEMBER_CONFLICTS_PATH, MEMBERS, MISSED_MEMBERS_PATH, MISSED_PATH, NOTICE_PREFIX_RE, TBD_VENUE_RE, WARN_DAYS, WARNINGS_PATH, deadline_event, load_env,
                             media_prefix, members_label, normalize, same_kind, same_slot_key, shares_phrase, time_label)
 
 NTFY_URL = "https://ntfy.sh/"
@@ -35,6 +35,7 @@ IMPORTANT_TITLE = "高嶺のなでしこ 予定の変更あり"  # 日時・会�
 IMPORTANT_PRIORITY = 4  # ntfy の優先度（3 が通常）
 MAX_IMPORTANT = 5  # 本文に出す重要な変更の数
 MAX_DECIDED = 3  # 本文に出す決定・追記の数
+TIME_IN_NOTE_RE = re.compile(r"(?<!\d)\d{1,2}:\d{2}")
 TIME_FIELDS = ("open", "start", "end", "time_note")
 NOTIFY_IGNORE_COLUMNS = {"done"}  # ここに入れた列だけの変更は通知しない
 MAX_LABELS = 3  # 本文に出す予定名の数。残りは「ほか○件」にまとめる
@@ -43,6 +44,7 @@ MAX_CHANGE_NOTES = 2  # 「変更」の予定名の後に添える、変わっ�
 WARNINGS_TITLE = "高嶺のなでしこ 記載ミスの可能性"
 MISSED_TITLE = "高嶺のなでしこ 会場を取り込めていない可能性"
 CONFLICTS_TITLE = "高嶺のなでしこ 出演メンバーの食い違いの可能性"
+MISSED_MEMBERS_TITLE = "高嶺のなでしこ 出演を取り込めていない可能性"
 UPDATES_PATH = "updates.json"  # Web 版の「最近の更新」（公開する。予定の情報だけを書く）
 UPDATES_DAYS = 7  # この日数より古い記録は捨てる
 SOURCES_PATH = "sources.json"  # fetch_schedule.py が書く、予定の項目ごとの元の発表
@@ -65,6 +67,26 @@ def read_csv(rev, path):
     reader = csv.DictReader(io.StringIO(text, newline=""))
     rows = list(reader)
     return reader.fieldnames, rows
+
+
+READING_SWITCH_PATH = "page_ai.json"  # これが初めてできた回が、公式サイトの読み取りを AI 主体に切り替えた回
+
+
+def has_file(rev, path):
+    if rev == WORKTREE:
+        return os.path.exists(path)
+    return subprocess.run(["git", "cat-file", "-e", f"{rev}:{path}"], capture_output=True).returncode == 0
+
+
+def switched_reading(old_rev, new_rev):
+    """公式サイトの読み取りを AI 主体に切り替えた回か（多くの予定の表示が一度に変わるので、通知を 1 通のまとめにする）。"""
+    return not has_file(old_rev, READING_SWITCH_PATH) and has_file(new_rev, READING_SWITCH_PATH)
+
+
+def switch_message(added, updated, removed):
+    return (f"公式サイトの読み取りの方法を変えたため、これからの予定 {len(updated)} 件の表示が変わりました"
+            f"（部ごとの出演・会場・時刻など）。" + (f"新しい予定 {len(added)} 件・" if added else "")
+            + (f"なくなった予定 {len(removed)} 件。" if removed else "") + "詳しくは Web 版で確かめてください")
 
 
 def read_pair(old_rev, new_rev, path):
@@ -140,7 +162,11 @@ def classify(old, new):
     if old["date"] != new["date"]:
         out.append(("important", "日付変更", month_day(old["date"]), month_day(new["date"])))
     changed = [f for f in TIME_FIELDS if old[f] != new[f]]
-    if changed:
+    if changed == ["time_note"] and old["time_note"] and set(TIME_IN_NOTE_RE.findall(old["time_note"])) <= set(
+            TIME_IN_NOTE_RE.findall(new["time_note"])):
+        # 部制の時間の書き方が変わった・部ごとのメンバーが付いただけ（書かれていた時刻はすべて残っている）
+        out.append(("decided", "時刻の追記", time_label(old), time_label(new)))
+    elif changed:
         # すでに書かれていた時刻が変わった・消えたなら変更、空だった欄が埋まっただけなら決定
         important = any(old[f] for f in changed)
         out.append(("important" if important else "decided", "時刻変更" if important else "時刻決定",
@@ -352,6 +378,9 @@ def same_deadline(a, b):
 def record_updates(today, now, path=UPDATES_PATH, dry_run=False):
     """最後のコミットと作業中の CSV を比べ、変化があれば記録に足す。古い記録はこのときだけ捨てる
     （変化のない回に記録のファイルだけが変わってコミットされないように）。足した項目の数を返す。"""
+    if switched_reading("HEAD", WORKTREE):
+        print("最近の更新: 公式サイトの読み取りの方法を変えた回のため、表示の変化は記録しません")
+        return 0
     schedule = read_pair("HEAD", WORKTREE, "schedule.csv")
     deadlines = read_pair("HEAD", WORKTREE, "deadlines.csv")
     items = update_items(*(diff_schedule(*schedule, today) if schedule else ([], [], [])),
@@ -425,6 +454,17 @@ def build_conflict_message(items):
     return "\n".join(lines)
 
 
+def build_missed_members_message(items):
+    """予定ごとに、予定の出演と、情報元に名前があるのに出演に入っていないメンバーを並べる。"""
+    lines = []
+    for m in items:
+        lines.append(f"{month_day(m['date'])} {short_title(m['title'])}")
+        lines.append(f"・予定: {m['members']}")
+        lines.append(f"・情報元に名前があるメンバー: {m['missing']}")
+    lines.append("公式の記事・ページで出演を確かめてください（予定は変えていません）")
+    return "\n".join(lines)
+
+
 def notify_warnings(dry_run, today):
     """まだ知らせていない、申込・締切の記載ミスの可能性、会場を取り込めていない可能性、出演メンバーの食い違いの可能性を、
     それぞれ 1 件の通知で送る。"""
@@ -436,6 +476,8 @@ def notify_warnings(dry_run, today):
          lambda m: m["date"]),
         ("出演メンバーの食い違いの可能性", load_json(MEMBER_CONFLICTS_PATH, []), lambda m: m["key"], build_conflict_message,
          CONFLICTS_TITLE, lambda m: m["date"]),
+        ("出演を取り込めていない可能性", load_json(MISSED_MEMBERS_PATH, []), lambda m: m["key"], build_missed_members_message,
+         MISSED_MEMBERS_TITLE, lambda m: m["date"]),
     ]
     recorded = {}
     for label, items, key, build, title, stamp in kinds:
@@ -496,8 +538,10 @@ def main():
         return
     schedule = read_pair(args.old, args.new, "schedule.csv")
     deadlines = read_pair(args.old, args.new, "deadlines.csv")
-    message, important = build_message(*(diff_schedule(*schedule, args.today) if schedule else ([], [], [])),
-                                       diff_deadlines(*deadlines, args.today) if deadlines else [])
+    changes = diff_schedule(*schedule, args.today) if schedule else ([], [], [])
+    message, important = build_message(*changes, diff_deadlines(*deadlines, args.today) if deadlines else [])
+    if switched_reading(args.old, args.new) and message is not None:
+        message, important = switch_message(*changes), False
     title = IMPORTANT_TITLE if important else TITLE
     if message is None:
         print("通知する変更なし")

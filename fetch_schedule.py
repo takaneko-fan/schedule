@@ -192,7 +192,8 @@ def detect_members(title, detail):
     return found
 
 
-def build_rows(events, with_detail=True):
+def build_rows(events, with_detail=True, reader=None):
+    """カレンダーの予定を行データにする。reader（OfficialReader）があれば、イベントページの時刻・出演・会場は AI の読み取りを使う。"""
     rows = []
     for i, ev in enumerate(events):
         title = html.unescape(ev["title"]).strip()
@@ -215,7 +216,7 @@ def build_rows(events, with_detail=True):
         # 全メンバーが対象なら個別扱いせずグループ扱いにする
         if len(members) == len(MEMBERS):
             members = []
-        rows.append({
+        row = {
             "date": ev["start"][:10],
             "weekday": "月火水木金土日"[date.fromisoformat(ev["start"][:10]).weekday()],
             "open": times.get("OPEN", ""),
@@ -229,7 +230,9 @@ def build_rows(events, with_detail=True):
             "url": ev["url"],
             # 参加メモの材料（CSV には出力しない）
             "source_text": "\n".join(f"[{k}]\n" + "\n".join(v) for k, v in detail.items()),
-        })
+        }
+        result = reader.page(ev, detail) if reader and detail else None
+        rows.append(ai_page_fields(ev, detail, result, row, reader) if result else row)
         print(f"[{i + 1}/{len(events)}] {rows[-1]['date']} {title} -> {rows[-1]['members']}")
     return rows
 
@@ -1272,6 +1275,39 @@ def find_member_conflicts(rows, ai_reads, today):
     return out
 
 
+MISSED_MEMBERS_PATH = (os.environ.get("MISSED_MEMBERS_PATH")
+                       or os.path.expanduser("~/.local/state/takaneko-fan/missed_members.json"))
+ABSENT_LINE_RE = re.compile(r"欠席|休止|実施はございません|出演いたしません|出演しません|参加いたしません|不参加")
+
+
+def text_members(text):
+    """本文に名前（フルネームか名字）が出てくる今のメンバー。欠席・休止を知らせる行は除く。"""
+    lines = [ln for ln in text.splitlines() if not ABSENT_LINE_RE.search(ln)]
+    flat = re.sub(r"\s+", "", "\n".join(lines))
+    return [full for full, last, _ in MEMBERS if full in flat or last in flat]
+
+
+def find_missed_members(rows, posts, today):
+    """予定の情報元（イベントページ、または予定が 1 件だけの記事）に名前が出てくるのに、予定の出演に入っていないメンバー
+    （出演の読み取りの取りこぼしの可能性）を返す。予定は変えない。出演が「グループ（全員）」の予定は比べない。"""
+    texts = {p["link"]: official_post_text(p) for p in posts}
+    per_url = {}
+    for r in rows:
+        per_url[r["url"]] = per_url.get(r["url"], 0) + 1
+    out = []
+    for r in rows:
+        if r["date"] < today.isoformat() or r["members"] == GROUP:
+            continue
+        text = r.get("source_text") or (texts.get(r["url"]) if per_url[r["url"]] == 1 else "")
+        if not text:
+            continue
+        missing = [m for m in text_members(text) if m not in r["members"].split("、")]
+        if missing:
+            out.append({"key": f"{r['date']}|{r.get('event_url', r['url'])}|{'、'.join(missing)}", "date": r["date"],
+                        "title": r["title"], "members": r["members"], "missing": "、".join(missing), "url": r["url"]})
+    return out
+
+
 def find_missed_venues(rows, posts, x_hints, today):
     """会場が仮のままの予定のうち、同じ日の記事や公式 X に実際の会場らしき記載があるもの
     （公式は発表しているのに取り込めていない可能性）を返す。公式がまだ発表していないときは返さない。"""
@@ -1426,9 +1462,14 @@ def oldest_post_first(post_rows, posts):
 
 
 def same_post_other_group(a, b):
-    """同じ記事から読んだ、担当メンバーの違う組の予定か（12/27 の SPACE MAKE: 昼の 5 人・夜の 3 人）。別の予定として残す。"""
-    return (a["url"] == b["url"] and a["category"] == b["category"] == POST_CATEGORY
-            and GROUP not in (a["members"], b["members"]) and a["members"] != b["members"])
+    """同じ記事から読んだ別の予定か。別の予定として残す。AI で読んだ記事は、記事の中の予定を AI がまとめ終えているので、
+    同じ記事の予定どうしはまとめない（ラジオのまとめ記事の番組どうしが、本文に互いの名前があってまとまらないように）。
+    ルールで読んだ記事は、担当メンバーの違う組（12/27 の SPACE MAKE: 昼の 5 人・夜の 3 人）だけ。"""
+    if a["url"] != b["url"] or not a["category"] == b["category"] == POST_CATEGORY:
+        return False
+    if a.get("read_ai") and b.get("read_ai"):
+        return True
+    return GROUP not in (a["members"], b["members"]) and a["members"] != b["members"]
 
 
 def merge_post_rows(rows, post_rows):
@@ -1586,6 +1627,10 @@ def md_escape(text):
 def md_time_label(row):
     """一覧の時間。出演時間は根拠の投稿へのリンクにする（その回の更新で出演時間を決めた予定だけ）。"""
     label = time_label(row) or ""
+    note = row.get("time_note", "")
+    if note and len(note.split(" ／ ")) > 3:  # 部が多い予定は最初と最後の部だけ（全部の部は CSV と Web 版に出す）
+        segs = note.split(" ／ ")
+        label = label.replace(note, " ／ ".join([segs[0], "…", segs[-1]]))
     if row.get("perform") and row.get("perform_url"):
         perform = f"🎤 出演 {row['perform'].replace('-', '〜')}"
         label = label.replace(perform, f"[{perform}]({row['perform_url']})")
@@ -1726,13 +1771,10 @@ def find_heading(lines, i, published):
     return ""
 
 
-def extract_deadlines(post, skipped=None):
-    """記事から申込・締切の予定（dict のリスト）を取り出す。
-    記事の公開日より前の日付（2次受付の記事に残った1次受付の日程や記載ミス）は skipped に入れる。
-    ただし終わりが公開日以降の期間は、受付期間の途中で公開された記事なので始まりも残す。"""
+def deadline_post_event(post):
+    """申込・締切のイベント名（記事のタイトルから作る）。"""
     published = date.fromisoformat(post["date"][:10])
     title = html.unescape(re.sub(r"<[^>]+>", "", post["title"]["rendered"])).strip()
-    lines = [unicodedata.normalize("NFKC", ln) for ln in html_to_lines(post["content"]["rendered"])]
     # 「高嶺のなでしこ」はどの予定にも付くので省き、空白の違いで別の予定にならないよう揃える
     event = unicodedata.normalize("NFKC", clean_post_title(title))
     event = re.sub(r"\s*([『「』」])\s*", r"\1", event)
@@ -1743,6 +1785,16 @@ def extract_deadlines(post, skipped=None):
     if title.startswith("【") and m:
         held = infer_date(*m.groups()[:3], published)
         event = f"{held.month}/{held.day} {event}"
+    return event
+
+
+def extract_deadlines(post, skipped=None):
+    """記事から申込・締切の予定（dict のリスト）を取り出す。
+    記事の公開日より前の日付（2次受付の記事に残った1次受付の日程や記載ミス）は skipped に入れる。
+    ただし終わりが公開日以降の期間は、受付期間の途中で公開された記事なので始まりも残す。"""
+    published = date.fromisoformat(post["date"][:10])
+    lines = [unicodedata.normalize("NFKC", ln) for ln in html_to_lines(post["content"]["rendered"])]
+    event = deadline_post_event(post)
     found = []
     for i, line in enumerate(lines):
         m = DEADLINE_LABEL_RE.search(line)
@@ -1791,13 +1843,48 @@ def extract_deadlines(post, skipped=None):
     return found
 
 
-def collect_deadlines(posts, end, today, warnings=None):
+def ai_deadlines(post, result, skipped=None):
+    """記事から AI が読んだ申込・締切を、extract_deadlines と同じ形にする。予定名はルールと同じく記事のタイトルから作る
+    （予定との結び付けを今と変えないため）。公開日より前のものは、受付期間の途中で出た記事の始まりを除いて採らない。"""
+    published = date.fromisoformat(post["date"][:10])
+    posted = datetime.fromisoformat(post["date"]).replace(tzinfo=JST)
+    text = official_post_text(post)
+    event = deadline_post_event(post)
+    items = [{k: (i.get(k) or "").strip() for k in ("kind", "date", "time", "event", "held", "detail", "note")}
+             for i in result["items"]]
+    ends = {(i["detail"], i["date"]) for i in items if i["kind"] in ("受付締切", "入金締切")}
+    found = []
+    for item in items:
+        item["time"] = re.sub(r"^0(?=\d:)", "", item["time"])
+        reason = x_deadline_reject(item, text, posted)
+        ongoing = item["kind"] == "受付開始" and any(d == item["detail"] and day >= published.isoformat() for d, day in ends)
+        if reason == "投稿日より前" and ongoing:
+            reason = ""
+        if not reason and item["date"] < published.isoformat() and not ongoing:
+            reason = "投稿日より前"
+        if reason == "投稿日より前":
+            if skipped is not None:
+                skipped.append({"published": published, "date": item["date"], "time": item["time"], "kind": item["kind"],
+                                "event": event, "note": item["note"], "url": post["link"]})
+            continue
+        if reason:
+            print(f"  ! 記事の申込・締切を不採用（{reason}）: {item['date']} {item['kind']} {post['link']}")
+            continue
+        day = date.fromisoformat(item["date"])
+        found.append({"date": item["date"], "weekday": "月火水木金土日"[day.weekday()], "time": item["time"],
+                      "kind": item["kind"], "event": event, "detail": item["detail"] or item["kind"],
+                      "note": item["note"], "url": post["link"]})
+    return found
+
+
+def collect_deadlines(posts, end, today, warnings=None, reader=None):
     """全記事の申込・締切を、同じもの（種別・日時・イベントが同じ）をまとめて日付順に返す。
     最近の記事で公開日より前の日付として除外したもの（公式の記載ミスの可能性）は warnings に入れる。"""
     seen, rows, skipped = set(), [], []
     posted = {p["link"]: p["date"] for p in posts}
     for p in sorted(posts, key=lambda p: p["date"], reverse=True):  # 新しい記事の記載を優先
-        for r in extract_deadlines(p, skipped):
+        result = reader.post_deadlines(p) if reader else None
+        for r in (ai_deadlines(p, result, skipped) if result is not None else extract_deadlines(p, skipped)):
             key = (r["kind"], r["date"], r["time"], r["event"])
             if r["date"] < end.isoformat() and key not in seen:
                 seen.add(key)
@@ -1861,7 +1948,7 @@ def x_deadline_reject(item, text, posted):
         day = date.fromisoformat(item["date"])
     except ValueError:
         return "日付が読めない"
-    flat = re.sub(r"\s+", "", unicodedata.normalize("NFKC", text))
+    flat = re.sub(r"[^\S\n]+", "", unicodedata.normalize("NFKC", text))  # 改行は残す（前の行の数字とつながらないように）
     if not re.search(rf"(?<!\d){day.month}(?:月|/){day.day}(?!\d)", flat):
         return "日付が本文にない"
     if item["time"] and not re.search(rf"(?<!\d)0?{item['time'].replace(':', '[:：]')}", flat):
@@ -2820,79 +2907,361 @@ def x_change_read(tweet, rows, provider, key, tokens):
             "posted": posted.isoformat(timespec="minutes"), "ai": True}
 
 
-# ---- お知らせ記事の AI 読み取り（ルールで予定を読めなかった記事の補助。検証は X と同じ x_llm_reject） ----
+# ---- 公式サイトの AI 読み取り（お知らせ記事の予定・申込・締切、イベントページの時刻・出演・会場） ----
+# 読み取りは AI を主にする（2026-12 に過去 1 年分で評価して決めた。docs/notes.md「読み取りを AI 主体にした件」）。
+# 新しい書き方の記事のためにルールを足さない。ルールは、AI が使えない記事・ページの予備と、比べるための記録に使う。
 
-POST_AI_PATH = "post_ai.json"  # 記事ごとの読み取り結果（本文が変わらなければ読み直さない）
-POST_AI_VERSION = 1  # 指示文・検証を変えたら上げる（全記事を読み直す）
-POST_AI_MAX_CALLS = 60  # 1 回の実行で AI を呼ぶ上限（初回は 1 年分のルールで読めない記事をまとめて読む）
+POST_AI_PATH = "post_ai.json"  # 記事ごとの読み取り結果（AI の返事そのまま。本文が変わらなければ読み直さない）
+PAGE_AI_PATH = "page_ai.json"  # イベントページごとの読み取り結果
+POST_AI_MAX_CALLS = 120  # 1 回の実行で記事を読む上限（予定と申込・締切で 2 回ずつ）
+PAGE_AI_MAX_CALLS = 60  # 1 回の実行でイベントページを読む上限
+READ_COMPARE_PATH = (os.environ.get("READ_COMPARE_PATH")
+                     or os.path.expanduser("~/.local/state/takaneko-fan/read_compare.jsonl"))
+OFFICIAL_MEMBER_NAMES = "、".join(full for full, _, _ in MEMBERS)
+
+_PARTS_RULE = """- parts は部・時間帯ごとに 1 件ずつ入れます。time にはその部の時間を{src}の表記のまま（「1部 11:30-12:30」「①11:30~12:00」「1部 12:00 START」
+  「第一部[OPEN/START] 15:00/16:00」）入れ、OPEN・START・開場・開演などの見出しも省きません。
+  部ごとに種目や内容が違えば、time の後ろに添えます（「3部 13:40-14:40 個別TikTok撮影会」）。
+  members にはその部に出るメンバーのフルネームを入れます（部ごとに書かれていなければ空）。部がなければ空の配列。"""
+_MEMBERS_RULE = f"""- members はその予定に出るメンバーのフルネームの配列です（{OFFICIAL_MEMBER_NAMES}）。メンバー全員が出る場合、出演が書かれていない場合、
+  「（メンバー名）と週替わりメンバー」のように一部のメンバーしか分からない場合は空にします。
+  部ごとにメンバーが書かれていれば、members は全部の部のメンバーを合わせたものにします。"""
+
+ARTICLE_EVENT_INSTRUCTION = f"""あなたはアイドルグループ「高嶺のなでしこ」の公式サイトのお知らせ記事から、出演・開催の予定を取り出す係です。
+記事に書かれた事実だけを返してください。推測で補わないでください。最初の行に記事の公開日、次に記事のタイトル、その後に本文を渡します。
+
+- 予定とは、これから行われるライブ・イベント・特典会・撮影会・お話し会・サイン会・放送・配信・出演と、CD などの発売日です。
+- チケットや特典会の販売・受付・抽選・締切、グッズの通信販売、お礼や報告、返金のお知らせは予定ではありません。
+- 店舗でのパネル展・展示・映像の放映、サイン入りレシートやポスターなどの特典の配布など、メンバーが出ない店頭の企画は予定ではありません。
+- 同じ日・同じ会場（オンラインなら同じサービス）で行う催しは、1 つの予定にまとめます。1 部・2 部や時間帯ごとに出演メンバーが替わる、
+  時間帯が離れている、ライブとその後の特典会、「個別2ショット撮影会」と「個別TikTok撮影会」のように種目が違う、といった場合も
+  1 つの予定にし、parts に部ごとの時間とメンバーを入れます。title は記事のタイトルにある催し全体の名前にします。
+  日付か会場が違えば別の予定にします。放送・配信の番組は、番組ごとに別の予定にします。
+- title は記事の表記のまま、催し・番組の名前を抜き出します。記事のタイトルの「開催決定」「のお知らせ」「✿」や、
+  「2次受付のご案内」のような申込の案内は含めません。『』や絵文字は含めません。
+- 発売日は、作品が発売される日だけを 1 件にし、title は「『作品名』発売」、会場とメンバーは空にします。
+- date は YYYY-MM-DD。年が書かれていなければ、記事の公開日以降で最も近い日とします。
+- open・start・end は HH:MM（開場・開演・終演または終了）。書かれていなければ空にします。部ごとに時間が違うときは空にし、parts に入れます。
+{_PARTS_RULE.format(src="記事")}
+- venue はイベントの会場、station は放送局や配信サービスの名前です。書かれていなければ空にします。
+- media はラジオ、テレビ、配信のどれかです。会場で行うイベントを配信する場合は空にします。
+{_MEMBERS_RULE}
+- 記事の公開日より前の日付の予定は入れません。予定がなければ events を空にします。"""
+
+_PARTS_SCHEMA = {"type": "array", "items": {
+    "type": "object", "additionalProperties": False, "required": ["time", "members"],
+    "properties": {"time": {"type": "string"}, "members": {"type": "array", "items": {"type": "string"}}}}}
+ARTICLE_EVENT_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["events"],
+    "properties": {"events": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False,
+        "required": ["title", "date", "open", "start", "end", "parts", "venue", "station", "media", "members"],
+        "properties": {
+            **{k: {"type": "string"} for k in ("title", "date", "open", "start", "end", "venue", "station")},
+            "parts": _PARTS_SCHEMA,
+            "media": {"type": "string", "enum": ["", *MEDIA_WORDS]},
+            "members": {"type": "array", "items": {"type": "string"}},
+        }}}},
+}
+
+ARTICLE_DEADLINE_INSTRUCTION = """あなたはアイドルグループ「高嶺のなでしこ」の公式サイトのお知らせ記事から、申込・締切（チケットや特典会の受付、抽選、
+先着販売、追加販売、グッズの通信販売の期間など）を読み取る係です。記事に書かれた日時だけを使い、推測しないでください。
+最初の行に記事の公開日、次に記事のタイトル、その後に本文を渡します。
+
+- kind は「受付開始」「受付締切」「当落発表」「入金締切」「一般発売」「発券開始」のどれか。期間（「11/9 21:00〜12/9 23:59」）は受付開始と受付締切の 2 つにする。
+  「〜11/23 23:59」のように終わりだけなら受付締切だけ。開始の日時が書かれていないものは入れない。
+  一般発売は「一般発売」「一般販売」と書かれているときだけ。「販売開始」「発売開始」などは受付開始にする。
+  一般発売の期間も、始まりを一般発売、終わりを受付締切にする。
+  発券開始は、チケット・参加券の発券（引き取り・分配・表示）の開始の日時が書かれているときだけ。detail は「チケット」か「参加券」。
+- 1 次受付・2 次受付、メンバーごとの販売開始のように、区分ごとに日時が違うものは区分ごとに分ける。
+- 支払い方法（銀行振込・クレジットカード・楽天ペイなど）ごとの申込の締切は入れない。入金の締切は入金締切として入れる。
+- date は YYYY-MM-DD（年が書かれていなければ記事の公開日から決める）、time は HH:MM（なければ空）。
+- event はイベント名（『』は付けない。グループ名は付けない）、held はイベントの開催日 YYYY-MM-DD（分からなければ空）。
+- detail は受付の区分を短く（「抽選」「先着」「1次受付」「プラチナ会員先行」「城月菜央」「グッズ受注販売」など）。
+- note は記事の中の日時の書き方をそのまま短く書き写す（例「11/9(月)21:00~12/9(水)23:59」）。
+- 会場での当日販売・物販、会場で当日に行う抽選会・特典会の受付、イベントの開場・開演、CD や雑誌の発売日、配信中の販売は入れない。なければ空の配列。"""
+
+EVENT_PAGE_INSTRUCTION = f"""あなたはアイドルグループ「高嶺のなでしこ」の公式サイトのカレンダーの予定のページから、時刻・出演メンバー・会場を読む係です。
+ページに書かれた事実だけを返してください。推測で補わないでください。最初の行に予定の日付と予定名、その後にページの本文を渡します。
+
+- open・start・end は、その日付の催しの開場・開演・終演（終了）の HH:MM です。書かれていなければ空にします。
+  他の団体の主催で出演者が複数いる催しでも、催しの開場・開演・終演を入れます（高嶺のなでしこの出演時間ではありません）。
+  部ごとに時間が違うときは open・start・end を空にし、parts に入れます。
+{_PARTS_RULE.format(src="ページ")}
+- 販売・受付・入場の締切の時刻は入れません。
+{_MEMBERS_RULE}
+- venue は会場の名前です（住所は含めません）。書かれていなければ空にします。オンラインで行う場合は、そのサービス名にします。"""
+
+EVENT_PAGE_SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "required": ["open", "start", "end", "parts", "venue", "members"],
+    "properties": {
+        **{k: {"type": "string"} for k in ("open", "start", "end", "venue")},
+        "parts": _PARTS_SCHEMA,
+        "members": {"type": "array", "items": {"type": "string"}},
+    },
+}
 
 
-def post_llm_events(post, text, provider, key, tokens):
-    """記事を LLM で読み、検証を通った予定を行データ（保存できる形）で返す。"""
-    posted = datetime.fromisoformat(post["date"]).replace(tzinfo=JST)
-    result, usage = x_llm_read(text, provider, key)
-    tokens[:] = [t + u for t, u in zip(tokens, usage)]
-    if not result["is_schedule"]:
-        return []
-    events = []
-    for event in result["events"]:
-        reason = x_llm_reject(event, text, posted)
-        if reason:
-            print(f"  ! 記事の AI 読み取りを不採用（{reason}）: {event['title']} {post['link']}")
-            continue
-        d = x_llm_day(event, text, posted)
-        media = "" if event["venue"] else event["media"]
-        events.append({
-            "date": d.isoformat(), "weekday": "月火水木金土日"[d.weekday()],
-            "open": "", "start": re.sub(r"^0(?=\d:)", "", event["start"]), "end": re.sub(r"^0(?=\d:)", "", event["end"]),
-            "time_note": "", "title": event["title"], "category": "お知らせ記事",
-            "members": "、".join(event["members"]) if 0 < len(event["members"]) < len(MEMBERS) else GROUP,
-            "venue": event["venue"], "url": post["link"], "names": [event["title"]],
-            "media": media, "station": event["station"] if media else "", "ai": True,
-        })
-    return events
+class OfficialReader:
+    """公式サイトの記事・ページを AI で読み、結果を保存する。本文と指示文が前回と同じなら保存した結果を使う。
+    キーがないとき・上限を超えたとき・失敗したときは None を返す（呼ぶ側はルールの結果を使う）。"""
 
-
-def post_llm_rows(posts, start, end, path=POST_AI_PATH):
-    """ルールで予定を 1 件も読めなかった記事を AI で読み、番組（ラジオ・テレビ・配信）の予定の行データを返す。
-    ライブや特典会は公式カレンダーにあることが多く、予定名の書き方が違うと二重に載るので、読み取りの記録だけにする。
-    本文が前回と同じ記事は保存した結果を使う。API キーがなければ保存した結果だけを使う。"""
-    try:
-        with open(path, encoding="utf-8") as f:
-            cache = json.load(f)
-    except FileNotFoundError:
-        cache = {}
-    provider, key, _ = memo_provider()
-    model = MEMO_MODELS.get(provider, "")
-    kept, rows, calls, tokens = {}, [], 0, [0, 0]
-    for p in posts:
-        if extract_post_items(p):
-            continue
-        title = html.unescape(re.sub(r"<[^>]+>", "", p["title"]["rendered"])).strip()
-        text = "\n".join([title, *html_to_lines(p["content"]["rendered"])])
-        digest = hashlib.sha1(f"{POST_AI_VERSION}|{model}|{text}".encode()).hexdigest()
-        entry = cache.get(p["link"])
-        if not (entry and entry["hash"] == digest) and key and calls < POST_AI_MAX_CALLS:
+    def __init__(self, provider=None, key=None, post_path=POST_AI_PATH, page_path=PAGE_AI_PATH):
+        if provider is None:
+            provider, key, _ = memo_provider()
+        self.provider, self.key = provider, key
+        self.model = MEMO_MODELS.get(provider, "")
+        self.paths = {"post": post_path, "page": page_path}
+        self.saved, self.kept = {}, {"post": {}, "page": {}}
+        for kind, path in self.paths.items():
             try:
-                entry = {"hash": digest, "events": post_llm_events(p, text, provider, key, tokens)}
-                calls += 1
-            except Exception as e:  # noqa: BLE001 — 1 件の失敗で全体を止めない。次回読み直す
-                print(f"  ! 記事の AI 読み取り失敗: {p['link']} ({e})")
+                with open(path, encoding="utf-8") as f:
+                    self.saved[kind] = json.load(f)
+            except FileNotFoundError:
+                self.saved[kind] = {}
+        self.calls = {"post": 0, "page": 0}
+        self.limits = {"post": POST_AI_MAX_CALLS, "page": PAGE_AI_MAX_CALLS}
+        self.tokens = [0, 0]
+        self.compare = []  # ルールと食い違った項目（READ_COMPARE_PATH に残す）
+
+    def read(self, kind, ident, text, instruction, schema, name):
+        # 本文と指示文が同じなら使い回す。AI のモデルを変えたときだけ読み直す（キーがない環境では保存した結果を使う）
+        digest = hashlib.sha1(f"{instruction}|{text}".encode()).hexdigest()
+        entry = self.saved[kind].get(ident)
+        if not (entry and entry["hash"] == digest and (not self.key or entry.get("model") == self.model)):
+            entry = None
+            if self.key and self.calls[kind] < self.limits[kind]:
+                try:
+                    result, usage = x_llm_read(text, self.provider, self.key, instruction, schema, name)
+                    entry = {"hash": digest, "model": self.model, "result": result}
+                    self.calls[kind] += 1
+                    self.tokens = [t + u for t, u in zip(self.tokens, usage)]
+                except Exception as e:  # noqa: BLE001 — 1 件の失敗で全体を止めない。次回読み直す
+                    print(f"  ! AI の読み取り失敗: {ident} ({e})")
         if entry:
-            kept[p["link"]] = entry
-            rows += [dict(e) for e in entry["events"] if e["media"]]
-    text = json.dumps(kept, ensure_ascii=False, indent=1) + "\n"
+            self.kept[kind][ident] = entry
+            return entry["result"]
+        return None
+
+    def post_events(self, post):
+        return self.read("post", f"events|{post['link']}", official_post_text(post),
+                         ARTICLE_EVENT_INSTRUCTION, ARTICLE_EVENT_SCHEMA, "article_events")
+
+    def post_deadlines(self, post):
+        return self.read("post", f"deadlines|{post['link']}", official_post_text(post),
+                         ARTICLE_DEADLINE_INSTRUCTION, X_DEADLINE_SCHEMA, "article_deadlines")
+
+    def page(self, ev, detail):
+        return self.read("page", f"{ev['url']}#{ev['start'][:10]}", official_page_text(ev, detail),
+                         EVENT_PAGE_INSTRUCTION, EVENT_PAGE_SCHEMA, "event_page")
+
+    def note(self, where, field, rule, ai):
+        """ルールと AI の値が食い違ったことを記録する（AI の値を採る）。"""
+        if rule and rule != ai:
+            self.compare.append({"where": where, "field": field, "rule": rule, "ai": ai})
+
+    def save(self, now=None):
+        """今回使った結果だけを残して保存し、費用と食い違いの件数を出す。"""
+        for kind, path in self.paths.items():
+            text = json.dumps(self.kept[kind], ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+            try:
+                with open(path, encoding="utf-8") as f:
+                    if f.read() == text:
+                        continue
+            except FileNotFoundError:
+                pass
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+        print(f"公式サイトの AI 読み取り: 記事 {self.calls['post']} 回・ページ {self.calls['page']} 回"
+              f"（入力 {self.tokens[0]:,} / 出力 {self.tokens[1]:,} トークン）、ルールとの食い違い {len(self.compare)} 件")
+        if self.compare:
+            try:
+                os.makedirs(os.path.dirname(READ_COMPARE_PATH), exist_ok=True)
+                stamp = (now or datetime.now(JST)).isoformat(timespec="minutes")
+                with open(READ_COMPARE_PATH, "a", encoding="utf-8") as f:
+                    for c in self.compare:
+                        f.write(json.dumps({"at": stamp, **c}, ensure_ascii=False) + "\n")
+            except OSError as e:
+                print(f"  ! 食い違いの記録を書けません: {e}")
+
+
+def official_post_text(post):
+    title = html.unescape(re.sub(r"<[^>]+>", "", post["title"]["rendered"])).strip()
+    return "\n".join([f"公開日: {post['date'][:10]}", title, *html_to_lines(post["content"]["rendered"])])
+
+
+def official_page_text(ev, detail):
+    head = f"日付: {ev['start'][:10]} 予定名: {html.unescape(ev['title']).strip()}"
+    return "\n".join([head] + [f"[{k}]\n" + "\n".join(v) for k, v in detail.items()])
+
+
+CIRCLED_RE = re.compile(r"[①-⑳]")
+
+
+def nfkc_text(text):
+    """NFKC にそろえる。ただし丸数字（「①11:30」）は、数字とつながって時刻が変わらないよう、そのまま残す。"""
+    return "".join(ch if CIRCLED_RE.fullmatch(ch) else unicodedata.normalize("NFKC", ch) for ch in text)
+
+
+def ai_members(names):
+    """AI が返したメンバーを、今のメンバーだけに絞る（卒業したメンバーの名前は外す）。"""
+    return [full for full, _, _ in MEMBERS if full in names]
+
+
+def ai_parts(parts, text):
+    """部ごとの時間を「1部 11:00-12:00 個別2ショット撮影会（城月・橋本）」の形にして「 ／ 」でつなぐ。
+    本文に時刻のない部は外す。部ごとのメンバーは名字にする（全員なら付けない）。"""
+    kept, members = [], []
+    for p in parts:
+        t = re.sub(r"\s+", " ", nfkc_text(p["time"])).strip()
+        times = re.findall(r"(?<!\d)\d{1,2}:\d{2}", t)
+        if not times or not all(x_time_in_text(re.sub(r"^0(?=\d:)", "", x), text) for x in times):
+            continue
+        names = ai_members(p["members"])
+        members += names
+        label = "・".join(last for full, last, _ in MEMBERS if full in names) if 0 < len(names) < len(MEMBERS) else ""
+        # 部の番号と時刻を除いた残り（種目など）。同じメンバー・同じ種目の部が続けばまとめる
+        kind = re.sub(r"^\S*\d{1,2}:\d{2}\S*", "", re.sub(r"[（(][^）)]*[）)]", "", t)).strip()
+        kept.append((t, label, kind))
+    out, i = [], 0
+    while i < len(kept):
+        j = i
+        while j + 1 < len(kept) and kept[j + 1][1:] == kept[i][1:]:
+            j += 1
+        t, label, _ = kept[i]
+        if label and j - i >= 2:  # 同じメンバーの部が 3 つ以上続く: 「①11:30~12:00〜⑧15:50~16:20（…）」
+            t = f"{t}〜{kept[j][0]}"
+        else:
+            j = i
+        out.append(t + (f"（{label}）" if label else ""))
+        i = j + 1
+    return " ／ ".join(out), members
+
+
+def ai_time(value, text):
+    value = re.sub(r"^0(?=\d:)", "", (value or "").strip())
+    return value if value and x_time_in_text(value, text) else ""
+
+
+def members_text(names):
+    names = ai_members(names)
+    return "、".join(names) if 0 < len(names) < len(MEMBERS) else GROUP
+
+
+def official_event_reject(event, text, published):
+    """記事から AI が読んだ予定を使わない理由。使ってよければ None。"""
     try:
-        with open(path, encoding="utf-8") as f:
-            changed = f.read() != text
-    except FileNotFoundError:
-        changed = True
-    if changed:
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(text)
-    rows = [r for r in rows if start.isoformat() <= r["date"] < end.isoformat()]
-    print(f"記事の AI 読み取り: 予定 {len(rows)} 件（今回 AI で読んだ記事 {calls} 件、入力 {tokens[0]:,} / 出力 {tokens[1]:,} トークン）")
+        day = date.fromisoformat(event["date"])
+    except ValueError:
+        return "日付が読めない"
+    if not published <= day <= published + timedelta(days=400):
+        return "日付が範囲外"
+    flat = re.sub(r"[^\S\n]+", "", unicodedata.normalize("NFKC", text))  # 改行は残す（前の行の数字とつながらないように）
+    if not re.search(rf"(?<!\d){day.month}(?:月|/|\.){day.day}(?!\d)", flat):
+        return "日付が本文にない"
+    if not event["title"].strip() or not shares_phrase(event["title"], text, 6 if len(normalize(event["title"])) >= 6 else len(normalize(event["title"]))):
+        return "予定名が本文にない"
+    return None
+
+
+def ai_post_rows(post, result, rule_rows, reader=None):
+    """記事から AI が読んだ予定を行データにする。AI の値が空で、同じ日のルールの予定が 1 件だけなら、その値で埋める。"""
+    published = date.fromisoformat(post["date"][:10])
+    text = nfkc_text(official_post_text(post))
+    lines = html_to_lines(post["content"]["rendered"])
+    rows = []
+    for e in result["events"]:
+        reason = official_event_reject(e, text, published)
+        if reason:
+            print(f"  ! 記事の AI 読み取りを不採用（{reason}）: {e['date']} {e['title']} {post['link']}")
+            continue
+        d = date.fromisoformat(e["date"])
+        note, part_members = ai_parts(e["parts"], text)
+        venue = e["venue"].strip() if normalize(e["venue"]) and normalize(e["venue"]) in normalize(text) else ""
+        station = e["station"].strip() if normalize(e["station"]) and normalize(e["station"]) in normalize(text) else ""
+        media = "" if venue else e["media"]
+        row = {
+            "date": d.isoformat(), "weekday": "月火水木金土日"[d.weekday()],
+            "open": ai_time(e["open"], text), "start": ai_time(e["start"], text), "end": ai_time(e["end"], text),
+            "time_note": note, "title": e["title"].strip(), "category": POST_CATEGORY,
+            "members": members_text(e["members"] + part_members), "venue": venue, "url": post["link"],
+            # 記事のタイトル（どの予定にも付く語を除く）も名前にし、公式カレンダーの予定と結び付けやすくする
+            "post_text": " ".join(lines), "names": [e["title"].strip(), event_phrase(post_event_title(post_title(post)))],
+            "media": media, "read_ai": True,
+            "station": station if media else "",
+        }
+        if any(row[k] for k in ("open", "start", "end")):
+            row["time_note"] = ""
+        whole = post_event_title(post_title(post))
+        if media or row["title"].endswith("発売"):
+            pass  # 番組と発売日は、番組名・「『作品名』発売」のまま
+        elif shares_phrase(row["title"], whole, 8):
+            row["title"] = whole  # 記事のタイトルとほぼ同じなら、記事のタイトル（今の予定名・ID と変わらないように）
+        elif normalize(row["title"]) not in normalize(whole):
+            # 月ごとのスケジュールの記事などの予定は、ルールと同じく「記事のタイトル：予定名」にする
+            # （「個別特典会」だけでは、公式カレンダーの「リリース記念個別イベント」と結び付かないため）
+            row["title"] = f"{whole}：{row['title']}"
+        same = [r for r in rule_rows if r["date"] == row["date"]]
+        if len(same) == 1 and len([x for x in result["events"] if x["date"] == e["date"]]) == 1:
+            rule = same[0]
+            for k in ("venue", "open", "start", "end"):
+                if not row[k] and rule[k] and not (k != "venue" and row["time_note"]):
+                    row[k] = rule[k]
+            if reader:
+                for k in ("venue", "start", "members"):
+                    reader.note(f"記事 {row['date']} {post['link']}", k, rule[k], row[k])
+        rows.append(row)
     return rows
+
+
+def official_post_rows(posts, start, end, reader=None):
+    """お知らせ記事の予定。AI で読めた記事は AI の予定、読めなかった記事はルールの予定を使う。"""
+    rows, fallback = [], 0
+    for p in posts:
+        rule_rows = [post_item_to_row(it) for it in extract_post_items(p)]
+        result = reader.post_events(p) if reader else None
+        if result is None:
+            fallback += bool(rule_rows)
+            got = rule_rows
+        else:
+            got = ai_post_rows(p, result, rule_rows, reader)
+            if result["events"] and not got:
+                got = rule_rows  # AI の予定が検証で全部外れた
+        rows += [r for r in got if start.isoformat() <= r["date"] < end.isoformat()]
+    if reader and fallback:
+        print(f"  記事の予定: AI で読めなかった {fallback} 件の記事はルールで読んだ")
+    return rows
+
+
+def ai_page_fields(ev, detail, result, rule, reader=None):
+    """イベントページから AI が読んだ時刻・出演・会場で、ルールの値を置き換える（AI の値が空ならルールのまま）。"""
+    text = nfkc_text(official_page_text(ev, detail))
+    out = dict(rule)
+    times = {k: ai_time(result[k], text) for k in ("open", "start", "end")}
+    note, part_members = ai_parts(result["parts"], text)
+    where = f"ページ {rule['date']} {rule['url']}"
+    if any(times.values()):
+        if reader:
+            reader.note(where, "start", rule["start"], times["start"])
+        out.update(times)
+        out["time_note"] = ""
+    elif note:
+        if reader:
+            reader.note(where, "time_note", rule["time_note"], note)
+        out.update({"open": "", "start": "", "end": "", "time_note": note})
+    members = ai_members(result["members"] + part_members)
+    if members:
+        value = members_text(members)
+        if reader:
+            reader.note(where, "members", rule["members"], value)
+        out["members"] = value
+    venue = result["venue"].strip()
+    if venue and normalize(venue) in normalize(text):
+        if reader:
+            reader.note(where, "venue", rule["venue"], venue)
+        out["venue"] = venue
+    return out
 
 
 def memo_provider():
@@ -3787,6 +4156,7 @@ def main():
                         help="公式 X を DAYS 日前から読み直す（読み取った予定は保存する。前回の続きの記録は変えない）")
     args = parser.parse_args()
     load_env()
+    reader = OfficialReader()  # 公式サイトの記事・ページの AI 読み取り（キーがなければ保存した結果だけ使う）
 
     snapshot = None
     if args.x_only:
@@ -3804,13 +4174,11 @@ def main():
                   if args.start.isoformat() <= ev["start"][:10] < args.end.isoformat()]
         events_count = len(events)
         print(f"{events_count} 件のイベントを取得")
-        rows = build_rows(events, with_detail=not args.no_detail)
+        rows = build_rows(events, with_detail=not args.no_detail, reader=reader)
         posts = fetch_posts(args.start - timedelta(days=args.post_days))
         print(f"{len(posts)} 件のお知らせ記事を確認")
     calendar_rows = json.loads(json.dumps(rows, ensure_ascii=False))  # 保存用（統合で書き換わる前の写し）
-    post_rows = [post_item_to_row(it) for p in posts for it in extract_post_items(p)
-                 if args.start <= it["date"] < args.end]
-    post_rows += post_llm_rows(posts, args.start, args.end)  # ルールで読めない記事（ラジオ出演の一覧など）
+    post_rows = official_post_rows(posts, args.start, args.end, reader)
     # 同じ予定が複数記事に書かれている場合があるので、古い記事→新しい記事の順で統合（最初の記事の予定名・情報元を残す）
     rows = merge_post_rows(rows, oldest_post_first(post_rows, posts))
     # 仮の会場は、公式 X の会場より先にお知らせ記事の会場で埋める（記事へのリンクを会場の情報元に残すため）
@@ -3825,6 +4193,7 @@ def main():
     warn_duplicates(rows)
     write_deadline_warnings(find_missed_venues(rows, posts, x_hints, today), MISSED_PATH)
     write_deadline_warnings(find_member_conflicts(rows, x_ai_reads, today), MEMBER_CONFLICTS_PATH)
+    write_deadline_warnings(find_missed_members(rows, posts, today), MISSED_MEMBERS_PATH)
     prev = load_prev_rows(args.csv)
     problem = None if args.force else check_drop(prev, rows, args.start, args.end, events_count)
     if problem:
@@ -3853,7 +4222,9 @@ def main():
     print(f"1 件ずつの .ics: {events_dir}/（{n} 件を更新）")
 
     warnings = []
-    deadlines = collect_deadlines(posts, args.end, today, warnings)
+    deadlines = collect_deadlines(posts, args.end, today, warnings, reader)
+    if not args.x_only:  # 公式 X だけの更新では、前回の全体の更新の結果を消さない
+        reader.save()
     # 公式 X だけで告知される申込・締切（--no-memo のときは AI を呼ばず、保存済みの結果だけ使う）
     deadlines = merge_x_deadlines(deadlines, [r for r in x_deadline_rows(today, *(("", "") if args.no_memo else ()))
                                               if r["date"] < args.end.isoformat()])

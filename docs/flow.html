@@ -173,16 +173,16 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     <ol class="steps">
       <li class="step">
         <div class="step-body">
-          <div class="step-title"><h3>公式カレンダー</h3><span class="tag rule">ルール</span></div>
-          <p>予定の一覧と各イベントページを読み、時刻・会場・出演メンバーを取り出す。毎回すべて読み直すので、ページが書き換わればそのまま反映される。</p>
+          <div class="step-title"><h3>公式カレンダー</h3><span class="tag ai">AI</span><span class="tag file">page_ai.json</span></div>
+          <p>予定の一覧を取り、各イベントページの時刻・会場・出演メンバー（部ごとの出演も）を AI で読む。毎回すべてのページを取得し、書き換わったページだけ読み直す。AI の値が空ならルールの値で埋め、AI が使えないページはルールで読む。</p>
         </div>
       </li>
       <li class="step">
         <div class="step-body">
           <div class="step-title"><h3>お知らせ記事（過去 365 日）</h3></div>
           <div class="branches">
-            <div class="branch"><span class="when">【開催日】の記事・月ごとのスケジュール公開</span><span class="what">日付と予定名を読む</span><span class="tags"><span class="tag rule">ルール</span></span></div>
-            <div class="branch"><span class="when">ルールで読めない記事（ラジオ出演のまとめなど）</span><span class="what">番組の予定を読む</span><span class="tags"><span class="tag ai">AI</span><span class="tag file">post_ai.json</span></span></div>
+            <div class="branch"><span class="when">すべての記事</span><span class="what">予定（日付・予定名・時刻・部ごとの出演・会場・番組）を読む。同じ日・同じ会場の催しは 1 件</span><span class="tags"><span class="tag ai">AI</span><span class="tag file">post_ai.json</span></span></div>
+            <div class="branch"><span class="when">AI が使えない記事（キーがない・失敗・上限）</span><span class="what">【開催日】の記事・月ごとのスケジュールから日付と予定名を読む（予備。AI の値が空のときの補いと、比べ合わせにも使う）</span><span class="tags"><span class="tag rule">ルール</span></span></div>
           </div>
           <p>読んだ予定は、公式カレンダーの同じ予定と 1 件にまとめる。同じ予定かは、どの予定にも付く語（グループ名・作品名・「リリース記念」など）を除いた予定名と会場、記事の本文に公式の予定名（メンバーの名前は除く）があるかで比べる。店舗のキャンペーンは、その日のイベントとは別の予定にする。同じ日・同じメンバー・同じ時刻の予定が残れば、まとめ損ねの可能性として実行ログに出す。</p>
         </div>
@@ -259,8 +259,8 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       </li>
       <li class="step">
         <div class="step-body">
-          <div class="step-title"><h3>申込・締切</h3><span class="tag rule">ルール</span><span class="tag ai">AI（公式 X）</span><span class="tag file">x_deadlines.json</span></div>
-          <p>お知らせ記事の「受付期間」などから日時を読み、<code>deadlines.md</code>・<code>.csv</code>・<code>.ics</code> に書き出す。受付期間の途中で公開された記事は受付開始も残す。最近の記事で公開日より前の日付があれば、記載ミスの可能性として書き出す。公式 X だけで告知された受付（他団体のイベントのチケット、追加販売など）も、受付・販売などの語と日付がある投稿を AI で読んで足す（日時が本文にあるかを確かめ、記事と同じものは重ねない）。</p>
+          <div class="step-title"><h3>申込・締切</h3><span class="tag ai">AI</span><span class="tag file">post_ai.json</span><span class="tag file">x_deadlines.json</span></div>
+          <p>お知らせ記事を AI で読み（AI が使えない記事は「受付期間」などをルールで読む）、申込・締切の日時を<code>deadlines.md</code>・<code>.csv</code>・<code>.ics</code> に書き出す。受付期間の途中で公開された記事は受付開始も残す。最近の記事で公開日より前の日付があれば、記載ミスの可能性として書き出す。公式 X だけで告知された受付（他団体のイベントのチケット、追加販売など）も、受付・販売などの語と日付がある投稿を AI で読んで足す（日時が本文にあるかを確かめ、記事と同じものは重ねない）。</p>
         </div>
       </li>
     </ol>
@@ -308,14 +308,15 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       <table>
         <thead><tr><th>処理</th><th>対象</th><th>保存先</th></tr></thead>
         <tbody>
-          <tr><td>お知らせ記事の読み取り</td><td>ルールで読めない記事</td><td><code>post_ai.json</code></td></tr>
+          <tr><td>お知らせ記事の予定・申込・締切</td><td>すべての記事（ルールと食い違った値を VPS に記録）</td><td><code>post_ai.json</code>、<code>read_compare.jsonl</code>（リポジトリの外）</td></tr>
+          <tr><td>イベントページの時刻・出演・会場</td><td>公式カレンダーのすべての予定</td><td><code>page_ai.json</code></td></tr>
           <tr><td>公式 X の新しい予定</td><td>ルールで読めない投稿（読めた投稿も AI に読ませ、比べた結果を評価用に VPS に記録）</td><td><code>x_events.json</code>、<code>ai_compare.jsonl</code>（リポジトリの外）</td></tr>
           <tr><td>公式 X の変更・中止</td><td>本文に変更・中止などを含む投稿（月 2〜3 件）</td><td><code>x_notices.json</code></td></tr>
           <tr><td>参加メモ</td><td>公式の案内がある予定</td><td><code>memos.json</code></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="callout"><b>どれも同じ考え方です。</b>AI は読むだけで、日付・予定名・時刻・会場が本文に実際に書かれているかをコードが確かめてから使います。API キーがなければ AI の部分だけ飛ばし、ルールの処理はそのまま動きます。</p>
+    <p class="callout"><b>どれも同じ考え方です。</b>AI は読むだけで、日付・予定名・時刻・会場が本文に実際に書かれているかをコードが確かめてから使います。API キーがなければ保存した結果を使い、結果のない記事・ページはルールで読みます。</p>
   </section>
 
   <section aria-labelledby="s6">
