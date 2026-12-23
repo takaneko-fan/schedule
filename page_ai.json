@@ -1,0 +1,147 @@
+{
+ "https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/#2027-03-14": {
+  "hash": "01d331743e6fa3a1ed1633ba823fae44149579d0",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [],
+   "open": "",
+   "parts": [],
+   "start": "14:05",
+   "venue": "日立市池の川さくらアリーナ"
+  }
+ },
+ "https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/#2026-12-24": {
+  "hash": "e95a59e6dcbaf1f069f735c3b71d6c4624b015e4",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [],
+   "open": "",
+   "parts": [
+    {
+     "members": [],
+     "time": "第一部[OPEN/START] 15:00/16:00"
+    },
+    {
+     "members": [],
+     "time": "第二部[OPEN/START] 18:30/19:30"
+    }
+   ],
+   "start": "",
+   "venue": "ヒューリックホール東京"
+  }
+ },
+ "https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/#2026-12-26": {
+  "hash": "619a7bc40a264958aa9c6ae9074f36d8cae216de",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [
+    "城月菜央",
+    "涼海すう",
+    "橋本桃呼",
+    "葉月紗蘭",
+    "東山恵里沙",
+    "日向端ひな",
+    "松本ももな",
+    "籾山ひめり"
+   ],
+   "open": "",
+   "parts": [
+    {
+     "members": [
+      "城月菜央",
+      "橋本桃呼",
+      "東山恵里沙",
+      "日向端ひな"
+     ],
+     "time": "1部　11:00-12:00 『個別2ショット撮影会』"
+    },
+    {
+     "members": [
+      "涼海すう",
+      "葉月紗蘭",
+      "松本ももな",
+      "籾山ひめり"
+     ],
+     "time": "2部　12:10-13:10 『個別2ショット撮影会』"
+    },
+    {
+     "members": [
+      "城月菜央",
+      "橋本桃呼",
+      "東山恵里沙",
+      "日向端ひな"
+     ],
+     "time": "3部　13:40-14:40 『個別TikTok撮影会』"
+    },
+    {
+     "members": [
+      "涼海すう",
+      "葉月紗蘭",
+      "松本ももな",
+      "籾山ひめり"
+     ],
+     "time": "4部　14:50-15:50 『個別TikTok撮影会』"
+    },
+    {
+     "members": [
+      "城月菜央",
+      "橋本桃呼",
+      "東山恵里沙",
+      "日向端ひな"
+     ],
+     "time": "5部　16:10-17:10 『個別2ショット撮影会』"
+    },
+    {
+     "members": [
+      "涼海すう",
+      "葉月紗蘭",
+      "松本ももな",
+      "籾山ひめり"
+     ],
+     "time": "6部　17:20-18:20 『個別2ショット撮影会』"
+    }
+   ],
+   "start": "",
+   "venue": "TOC有明Convention Hall WESTホール"
+  }
+ },
+ "https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/#2027-01-03": {
+  "hash": "f3d11764904dda39103d78f73956212dadb0a12e",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "19:30",
+   "members": [],
+   "open": "16:30",
+   "parts": [],
+   "start": "17:30",
+   "venue": "豊洲PIT"
+  }
+ },
+ "https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/#2027-01-17": {
+  "hash": "a1709af6b0725bd6a704de78f307e56031c960c3",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [],
+   "open": "10:30",
+   "parts": [],
+   "start": "11:00",
+   "venue": "KBSホール"
+  }
+ },
+ "https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/#2027-01-16": {
+  "hash": "8abd961b0c8d2832da3475bb003445b5e445b838",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [],
+   "open": "10:30",
+   "parts": [],
+   "start": "11:00",
+   "venue": "GORILLA HALL OSAKA"
+  }
+ }
+}
