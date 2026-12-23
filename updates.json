@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-24T02:28",
+  "items": [
+   {
+    "level": "decided",
+    "kind": "会場決定",
+    "date": "2026-12-27",
+    "title": "メンバーとオンライン個別お話し会",
+    "change": "SPACE MAKE",
+    "uid": "a3b5c794516980c9",
+    "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
+   }
+  ]
+ },
+ {
   "at": "2026-12-22T21:51",
   "items": [
    {
@@ -81,20 +95,6 @@
     "change": "22:00",
     "uid": "e0e2db543f13eb26",
     "source": "https://x.com/takanenofficial/status/2133472267816271927"
-   }
-  ]
- },
- {
-  "at": "2026-12-15T14:12",
-  "items": [
-   {
-    "level": "important",
-    "kind": "葉月欠席",
-    "date": "2026-12-15",
-    "title": "『DRAMATIC POP DX』",
-    "change": "",
-    "uid": "3eeb8ec2d016cf84",
-    "source": "https://x.com/takanenofficial/status/2132702227357909422"
    }
   ]
  }
