@@ -95,6 +95,8 @@
 | `x_check.json` | 公式 X の確認（`check_x.py`）が最後に起動した投稿と時刻 |
 | `x_links.json` | 候補の予定が 2 件以上ある公式 X の投稿が、どの予定についてかの AI の判断（投稿の一部を含む） |
 | `ai_compare.jsonl` | ルールと AI の読み取りの比べ合わせ（下の「AI の読み取りの評価」） |
+| `read_compare.jsonl` | 公式サイトの記事・イベントページで、ルールと AI の値が食い違った項目（AI の値を使った。下の「AI の読み取りの評価」） |
+| `missed_members.json` | 出演を取り込めていない可能性（F-21。毎回置き換える） |
 
 ### AI の読み取りの評価
 
@@ -108,12 +110,18 @@ python3 ops/ai_compare_report.py --since 2026-11-17 # この日以降の投稿�
 - 項目ごとの一致率と、食い違い・片方だけの例（投稿の URL 付き）、AI だけが読めた投稿の一覧が出る。
 - 例を 1 件ずつ投稿と見比べ、「ルールが正しい／AI が正しい／どちらも誤り」に分ける。結果は [検証記録・経緯](notes.md) に書き、会場を AI でも読むか、ルールを直すかを決める。
 
+公式サイトの記事・イベントページは AI の読み取りを使い、ルールと食い違った値を `read_compare.jsonl` に 1 行ずつ足す（どの記事・ページの、どの項目で、ルールと AI の値）。毎月の運用の確認で見て、AI が誤っていた例があれば、ルールを足すのではなく、指示文（`ARTICLE_EVENT_INSTRUCTION` など）か検証を直す（[設計](design.md)「公式サイトの AI 読み取り」）。指示文を変えると、次の更新で全部の記事（約 120 件）とこれからの予定のイベントページを読み直す（約 60 円）。
+
+```sh
+tail -n 50 ~/.local/state/takaneko-fan/read_compare.jsonl
+```
+
 ### 定期的に見直すこと
 
 - 予定データのコミットに、出力が変わらないものが混ざっていないか
 - 文書（機能仕様書・設計・この文書・処理の流れの図）と実装がずれていないか
 - AI と X API の利用料（実行ログの概算。X API は毎回「X API 利用量: 今月 N 件（約 $… ・約 … 円、毎月 28 日にリセット）／今日（UTC） M 件」と出る。今月の件数が急に増えていないか）
-- ルールと AI の読み取りの比べ合わせ（上記「AI の読み取りの評価」）
+- ルールと AI の読み取りの比べ合わせ（上記「AI の読み取りの評価」。公式 X の `ai_compare.jsonl` と、公式サイトの `read_compare.jsonl`）
 - 公式の発表の仕方（中止・欠席の告知の書き方など）が変わっていないか
 
 ## 更新の流れ（`run_update.sh`）
@@ -122,8 +130,8 @@ python3 ops/ai_compare_report.py --since 2026-11-17 # この日以降の投稿�
 
 1. `git pull --ff-only` で最新にする。
 2. `python3 fetch_schedule.py` を実行する（`run_update.sh` の引数はそのまま渡る）。安全策で止まったら、ここで失敗する。
-3. `python3 remind.py` で今日の申込を知らせ、`python3 notify.py --warnings` で記載ミスの可能性を知らせる（予定に変化がない回も実行。失敗しても続行）。
-4. `schedule.*`・`deadlines.*` の 6 ファイルと `memos.json`・`post_ai.json`・`events/`・`x_events.json`・`x_notices.json` を `git add` する。差分がなければ「予定に変化なし」で終了。
+3. `python3 remind.py` で今日の申込を知らせ、`python3 notify.py --warnings` で記載ミス・会場や出演の取りこぼし・出演の食い違いの可能性を知らせる（予定に変化がない回も実行。失敗しても続行）。
+4. `schedule.*`・`deadlines.*` の 6 ファイルと `memos.json`・`post_ai.json`・`page_ai.json`・`events/`・`x_events.json`・`x_notices.json` を `git add` する。差分がなければ「予定に変化なし」で終了。
 5. `feat: YYYY-MM-DD HH:MMの登録`（日本時間の日時）でコミットし、push する。
 6. `python3 notify.py` で更新の内容を通知する。通知に失敗しても `run_update.sh` は失敗にしない。
 
