@@ -2,7 +2,7 @@
 
 - 取得元: https://takanenonadeshiko.jp/schedule/ （カレンダー）、https://takanenonadeshiko.jp/news/ （お知らせ記事）、公式X @takanenofficial （公式サイト未掲載の告知）
 - 掲載範囲: 過去の予定（✅ 済）と、取得した日から約1年先までの予定
-- 件数: 126 件（うち済 109 件）
+- 件数: 127 件（うち済 109 件）
 
 「済」に ✅ が付いている予定は終了済みです。開始日より前の予定は前回までの取得結果を引き継いでいます。
 
@@ -92,6 +92,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -101,7 +102,7 @@
 
 ## 城月菜央
 
-個別 11 件 ／ グループ含む合計 83 件
+個別 11 件 ／ グループ含む合計 84 件
 
 ### 個別スケジュール
 
@@ -200,6 +201,7 @@
 |  | 2026-12-25(金) |  | [✿城月菜央誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -209,7 +211,7 @@
 
 ## 涼海すう
 
-個別 11 件 ／ グループ含む合計 83 件
+個別 11 件 ／ グループ含む合計 84 件
 
 ### 個別スケジュール
 
@@ -307,6 +309,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -317,7 +320,7 @@
 
 ## 橋本桃呼
 
-個別 11 件 ／ グループ含む合計 83 件
+個別 11 件 ／ グループ含む合計 84 件
 
 ### 個別スケジュール
 
@@ -415,6 +418,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -425,7 +429,7 @@
 
 ## 葉月紗蘭
 
-個別 16 件 ／ グループ含む合計 88 件
+個別 16 件 ／ グループ含む合計 89 件
 
 ### 個別スケジュール
 
@@ -533,6 +537,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -543,7 +548,7 @@
 
 ## 東山恵里沙
 
-個別 18 件 ／ グループ含む合計 90 件
+個別 18 件 ／ グループ含む合計 91 件
 
 ### 個別スケジュール
 
@@ -655,6 +660,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -665,7 +671,7 @@
 
 ## 日向端ひな
 
-個別 14 件 ／ グループ含む合計 86 件
+個別 14 件 ／ グループ含む合計 87 件
 
 ### 個別スケジュール
 
@@ -769,6 +775,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -779,7 +786,7 @@
 
 ## 松本ももな
 
-個別 12 件 ／ グループ含む合計 84 件
+個別 12 件 ／ グループ含む合計 85 件
 
 ### 個別スケジュール
 
@@ -879,6 +886,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -889,7 +897,7 @@
 
 ## 籾山ひめり
 
-個別 14 件 ／ グループ含む合計 86 件
+個別 14 件 ／ グループ含む合計 87 件
 
 ### 個別スケジュール
 
@@ -993,6 +1001,7 @@
 |  | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
@@ -1206,6 +1215,7 @@
 |  | 2026-12-25(金) |  | [✿城月菜央誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 城月菜央 |
 |  | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール | グループ（全員） |
 |  | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE | グループ（全員） |
+|  | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  | グループ（全員） |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT | グループ（全員） |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA | グループ（全員） |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール | グループ（全員） |
