@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//takaneko-data//fetch_schedule.py//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e2efde983ad1f814@takaneko-data-mine
+DTSTAMP:20261224T121746Z
+DTSTART;TZID=Asia/Tokyo:20270214T124000
+DTEND;TZID=Asia/Tokyo:20270214T144000
+SUMMARY:たかねこフェス vol.7〜バレンタインパーティー2027
+ 〜
+LOCATION:LINE CUBE SHIBUYA
+DESCRIPTION:時間: OPEN 12:00 / START 12:40\n出演: グループ（全員
+ ）\nカテゴリ: お知らせ記事\n情報元: https://takanenonadeshik
+ o.jp/takanekofes-vol-7-valentineparty2027/\n\n【参加メモ】\n📍 会
+ 場: LINE CUBE SHIBUYA\n🕙 当日の流れ: 2027年2月14日(日) OPEN 1
+ 2:00／START 12:40\n🎫 参加方法・当日券: オフィシャル先
+ 行はイープラス抽選：12/25(金)21:00〜1/4(月)23:59／一般発
+ 売は1/14(木)12:00〜、イープラス／未就学児童入場不可\n
+ 💴 料金: 前方エリア指定席 12\,000円（税込・10列目以内
+ 確約）／通常チケット（全自由）3\,300円（税込）／入
+ 場時ドリンク代500円別途、再入場時も500円\n🎒 持ち物:
+  チケット／前方エリア指定席は現物の本人確認書類／
+ 入場時に持物検査・金属探知機による身体検査あり\n
+ 📸 ルール: 会場内の写真・動画撮影、録音は禁止／モ
+ ッシュ・ダイブ・ジャンプ・リフト等は禁止／通常チ
+ ケットは前方エリア以外の空いている座席を利用、荷
+ 物での場所取りは禁止\n⚠️ 注意: 再入場可（チケット
+ 提示・ドリンク代500円必要）／チケット紛失・忘れに
+ よる再発行不可、払い戻し不可／購入者本人のみ入場
+ 可／アルコール持込・飲酒入場禁止／祝い花、ファン
+ レター、プレゼントは受取不可／小学生以下は保護者
+ 同伴・保護者も要チケット、未就学児童は入場不可\nℹ
+ ️ その他: 前方エリア指定席は入場時・再入場時に本
+ 人確認とリストバンド装着／本人確認書類は運転免許
+ 証、パスポート、マイナンバーカード等の現物（コピ
+ ー・期限切れ不可）／12歳まで健康保険証1点可／前方
+ エリアは譲渡禁止、本人確認不可の場合は入場不可\n
+ 📣 公式 X の最新情報: 出演者：AOAO、α＋、UtaGe!、可憐
+ なアイボリー、Jams Collection、SEKAIE☆、Devil ANTHEM.、ドラ
+ マチックレコード、なみだ色の消しごむ、NEO JAPONISM、
+ ハルニシオン、fav me、Pretty Chuu、フルコース、Rain Tree（
+ 12/24 の投稿）\n🔗 公式 X: 12/24 https://x.com/takanenofficial/sta
+ tus/2136073151515881531\n🤖 公式の案内と公式 X の投稿を AI 
+ が要約したものです。必ず情報元で確認してください
+ 。
+URL:https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

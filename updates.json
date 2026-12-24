@@ -1,5 +1,94 @@
 [
  {
+  "at": "2026-12-24T21:17",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-02-14",
+    "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+    "change": "OPEN 12:00 / START 12:40 ・ LINE CUBE SHIBUYA",
+    "uid": "e2efde983ad1f814",
+    "source": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/"
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-25",
+    "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+    "change": "抽選の受付開始 12/25(金) 21:00〜",
+    "source": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/",
+    "deadline": {
+     "date": "2026-12-25",
+     "time": "21:00",
+     "kind": "受付開始",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "url": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2027-01-04",
+    "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+    "change": "抽選の締切 1/4(月) 23:59まで",
+    "source": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/",
+    "deadline": {
+     "date": "2027-01-04",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "url": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2027-01-07",
+    "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+    "change": "当落発表 1/7(木) 13:00",
+    "source": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/",
+    "deadline": {
+     "date": "2027-01-07",
+     "time": "13:00",
+     "kind": "当落発表",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "url": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2027-01-11",
+    "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+    "change": "入金締切 1/11(月) 21:00まで",
+    "source": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/",
+    "deadline": {
+     "date": "2027-01-11",
+     "time": "21:00",
+     "kind": "入金締切",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "url": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2027-01-14",
+    "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+    "change": "一般発売 1/14(木) 12:00〜",
+    "source": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/",
+    "deadline": {
+     "date": "2027-01-14",
+     "time": "12:00",
+     "kind": "一般発売",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "url": "https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-24T02:28",
   "items": [
    {

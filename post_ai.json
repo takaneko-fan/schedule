@@ -7929,6 +7929,59 @@
    ]
   }
  },
+ "deadlines|https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/": {
+  "hash": "83d0a981e5ef51d0cfde4bd10db39588ad376b4f",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "items": [
+    {
+     "date": "2026-12-25",
+     "detail": "オフィシャル先行受付・抽選",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "held": "2027-02-14",
+     "kind": "受付開始",
+     "note": "12/25(金)21:00〜1/4(月)23:59",
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-04",
+     "detail": "オフィシャル先行受付・抽選",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "held": "2027-02-14",
+     "kind": "受付締切",
+     "note": "12/25(金)21:00〜1/4(月)23:59",
+     "time": "23:59"
+    },
+    {
+     "date": "2027-01-07",
+     "detail": "オフィシャル先行受付・抽選",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "held": "2027-02-14",
+     "kind": "当落発表",
+     "note": "1/7(木)13:00〜1/11(月)21:00",
+     "time": "13:00"
+    },
+    {
+     "date": "2027-01-11",
+     "detail": "オフィシャル先行受付・抽選",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "held": "2027-02-14",
+     "kind": "入金締切",
+     "note": "1/7(木)13:00〜1/11(月)21:00",
+     "time": "21:00"
+    },
+    {
+     "date": "2027-01-14",
+     "detail": "チケット一般発売",
+     "event": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "held": "2027-02-14",
+     "kind": "一般発売",
+     "note": "1/14(木)12:00〜",
+     "time": "12:00"
+    }
+   ]
+  }
+ },
  "deadlines|https://takanenonadeshiko.jp/takanekofes-vol6/": {
   "hash": "c0f279a39c98c4a6656475930672bc9cc0cdeae8",
   "model": "gpt-5.6-luna",
@@ -18676,6 +18729,26 @@
      "station": "",
      "title": "高嶺のなでしこ 年末大感謝祭 2026 個別2ショット撮影会・個別TikTok撮影会",
      "venue": "TOC有明Convention Hall WESTホール"
+    }
+   ]
+  }
+ },
+ "events|https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/": {
+  "hash": "0aa52f5b9919399a4511f23c193465436d068b3d",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "events": [
+    {
+     "date": "2027-02-14",
+     "end": "",
+     "media": "",
+     "members": [],
+     "open": "12:00",
+     "parts": [],
+     "start": "12:40",
+     "station": "",
+     "title": "たかねこフェス vol.7〜バレンタインパーティー2027〜",
+     "venue": "LINE CUBE SHIBUYA"
     }
    ]
   }
