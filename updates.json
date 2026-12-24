@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-25T00:18",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-12-25",
+    "title": "✿城月菜央誕生日✿",
+    "change": "",
+    "uid": "f20c990a49c64f6a",
+    "source": "https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/"
+   }
+  ]
+ },
+ {
   "at": "2026-12-24T21:31",
   "items": [
    {
@@ -184,20 +198,6 @@
      "event": "12/27 オンライン個別お話し会",
      "url": "https://x.com/takanenofficial/status/2134997326553088376"
     }
-   }
-  ]
- },
- {
-  "at": "2026-12-17T17:00",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-17",
-    "title": "TAKANEKO TUBE",
-    "change": "22:00",
-    "uid": "e0e2db543f13eb26",
-    "source": "https://x.com/takanenofficial/status/2133472267816271927"
    }
   ]
  }
