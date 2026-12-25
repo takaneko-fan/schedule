@@ -151,6 +151,24 @@
    }
   ]
  },
+ "2027-01-21|https://x.com/takanenofficial/status/2136326081334669612": {
+  "generated": "2026-12-25",
+  "hash": "",
+  "memo": {},
+  "model": "gpt-5.6-luna",
+  "x_changes": [],
+  "x_hash": "a6bef2d7e29069b7fdc8ef94e24a6625a9ad080c",
+  "x_items": [
+   "一般販売は12月25日21:00から（12/25 の投稿）",
+   "料金：前方7,000円／一般3,500円（別途1ドリンク代）（12/25 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/25",
+    "url": "https://x.com/takanenofficial/status/2136326081334669612"
+   }
+  ]
+ },
  "2027-02-14|https://takanenonadeshiko.jp/takanekofes-vol-7-valentineparty2027/": {
   "generated": "2026-12-24",
   "hash": "d29d6de815555094155054d9384e4b5a1c6cd1c3",
