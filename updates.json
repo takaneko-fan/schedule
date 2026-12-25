@@ -1,5 +1,40 @@
 [
  {
+  "at": "2026-12-25T21:01",
+  "items": [
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-25",
+    "title": "城月菜央誕生日記念",
+    "change": "受付開始（グッズ受注販売） 12/25(金) 21:00〜",
+    "source": "https://x.com/takanenofficial/status/2136431765438767593",
+    "deadline": {
+     "date": "2026-12-25",
+     "time": "21:00",
+     "kind": "受付開始",
+     "event": "城月菜央誕生日記念",
+     "url": "https://x.com/takanenofficial/status/2136431765438767593"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-29",
+    "title": "城月菜央誕生日記念",
+    "change": "受付締切（グッズ受注販売） 12/29(火) 23:59まで",
+    "source": "https://x.com/takanenofficial/status/2136431765438767593",
+    "deadline": {
+     "date": "2026-12-29",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "城月菜央誕生日記念",
+     "url": "https://x.com/takanenofficial/status/2136431765438767593"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-25T14:01",
   "items": [
    {
