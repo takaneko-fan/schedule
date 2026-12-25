@@ -16,24 +16,22 @@
   },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "d3a545ae2310a7daa80e9486bd5a815f1f2aaa0e",
+  "x_hash": "a0c3ea3cc9c3b1712f65dc4ae02c212d5c063e7c",
   "x_items": [
-   "着用衣装：1～2部はメンバーセレクト過去衣装、3～4部は「純情乙女のイタズラ宣言」MV衣装、5～6部は私服（12/1 の投稿）",
-   "TikTok撮影会は全枠完売（12/3 の投稿）",
-   "参加券の枠数は残りわずか（12/16 の投稿）"
+   "当日券を10:00から販売（12/25 の投稿）",
+   "1～2部：メンバーセレクト過去衣装（12/25 の投稿）",
+   "3～4部：「純情乙女のイタズラ宣言」MV衣装（12/25 の投稿）",
+   "5～6部：私服（12/25 の投稿）",
+   "参加枠は残りわずか（12/16 の投稿）"
   ],
   "x_sources": [
    {
-    "label": "12/1",
-    "url": "https://x.com/takanenofficial/status/2127674057730486686"
-   },
-   {
-    "label": "12/3",
-    "url": "https://x.com/takanenofficial/status/2128413944150987135"
-   },
-   {
     "label": "12/16",
     "url": "https://x.com/takanenofficial/status/2133109889019105636"
+   },
+   {
+    "label": "12/25",
+    "url": "https://x.com/takanenofficial/status/2136474717292994601"
    }
   ]
  },
