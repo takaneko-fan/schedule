@@ -1,4 +1,16 @@
 {
+ "https://takanenonadeshiko.jp/events/event/%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%83%95%e3%82%a7%e3%82%b9-vol-7-%e3%80%9c%e3%83%90%e3%83%ac%e3%83%b3%e3%82%bf%e3%82%a4%e3%83%b3%e3%83%91%e3%83%bc%e3%83%86%e3%82%a3%e3%83%bc2027%e3%80%9c/#2027-02-14": {
+  "hash": "9febce525ee06bedf4054ec0ad11859097ffd6fe",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [],
+   "open": "12:00",
+   "parts": [],
+   "start": "12:40",
+   "venue": "LINE CUBE SHIBUYA"
+  }
+ },
  "https://takanenonadeshiko.jp/events/event/%e5%a4%a7%e5%90%8c%e7%94%9f%e5%91%bdsv-league-women-%e3%83%ac%e3%82%ae%e3%83%a5%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3-%e7%ac%ac18%e7%af%80-%e3%80%8castemo%e3%83%aa%e3%83%b4%e3%82%a1/#2027-03-14": {
   "hash": "01d331743e6fa3a1ed1633ba823fae44149579d0",
   "model": "gpt-5.6-luna",
@@ -121,6 +133,18 @@
    "parts": [],
    "start": "11:00",
    "venue": "GORILLA HALL OSAKA"
+  }
+ },
+ "https://takanenonadeshiko.jp/events/event/shishi-fes-vol-2/#2027-01-21": {
+  "hash": "658f655dbef21942a19263859aad407c85826e64",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "end": "",
+   "members": [],
+   "open": "14:15",
+   "parts": [],
+   "start": "15:00",
+   "venue": "ZeppShinjuku(TOKYO)"
   }
  }
 }
