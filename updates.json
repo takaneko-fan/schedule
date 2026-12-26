@@ -1,5 +1,25 @@
 [
  {
+  "at": "2026-12-26T09:17",
+  "items": [
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-26",
+    "title": "新春ライブ2027〜重大発表〜",
+    "change": "一般発売 12/26(土) 10:00〜",
+    "source": "https://takanenonadeshiko.jp/newyear-live-2027/",
+    "deadline": {
+     "date": "2026-12-26",
+     "time": "10:00",
+     "kind": "一般発売",
+     "event": "新春ライブ2027〜重大発表〜",
+     "url": "https://takanenonadeshiko.jp/newyear-live-2027/"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-25T21:01",
   "items": [
    {
