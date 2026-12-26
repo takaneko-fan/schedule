@@ -1,5 +1,55 @@
 [
  {
+  "at": "2026-12-26T12:01",
+  "items": [
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-26",
+    "title": "たかねこクリスマスパーティ2026",
+    "change": "受付開始（クリスマスグッズのEC販売） 12/26(土) 12:00〜",
+    "source": "https://x.com/takanenofficial/status/2136658260904321245",
+    "deadline": {
+     "date": "2026-12-26",
+     "time": "12:00",
+     "kind": "受付開始",
+     "event": "たかねこクリスマスパーティ2026",
+     "url": "https://x.com/takanenofficial/status/2136658260904321245"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2026-12-31",
+    "title": "たかねこクリスマスパーティ2026",
+    "change": "受付締切（クリスマスグッズのEC販売） 12/31(木) 23:59まで",
+    "source": "https://x.com/takanenofficial/status/2136658260904321245",
+    "deadline": {
+     "date": "2026-12-31",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "たかねこクリスマスパーティ2026",
+     "url": "https://x.com/takanenofficial/status/2136658260904321245"
+    }
+   },
+   {
+    "level": "deadline",
+    "kind": "申込",
+    "date": "2027-01-07",
+    "title": "たかねこクリスマスパーティ2026",
+    "change": "受付締切（グループグッズのEC販売） 1/7(木) 23:59まで",
+    "source": "https://x.com/takanenofficial/status/2136658260904321245",
+    "deadline": {
+     "date": "2027-01-07",
+     "time": "23:59",
+     "kind": "受付締切",
+     "event": "たかねこクリスマスパーティ2026",
+     "url": "https://x.com/takanenofficial/status/2136658260904321245"
+    }
+   }
+  ]
+ },
+ {
   "at": "2026-12-26T09:17",
   "items": [
    {
