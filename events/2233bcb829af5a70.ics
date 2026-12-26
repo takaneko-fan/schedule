@@ -14,7 +14,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2233bcb829af5a70@takaneko-data-mine
-DTSTAMP:20261217T151808Z
+DTSTAMP:20261226T000120Z
 DTSTART;TZID=Asia/Tokyo:20270103T173000
 DTEND;TZID=Asia/Tokyo:20270103T193000
 SUMMARY:高嶺のなでしこ 新春ライブ2027 〜重大発表〜
@@ -50,8 +50,13 @@ DESCRIPTION:時間: OPEN 16:30 / START 17:30\n出演: グループ（全員
  ポチ袋を入場時に進呈／新春チケットには付属なし／
  お年玉ペアチケットは2名分につき1枚進呈／スタンド花
  は「高嶺のなでしこ」宛のみ、納品10:00〜12:00・回収20:0
- 0〜21:00\n🤖 公式の案内を AI が要約したものです。必ず
- 情報元で確認してください。
+ 0〜21:00\n📣 公式 X の最新情報: 一般販売は先着順で、
+ 予定枚数に達し次第販売終了（12/26 の投稿）／新春チ
+ ケット（スタンディング）は会場後方エリアでの観覧
+ （12/26 の投稿）\n🔗 公式 X: 12/26 https://x.com/takanenofficial/
+ status/2136612971308564555\n🤖 公式の案内と公式 X の投稿を A
+ I が要約したものです。必ず情報元で確認してください
+ 。
 URL:https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e
  3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3
  %83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/

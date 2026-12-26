@@ -75,9 +75,17 @@
   },
   "model": "gpt-5.6-luna",
   "x_changes": [],
-  "x_hash": "f001444821a5416518b6f44de2be1df969cb9fd2",
-  "x_items": [],
-  "x_sources": []
+  "x_hash": "74a0755cae46fd4c976cc06d2ab4e8b4d22e6b96",
+  "x_items": [
+   "一般販売は先着順で、予定枚数に達し次第販売終了（12/26 の投稿）",
+   "新春チケット（スタンディング）は会場後方エリアでの観覧（12/26 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/26",
+    "url": "https://x.com/takanenofficial/status/2136612971308564555"
+   }
+  ]
  },
  "2027-01-16|https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/": {
   "generated": "2026-12-07",
