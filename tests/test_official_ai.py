@@ -103,6 +103,16 @@ class InstructionTest(unittest.TestCase):
         self.assertIn("配信ではありません", fs.ARTICLE_EVENT_INSTRUCTION)
         self.assertIn("SPACE MAKE", fs.ARTICLE_EVENT_INSTRUCTION)
 
+    def test_x_thanks_post_is_not_schedule(self):
+        """配信の御礼の投稿の「このあと20:00…」を、終わった配信の開始時刻と読まない（12/28 の生配信の御礼の投稿）。"""
+        self.assertIn("アーカイブの案内", fs.X_LLM_INSTRUCTION)
+        self.assertIn("何の予告か書かれていない時刻", fs.X_LLM_INSTRUCTION)
+        tweet = {"id": "1", "created_at": "2026-12-28T10:58:33.000Z",
+                 "text": "#高嶺のなでしこ 公式YouTube『 たかねこ2026年もありがとう生配信!! 』ご視聴いただいた皆さまありがとうございました"
+                         "\nアーカイブ配信はこちら\n⏰このあと20:00…!!"}
+        with mock.patch.object(fs, "x_llm_read", return_value=({"is_schedule": False, "events": []}, (1, 1))):
+            self.assertEqual(fs.x_llm_candidates(tweet, "openai", "k", [0, 0]), [])
+
 
 class PartsTest(unittest.TestCase):
     def test_circled_numbers_and_runs(self):
