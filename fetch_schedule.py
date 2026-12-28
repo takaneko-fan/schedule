@@ -438,6 +438,7 @@ MEDIA_WORDS = {  # 投稿にこの語があれば番組とみなす（上から�
 TV_STATION_RE = re.compile(r"メ[〜~ー－]?テレ|日テレ|テレ朝|テレ東|フジテレビ|TOKYO ?MX|BS\d|BS(?:日テレ|朝日|TBS|テレ東|フジ)")
 MEDIA_NOT_PROGRAM_RE = re.compile(r"サイン会|お話し?会|握手|撮影会")  # オンラインの特典会は会場がなくても番組ではない
 AI_CATEGORY = "AI読み取り"  # ルールで読めず LLM が読み取った予定の category に足す
+RELEASE_CATEGORY = "発売"  # 発売日の行（お知らせ記事の CD、公式 X の雑誌など。is_release）の category に足す
 IMAGE_CATEGORY = "画像読み取り"  # 公式 X の告知画像の一覧（ラジオ出演のスケジュールなど）にしかない予定の category に足す
 IMAGE_MEMBERS_LABEL = "メンバー未記載"  # 画像の一覧は顔写真だけで名前がないので、出演はグループ（全員）として扱い、こう表示する
 X_LLM_MAX_TRIES = 3  # LLM の呼び出しに失敗した投稿を読み直す上限
@@ -898,7 +899,8 @@ def x_publishable(c):
     """予定一覧に入れてよいか。当日の告知（「このあと」「本日」）は、会場のない番組だけ入れる
     （ラジオ・テレビ・配信の出演は公式の告知どおりで、今いる場所を新たに知らせることにならないため）。"""
     if c["today"]:
-        return bool(c.get("media")) and not c["venue"] and bool(c["title"])
+        # 雑誌などの発売日（「本日発売」）も場所がないので入れる
+        return (bool(c.get("media")) or c.get("release", False)) and not c["venue"] and bool(c["title"])
     return c["sure"]
 
 
@@ -1414,6 +1416,13 @@ def is_release(row):
     return row["title"].rstrip().endswith(("リリース", "発売"))
 
 
+def release_listed(pr, r):
+    """公式 X の雑誌などの発売日（pr）と、公式カレンダーの同じ雑誌の行（r。「オシグラフ vol.5✿橋本・日向端」）。
+    カレンダーの行は「…発売」の形でなく、種類が「メディア」で時刻がないので、発売日の行どうしと同じく比べる。"""
+    return (is_release(pr) and pr["category"] == X_CATEGORY and r["category"].split(" / ")[0] == CATEGORY_LABELS["media"]
+            and not any(r[k] for k in ("open", "start", "end", "time_note")))
+
+
 def replace_tbd_venue(dup, pr):
     """まとめる先の会場が「東京都内某所（詳細は後日発表）」のような仮の会場で、後の情報元に実際の会場があれば置き換える。"""
     if dup["venue"] and TBD_VENUE_RE.search(dup["venue"]) and pr["venue"] and not TBD_VENUE_RE.search(pr["venue"]):
@@ -1478,7 +1487,8 @@ def merge_post_rows(rows, post_rows):
     for pr in post_rows:
         # 発売日とその日のリリースイベントは別の予定として残す
         # 発売日の行・店舗のキャンペーンと、その日のイベントは別の予定として残す
-        same_day = [r for r in rows + added if r["date"] == pr["date"] and is_release(r) == is_release(pr)
+        same_day = [r for r in rows + added if r["date"] == pr["date"]
+                    and (is_release(r) == is_release(pr) or release_listed(pr, r))
                     and is_campaign(r) == is_campaign(pr) and not same_post_other_group(r, pr)]
         # 同じ予定の候補は 2 段階で探す。まず、どの予定にも付く語を除いた予定名・会場で（strict）。
         # なければ、除かずに比べる（loose。「個別特典会」と「個別イベント」のような言い換えを拾う）が、
@@ -1556,7 +1566,9 @@ def add_media(rows):
         if r.get("station"):
             r["title"] += f"（{r['station']}）"
         media = next((m for name, m in MEDIA_PROGRAMS.items() if name in r["title"]), r.get("media"))
-        for label in (media, AI_CATEGORY if r.get("ai") else "", IMAGE_CATEGORY if r.get("image") else ""):
+        labels = (media, RELEASE_CATEGORY if is_release(r) else "", AI_CATEGORY if r.get("ai") else "",
+                  IMAGE_CATEGORY if r.get("image") else "")
+        for label in labels:
             if label and label not in r["category"].split(" / "):
                 r["category"] += f" / {label}"
 
@@ -2467,8 +2479,13 @@ def call_gemini(model, key, row, source):
 X_LLM_INSTRUCTION = """あなたはアイドルグループ「高嶺のなでしこ」の公式 X の投稿や公式サイトのお知らせ記事から、出演・開催の予定を取り出す係です。
 投稿に書かれた事実だけを返してください。推測で補わないでください。
 
-- 予定とは、これから行われるライブ・イベント・放送・配信の告知です。
-- お礼や報告、発売・受付・チケットの告知、グッズの案内は予定ではありません。is_schedule を false にして events を空にします。
+- 予定とは、これから行われるライブ・イベント・放送・配信の告知と、メンバーが表紙・誌面に載る雑誌・ムック・写真集の発売日です。
+- お礼や報告、受付・チケットの告知、グッズの案内は予定ではありません。is_schedule を false にして events を空にします。
+- 動画の公開（TAKANEKO TUBE などの定期の動画、MV、Dance Performance Video、プレミア公開）は予定ではありません。生配信・ライブ配信は予定です。
+- Web の記事・インタビューの公開、CD やグッズの発売、店頭の企画は予定ではありません。
+- 雑誌・ムック・写真集の発売日は release を true にし、title は誌名と号（「Ray 2月号」のように投稿の表記のまま。『』は含めない）、
+  start・end・station・venue・media は空にします。members には載るメンバーを入れます。予定でないものは release を false にします。
+  「発売スタート」「本日発売」のように、日付を書かずに発売したことを伝える投稿は when を today にします。
 - 終わった配信・イベントの御礼やアーカイブの案内の投稿も予定ではありません。その配信・イベントを events に入れません。
 - 「このあと20:00」のように、何の予告か書かれていない時刻は、どの予定の start にもしません。
 - title は投稿の表記のまま番組名やイベント名を抜き出し、『』や絵文字は含めません。
@@ -2487,9 +2504,10 @@ X_LLM_SCHEMA = {
         "is_schedule": {"type": "boolean"},
         "events": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
-            "required": ["title", "when", "date_text", "start", "end", "station", "venue", "media", "members"],
+            "required": ["title", "when", "date_text", "start", "end", "station", "venue", "media", "members", "release"],
             "properties": {
                 "title": {"type": "string"},
+                "release": {"type": "boolean"},
                 "when": {"type": "string", "enum": ["tomorrow", "today", "date", "unknown"]},
                 "date_text": {"type": "string"},
                 "start": {"type": "string"},
@@ -2563,6 +2581,8 @@ def x_time_in_text(value, text):
 
 def x_llm_reject(event, text, posted):
     """読み取った予定を公開しない理由を返す。公開してよければ None。"""
+    if event.get("release"):
+        return x_release_reject(event, text, posted)
     program = event["media"] in MEDIA_WORDS and not event["venue"]  # 会場のない番組
     if event["when"] == "today" and not program:
         return "当日の告知"  # メンバーの今いる場所を公開しない（x_publishable と同じ扱い）
@@ -2595,6 +2615,23 @@ def x_llm_reject(event, text, posted):
     return None
 
 
+def x_release_reject(event, text, posted):
+    """雑誌などの発売日を公開しない理由を返す。場所がないので当日の告知（「本日発売」「発売スタート」）も載せる。"""
+    day = x_llm_day(event, text, posted)
+    if day is None:
+        return "日付が決まらない"
+    if not posted.date() <= day <= posted.date() + timedelta(days=366):
+        return "日付が範囲外"
+    if not event["title"] or normalize(event["title"]) not in normalize(text):
+        return "予定名が本文にない"
+    if any(event[k] for k in ("start", "end", "station", "venue", "media")):
+        return "発売日に時刻・会場がある"
+    names = [full for full, _, _ in MEMBERS]
+    if not all(m in names and m in text.replace(" ", "") for m in event["members"]):
+        return "メンバーが本文にない"
+    return None
+
+
 def x_llm_candidates(tweet, provider, key, tokens):
     """投稿を LLM で読み、検証を通った予定を extract_x_candidates と同じ形で返す。"""
     text = "\n".join(x_lines(tweet))
@@ -2612,6 +2649,14 @@ def x_llm_candidates(tweet, provider, key, tokens):
         # 他の予定と同じ「9:30」の形にそろえる
         times = {k: re.sub(r"^0(?=\d:)", "", event[f]) for k, f in (("START", "start"), ("END", "end")) if event[f]}
         common = x_common(tweet)
+        if event.get("release"):
+            # 発売日は、お知らせ記事の CD の発売日と同じ「『作品名』発売」の形にする（is_release で発売日の行とわかる）
+            members = "、".join(event["members"]) if 0 < len(event["members"]) < len(MEMBERS) else GROUP
+            found.append({**common, "members": members, "names": [event["title"]], "date": x_llm_day(event, text, posted),
+                          "title": f"『{event['title']}』発売", "venue": "", "times": {}, "time_note": "",
+                          "today": event["when"] == "today", "sure": True, "media": "", "station": "",
+                          "release": True, "ai": True})
+            continue
         # 投稿全体のメンバーと『』の名前は別の予定のものを含むので、この予定の分だけにする
         members = "、".join(event["members"]) if 0 < len(event["members"]) < len(MEMBERS) else GROUP
         names = [n for n in common["names"] if normalize(n) == normalize(event["title"])]
