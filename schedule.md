@@ -2,7 +2,7 @@
 
 - 取得元: https://takanenonadeshiko.jp/schedule/ （カレンダー）、https://takanenonadeshiko.jp/news/ （お知らせ記事）、公式X @takanenofficial （公式サイト未掲載の告知）
 - 掲載範囲: 過去の予定（✅ 済）と、取得した日から約1年先までの予定
-- 件数: 130 件（うち済 115 件）
+- 件数: 126 件（うち済 111 件）
 
 「済」に ✅ が付いている予定は終了済みです。開始日より前の予定は前回までの取得結果を引き継いでいます。
 
@@ -29,7 +29,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -82,15 +81,12 @@
 | ✅ | 2026-11-23(月) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://x.com/takanenofficial/status/2122321289478382070) |  |
 | ✅ | 2026-11-24(火) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://x.com/takanenofficial/status/2122321289478382070) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -104,7 +100,7 @@
 
 ## 城月菜央
 
-個別 12 件 ／ グループ含む合計 87 件
+個別 12 件 ／ グループ含む合計 83 件
 
 ### 個別スケジュール
 
@@ -130,7 +126,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -192,16 +187,13 @@
 | ✅ | 2026-11-24(火) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://x.com/takanenofficial/status/2122321289478382070) |  |
 | ✅ | 2026-11-25(水) | ①18:00-18:30 ／ … ／ ⑥21:00-21:30 | [SPACE MAKE✿城月・涼海・葉月](https://takanenonadeshiko.jp/events/event/space-make%e2%9c%bf%e5%9f%8e%e6%9c%88%e3%83%bb%e6%b6%bc%e6%b5%b7%e3%83%bb%e8%91%89%e6%9c%88/) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-25(金) |  | [✿城月菜央誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
@@ -217,7 +209,7 @@
 
 ## 涼海すう
 
-個別 11 件 ／ グループ含む合計 86 件
+個別 11 件 ／ グループ含む合計 82 件
 
 ### 個別スケジュール
 
@@ -242,7 +234,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -303,17 +294,14 @@
 | ✅ | 2026-11-25(水) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  |
 | ✅ | 2026-11-26(木) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-21(月) |  | [【配信】『 宮本佳林のボカロ部 』✿ 涼海・橋本](https://takanenonadeshiko.jp/events/event/%e3%80%8e-%e5%ae%ae%e6%9c%ac%e4%bd%b3%e6%9e%97%e3%81%ae%e3%83%9c%e3%82%ab%e3%83%ad%e9%83%a8-1%e3%80%8f%e2%9c%bf-%e6%b6%bc%e6%b5%b7%e3%83%bb%e6%a9%8b%e6%9c%ac/) |  |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -328,7 +316,7 @@
 
 ## 橋本桃呼
 
-個別 11 件 ／ グループ含む合計 86 件
+個別 11 件 ／ グループ含む合計 82 件
 
 ### 個別スケジュール
 
@@ -353,7 +341,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -414,17 +401,14 @@
 | ✅ | 2026-11-26(木) | ①18:00-18:30 ／ … ／ ⑥21:00-21:30 | [SPACE MAKE✿橋本・東山・日向端・松本・籾山](https://takanenonadeshiko.jp/events/event/space-make%e2%9c%bf%e6%a9%8b%e6%9c%ac%e3%83%bb%e6%9d%b1%e5%b1%b1%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af%e3%83%bb%e6%9d%be%e6%9c%ac%e3%83%bb%e7%b1%be%e5%b1%b1/) |  |
 | ✅ | 2026-12-01(火) |  | [オシグラフ vol.5✿橋本・日向端](https://takanenonadeshiko.jp/events/event/%e3%82%aa%e3%82%b7%e3%82%b0%e3%83%a9%e3%83%95-vol-5%e2%9c%bf%e6%a9%8b%e6%9c%ac%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af/) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-21(月) |  | [【配信】『 宮本佳林のボカロ部 』✿ 涼海・橋本](https://takanenonadeshiko.jp/events/event/%e3%80%8e-%e5%ae%ae%e6%9c%ac%e4%bd%b3%e6%9e%97%e3%81%ae%e3%83%9c%e3%82%ab%e3%83%ad%e9%83%a8-1%e3%80%8f%e2%9c%bf-%e6%b6%bc%e6%b5%b7%e3%83%bb%e6%a9%8b%e6%9c%ac/) |  |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -439,7 +423,7 @@
 
 ## 葉月紗蘭
 
-個別 16 件 ／ グループ含む合計 91 件
+個別 16 件 ／ グループ含む合計 87 件
 
 ### 個別スケジュール
 
@@ -469,7 +453,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -536,16 +519,13 @@
 | ✅ | 2026-11-25(水) | ①18:00-18:30 ／ … ／ ⑥21:00-21:30 | [SPACE MAKE✿城月・涼海・葉月](https://takanenonadeshiko.jp/events/event/space-make%e2%9c%bf%e5%9f%8e%e6%9c%88%e3%83%bb%e6%b6%bc%e6%b5%b7%e3%83%bb%e8%91%89%e6%9c%88/) |  |
 | ✅ | 2026-11-30(月) | 18:00〜18:25 | [【ラジオ】ヒダミノ（岐阜放送）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -560,7 +540,7 @@
 
 ## 東山恵里沙
 
-個別 18 件 ／ グループ含む合計 93 件
+個別 18 件 ／ グループ含む合計 89 件
 
 ### 個別スケジュール
 
@@ -592,7 +572,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-17(木) | 22:00 | [【ラジオ】CBCラジオ 「チュウモリ『推しマシ』」](https://x.com/takanenofficial/status/2100568096927019028) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
@@ -661,16 +640,13 @@
 | ✅ | 2026-11-29(日) |  | [Anime Festival Asia Singapore 2026✿東山・日向端](https://takanenonadeshiko.jp/events/event/anime-festival-asia-singapore-2026%e2%9c%bf%e6%9d%b1%e5%b1%b1%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af/) | SUNTEC SINGAPORE CONVENTION & EXHIBITION CENTRE |
 | ✅ | 2026-11-30(月) | 18:00〜18:25 | [【ラジオ】ヒダミノ（岐阜放送）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -685,7 +661,7 @@
 
 ## 日向端ひな
 
-個別 14 件 ／ グループ含む合計 89 件
+個別 14 件 ／ グループ含む合計 85 件
 
 ### 個別スケジュール
 
@@ -713,7 +689,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -778,16 +753,13 @@
 | ✅ | 2026-11-29(日) |  | [Anime Festival Asia Singapore 2026✿東山・日向端](https://takanenonadeshiko.jp/events/event/anime-festival-asia-singapore-2026%e2%9c%bf%e6%9d%b1%e5%b1%b1%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af/) | SUNTEC SINGAPORE CONVENTION & EXHIBITION CENTRE |
 | ✅ | 2026-12-01(火) |  | [オシグラフ vol.5✿橋本・日向端](https://takanenonadeshiko.jp/events/event/%e3%82%aa%e3%82%b7%e3%82%b0%e3%83%a9%e3%83%95-vol-5%e2%9c%bf%e6%a9%8b%e6%9c%ac%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af/) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -802,7 +774,7 @@
 
 ## 松本ももな
 
-個別 12 件 ／ グループ含む合計 87 件
+個別 12 件 ／ グループ含む合計 83 件
 
 ### 個別スケジュール
 
@@ -828,7 +800,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -891,16 +862,13 @@
 | ✅ | 2026-11-27(金) | 21:00〜22:00 | [【ラジオ】アイドルジェネレーション](https://x.com/takanenofficial/status/2125933841458094118) |  |
 | ✅ | 2026-11-28(土) |  | [mimilait (ミミレ)](https://x.com/takanenofficial/status/2123408451808227781) | 北参道-ROADSIDE- |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -915,7 +883,7 @@
 
 ## 籾山ひめり
 
-個別 14 件 ／ グループ含む合計 89 件
+個別 14 件 ／ グループ含む合計 85 件
 
 ### 個別スケジュール
 
@@ -943,7 +911,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ |
 | ✅ | 2026-09-21(月) | 1部 11:30-12:30 涼海すう / 葉月紗蘭 / 日向端ひな / 籾山ひめり ／ … ／ 6部 18:00-19:00 城月菜央 / 橋本桃呼 / 東山恵里沙 / 松本ももな | [『  A World in Our Colors 』リリース記念イベントat 都内某所](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e9%83%bd%e5%86%85%e6%9f%90%e6%89%80/) | [シティホール&ギャラリー五反田](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-0921-2/) |
@@ -1008,16 +975,13 @@
 | ✅ | 2026-11-26(木) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  |
 | ✅ | 2026-11-27(金) | 21:00〜22:00 | [【ラジオ】アイドルジェネレーション](https://x.com/takanenofficial/status/2125933841458094118) |  |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール |
 | ✅ | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
@@ -1104,7 +1068,6 @@
 | ✅ | 2026-09-13(日) | OPEN 13:30 / START 14:30 | [高嶺のなでしこワンマンライブ 〜CROWNED IN BLOOM〜 /「個別2ショット撮影会」](https://takanenonadeshiko.jp/events/event/%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88%e2%ac%9b%f0%9f%90%88/) | Shibuya LOVEZ | グループ（全員） |
 | ✅ | 2026-09-16(水) | OPEN 14:00 / START 14:30 ／ 🎤 出演 20:15〜20:40 | [MARQUEE Fes.](https://takanenonadeshiko.jp/events/event/marquee-fes-3/) | 渋谷Spotify O-EAST | グループ（全員） |
 | ✅ | 2026-09-17(木) | OPEN 9:30 / START 10:00 ／ 🎤 出演 20:20〜20:45 | [文化放送 presents  『 idoLove You♫-On Stage QR-vol.2 』](https://takanenonadeshiko.jp/events/event/%e6%96%87%e5%8c%96%e6%94%be%e9%80%81-presents-%e3%80%8e-idolove-you%e2%99%ab-on-stage-qr-vol-2-%e3%80%8f/) | 品川ステラボール | グループ（全員） |
-| ✅ | 2026-09-17(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2100543309852926206) |  | グループ（全員） |
 | ✅ | 2026-09-17(木) | 22:00 | [【ラジオ】CBCラジオ 「チュウモリ『推しマシ』」](https://x.com/takanenofficial/status/2100568096927019028) |  | 東山恵里沙 |
 | ✅ | 2026-09-19(土) | 12:00 START（優先エリア入場11:40） ／ 2部 15:30 START（優先エリア入場15:10） | [『  A World in Our Colors 』リリース記念イベントat ららぽーとTOYKO-BAY](https://takanenonadeshiko.jp/events/event/%e3%80%8e-a-world-in-our-colors-%e3%80%8f%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88at-%e5%8d%83%e8%91%89%e7%9c%8c%e6%9f%90%e6%89%80/) | ららぽーとTOKYO-BAY North Gate　みどりの広場 | グループ（全員） |
 | ✅ | 2026-09-20(日) | 🎤 出演 14:00〜 | [IDOL RUNWAY COLLECTION 2026 AUTUMN/WINTER Supported by TGC](https://takanenonadeshiko.jp/events/event/idol-runway-collection-2026-autumn-winter-supported-by-tgc/) | 横浜アリーナ | グループ（全員） |
@@ -1200,18 +1163,15 @@
 | ✅ | 2026-11-30(月) | 18:00〜18:25 | [【ラジオ】ヒダミノ（岐阜放送）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  | 葉月紗蘭、東山恵里沙 |
 | ✅ | 2026-12-01(火) |  | [オシグラフ vol.5✿橋本・日向端](https://takanenonadeshiko.jp/events/event/%e3%82%aa%e3%82%b7%e3%82%b0%e3%83%a9%e3%83%95-vol-5%e2%9c%bf%e6%a9%8b%e6%9c%ac%e3%83%bb%e6%97%a5%e5%90%91%e7%ab%af/) |  | 橋本桃呼、日向端ひな |
 | ✅ | 2026-12-02(水) | OPEN 18:15 / START 19:00 ／ 🎤 出演 19:10〜19:40 | [なみだ色の消しごむ presents 『高嶺の猫と、世界の猫と、借りてきた猫。～借りてきた猫では終われない！～』](https://takanenonadeshiko.jp/events/event/%e3%81%aa%e3%81%bf%e3%81%a0%e8%89%b2%e3%81%ae%e6%b6%88%e3%81%97%e3%81%94%e3%82%80-presents-%e3%80%8e%e9%ab%98%e5%b6%ba%e3%81%ae%e7%8c%ab%e3%81%a8%e3%80%81%e4%b8%96%e7%95%8c%e3%81%ae%e7%8c%ab%e3%81%a8/) | Spotify O-WEST | グループ（全員） |
-| ✅ | 2026-12-03(木) | 21:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2128421488193839569) |  | グループ（全員） |
 | ✅ | 2026-12-05(土) | OPEN 13:00 / START 13:30 ／ 🎤 出演 14:20〜14:30、18:30〜19:00 | [TP Links vol.1](https://takanenonadeshiko.jp/events/event/tp-links-vol-1/) | KANDA SQUARE HALL | グループ（全員） |
 | ✅ | 2026-12-07(月) | OPEN 14:00 / START 14:30 ／ 🎤 出演 19:50〜20:15 | [MARQUEE祭 Vol.186](https://takanenonadeshiko.jp/events/event/marquee%e7%a5%ad-vol-186/) | 渋谷Spotify O-EAST | グループ（全員） |
 | ✅ | 2026-12-10(木) | OPEN 11:30 / START 12:15 ／ 🎤 出演 20:20〜20:45 | [ッスッゴイライブ-8th Anniversary SP-](https://takanenonadeshiko.jp/events/event/%e3%83%83%e3%82%b9%e3%83%83%e3%82%b4%e3%82%a4%e3%83%a9%e3%82%a4%e3%83%96-8th-anniversary-sp/) | Shibuya LOVEZ | グループ（全員） |
 | ✅ | 2026-12-15(火) | OPEN 17:30 / START 18:15 ／ 🎤 出演 20:00〜20:25 | [【葉月欠席】ドラマチックレコードpresents  『 DRAMATIC POP DX 』](https://takanenonadeshiko.jp/events/event/%e3%83%89%e3%83%a9%e3%83%9e%e3%83%81%e3%83%83%e3%82%af%e3%83%ac%e3%82%b3%e3%83%bc%e3%83%89presents-%e3%80%8e-dramatic-pop-dx-%e3%80%8f/) | ステラボール | グループ（全員） |
 | ✅ | 2026-12-16(水) | ①18:30~ 涼海すう、松本ももな ／ ②19:30~ 城月菜央、東山恵里沙 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿涼海・松本・城月・東山](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f/) | HMV&BOOKS SHIBUYA 5FイベントスペースA | 城月菜央、涼海すう、東山恵里沙、松本ももな |
 | ✅ | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA | 橋本桃呼、葉月紗蘭、日向端ひな、籾山ひめり |
-| ✅ | 2026-12-17(木) | 22:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2133472267816271927) |  | グループ（全員） |
 | ✅ | 2026-12-20(日) | OPEN 11:00 / START 12:00 ／ 🎤 出演 19:30〜20:00 | [YORU-FES vol.12](https://takanenonadeshiko.jp/events/event/yoru-fes-vol-12/) | KT Zepp Yokohama | グループ（全員） |
 | ✅ | 2026-12-21(月) |  | [【配信】『 宮本佳林のボカロ部 』✿ 涼海・橋本](https://takanenonadeshiko.jp/events/event/%e3%80%8e-%e5%ae%ae%e6%9c%ac%e4%bd%b3%e6%9e%97%e3%81%ae%e3%83%9c%e3%82%ab%e3%83%ad%e9%83%a8-1%e3%80%8f%e2%9c%bf-%e6%b6%bc%e6%b5%b7%e3%83%bb%e6%a9%8b%e6%9c%ac/) |  | 涼海すう、橋本桃呼 |
 | ✅ | 2026-12-24(木) | 第一部[OPEN/START] 15:00/16:00 ／ 第二部[OPEN/START] 18:30/19:30 | [【配信】高嶺のなでしこ  たかねこクリスマスパーティ2026](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e3%81%9f%e3%81%8b%e3%81%ad%e3%81%93%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%91%e3%83%bc%e3%83%86%e3%82%a32026/) | ヒューリックホール東京 | グループ（全員） |
-| ✅ | 2026-12-25(金) | 20:00 | [【配信】TAKANEKO TUBE](https://x.com/takanenofficial/status/2136310972658630958) |  | グループ（全員） |
 | ✅ | 2026-12-25(金) |  | [✿城月菜央誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e5%9f%8e%e6%9c%88%e8%8f%9c%e5%a4%ae%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  | 城月菜央 |
 | ✅ | 2026-12-26(土) | 1部 11:00-12:00 『個別2ショット撮影会』（城月・橋本・東山・日向端） ／ … ／ 6部 17:20-18:20 『個別2ショット撮影会』（涼海・葉月・松本・籾山） | [高嶺のなでしこ 年末大感謝祭 2026 『個別2ショット撮影会』・『個別TikTok撮影会』](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e5%b9%b4%e6%9c%ab%e5%a4%a7%e6%84%9f%e8%ac%9d%e7%a5%ad-2026-%e3%80%8e%e5%80%8b%e5%88%a52%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88%e6%92%ae/) | TOC有明Convention Hall WESTホール | グループ（全員） |
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE | グループ（全員） |
