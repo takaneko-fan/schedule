@@ -33,7 +33,7 @@ Actions の checkout で消えないよう、リポジトリの外（`~/.local/s
 | `missed_info.json` | 会場を取り込めていない可能性（毎回置き換える） | `MISSED_PATH` |
 | `member_conflicts.json` | 出演メンバーの食い違いの可能性（毎回置き換える） | `MEMBER_CONFLICTS_PATH` |
 | `missed_members.json` | 出演を取り込めていない可能性（毎回置き換える） | `MISSED_MEMBERS_PATH` |
-| `read_compare.jsonl` | 公式サイトの記事・イベントページで、ルールと AI の値が食い違った項目（実行の日時・場所・項目・両方の値。足していく） | `READ_COMPARE_PATH` |
+| `read_compare.jsonl` | 公式サイトの記事・イベントページで、ルールと AI の値が食い違った項目（実行の日時・場所・項目・両方の値。新しい食い違いだけ足していく） | `READ_COMPARE_PATH` |
 | `perform.json` | 予定ごとの出演時間（予定のキー → 出演時間・根拠の投稿の日時と URL）。投稿の記録がない環境で使う。リポジトリに入る（本文は含まない） | `add_perform` の引数 |
 | `official_texts.json` | 公式の記事・イベントページの本文の版（URL → [{seen: 初めて見た日時, text}]。値が出た日時を決めるのに使う。最新の版は残し、それ以外は 400 日で捨てる。公開しない） | `OFFICIAL_TEXTS_PATH` |
 | `x_texts.json` | 読んだ公式 X の投稿の本文（投稿 ID → 投稿日時・本文。参加メモの「📣 公式 X の最新情報」の材料。投稿日から 400 日で捨てる。公開しない） | `X_TEXTS_PATH` |
@@ -214,7 +214,7 @@ AI をどこまで信用できるか（会場を AI でも読むかなど）を�
 | 統合 | AI で読んだ記事の予定には `read_ai` を付け、同じ記事の予定どうしは `merge_post_rows` でまとめない（`same_post_other_group`。ラジオのまとめ記事の番組どうしが、本文に互いの名前があってまとめられていた） |
 | ルールでの補い | `ai_post_rows`: AI の値が空で、同じ日のルールの予定が 1 件だけ（AI の予定もその日 1 件）なら、会場・開場・開演・終演を埋める（部制の時間があれば時刻は埋めない）。`ai_page_fields`: AI の時刻がなく部制の時間もなければルールの時刻、AI の出演が空ならルールの出演（予定名の「✿籾山ひめり誕生日✿」から読んだもの）、AI の会場が本文になければルールの会場 |
 | ルールに戻す | 読み取り結果がない（キーがない・失敗・上限）記事・ページと、AI の予定が検証で全部外れた記事は、ルールの結果を使う（`official_post_rows`、`build_rows`、`collect_deadlines`） |
-| 比べ合わせ | ルールと AI の値が違えば `OfficialReader.note` で集め、`save` が `read_compare.jsonl` に足す（AI の値を使う） |
+| 比べ合わせ | ルールと AI の値が違えば `OfficialReader.note` で集め、`save` が `read_compare.jsonl` に足す（AI の値を使う）。毎回の更新で同じ食い違いが出るので、場所・項目・両方の値が前に記録したものと同じなら足さない。ログには「ルールとの食い違い N 件（うち新しく記録 M 件）」と出す |
 | 申込・締切のイベント名 | AI の `event` は使わず、ルールと同じく記事のタイトルから作る（`deadline_post_event`。予定との結び付けを今と変えないため） |
 
 ## お知らせ記事のルールでの読み取り（F-02。AI が使えないときの予備）
@@ -355,7 +355,7 @@ AI には JSON スキーマで次の 10 項目を返させます（`MEMO_FIELDS`
 - AI: `.env` の `OPENAI_API_KEY` があれば OpenAI（`gpt-5.6-luna`）、なければ `GEMINI_API_KEY` で Gemini（`gemini-3.1-flash-lite`）。どちらのキーもなければ新しいメモは作らず、`memos.json` の既存のメモだけを使う。`--no-memo` でメモを付けずに出力する。
 - キャッシュ: `memos.json` に `{日付|url: {hash, model, generated, memo}}` で保存。hash は指示文のバージョン・モデル・材料の文章から作り、変わったときだけ AI を呼ぶ。1 回の実行で AI を呼ぶのは最大 30 件（`MEMO_MAX_CALLS`）。失敗しても前回のメモを使って続行する。過去の予定のメモは CSV に残し、`memos.json` からは消す。
 - 出力: iCalendar のメモ欄（【参加メモ】）、schedule.md の「参加メモ」節、Web 版の折りたたみ「参加メモ」（URL はリンクにする）、schedule.csv の `memo` 列。どれにも「公式の案内を AI が要約したものです。必ず情報元で確認してください。」を付ける。
-- ログ: 実行の最後に、今回メモを作った予定（新規／更新）と、AI 利用料の概算（トークン数 × `MEMO_PRICES`、1 ドル 150 円で換算）を表示する。
+- ログ: 実行の最後に、今回メモを作った予定（新規／更新）と、AI 利用料の概算（トークン数 × `MEMO_PRICES`、1 ドル 150 円で換算）を表示する。利用料は参加メモだけでなく、AI へのすべての呼び出し（公式 X・記事・ページ・画像の読み取り、結び付け、申込・締切）の合計で、`post_json` が返事の使用量をモデルごとに `AI_USAGE` に足し、`print_ai_cost` が出す。
 
 ### 公式 X の確認と「公式 X だけ」の更新（F-17）
 
