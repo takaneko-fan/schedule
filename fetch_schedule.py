@@ -2433,11 +2433,54 @@ def memo_prompt(row, source):
             f"--- 公式の案内 ---\n{source}")
 
 
+# 今回の実行で AI に使ったトークン（モデルごとに [入力, うちキャッシュ, 出力]）。参加メモだけでなく、
+# 公式 X・記事・ページ・画像の読み取り、結び付け、申込・締切も含めて、実行の最後に AI 利用料の概算を出す
+AI_USAGE = {}
+
+
 def post_json(url, body, headers):
     req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", **headers})
     with urllib.request.urlopen(req, timeout=180) as res:
-        return json.load(res)
+        data = json.load(res)
+    record_ai_usage(body.get("model") or url.split("/models/")[-1].split(":")[0], data)
+    return data
+
+
+def record_ai_usage(model, data):
+    """AI の返事の使用量を AI_USAGE に足す（OpenAI の usage、Gemini の usageMetadata）。"""
+    if "usage" in data:
+        u = data["usage"]
+        tokens = (u.get("prompt_tokens", 0), u.get("prompt_tokens_details", {}).get("cached_tokens", 0),
+                  u.get("completion_tokens", 0))
+    elif "usageMetadata" in data:
+        u = data["usageMetadata"]
+        tokens = (u.get("promptTokenCount", 0), u.get("cachedContentTokenCount", 0),
+                  u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0))
+    else:
+        return
+    total = AI_USAGE.setdefault(model, [0, 0, 0])
+    for i, n in enumerate(tokens):
+        total[i] += n
+
+
+def print_ai_cost(usage=None):
+    """今回の実行の AI 利用料の概算（すべての AI の呼び出しの合計）を出す。"""
+    usage = AI_USAGE if usage is None else usage
+    if not any(sum(t) for t in usage.values()):
+        print("AI 利用料: なし（今回は AI を呼んでいません）")
+        return
+    usd, unknown = 0.0, []
+    for model, (inp, cached, out) in usage.items():
+        price = MEMO_PRICES.get(model)
+        if not price:
+            unknown.append(model)
+            continue
+        usd += ((inp - cached) * price[0] + cached * price[1] + out * price[2]) / 1_000_000
+    inp, out = sum(t[0] for t in usage.values()), sum(t[2] for t in usage.values())
+    note = f"。{'・'.join(unknown)} の料金が MEMO_PRICES にないため含めていません" if unknown else ""
+    print(f"AI 利用料（概算）: ${usd:.4f}（約 {usd * USD_JPY:.1f} 円、1 ドル {USD_JPY} 円で換算。"
+          f"すべての AI の呼び出しの合計、入力 {inp:,} / 出力 {out:,} トークン{note}）")
 
 
 def call_openai(model, key, row, source):
@@ -3122,17 +3165,40 @@ class OfficialReader:
                 pass
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
-        print(f"公式サイトの AI 読み取り: 記事 {self.calls['post']} 回・ページ {self.calls['page']} 回"
-              f"（入力 {self.tokens[0]:,} / 出力 {self.tokens[1]:,} トークン）、ルールとの食い違い {len(self.compare)} 件")
-        if self.compare:
+        # 毎回の更新で同じ食い違いが出るので、前に記録したもの（場所・項目・両方の値が同じ）は足さない
+        recorded = recorded_compares() if self.compare else set()
+        new = [c for c in self.compare if compare_key(c) not in recorded]
+        if new:
             try:
                 os.makedirs(os.path.dirname(READ_COMPARE_PATH), exist_ok=True)
                 stamp = (now or datetime.now(JST)).isoformat(timespec="minutes")
                 with open(READ_COMPARE_PATH, "a", encoding="utf-8") as f:
-                    for c in self.compare:
+                    for c in new:
                         f.write(json.dumps({"at": stamp, **c}, ensure_ascii=False) + "\n")
             except OSError as e:
                 print(f"  ! 食い違いの記録を書けません: {e}")
+        print(f"公式サイトの AI 読み取り: 記事 {self.calls['post']} 回・ページ {self.calls['page']} 回"
+              f"（入力 {self.tokens[0]:,} / 出力 {self.tokens[1]:,} トークン）、"
+              f"ルールとの食い違い {len(self.compare)} 件（うち新しく記録 {len(new)} 件）")
+
+
+def compare_key(c):
+    return json.dumps([c["where"], c["field"], c["rule"], c["ai"]], ensure_ascii=False)
+
+
+def recorded_compares(path=None):
+    """READ_COMPARE_PATH に記録済みの食い違い（compare_key の集合）。"""
+    keys = set()
+    try:
+        with open(path or READ_COMPARE_PATH, encoding="utf-8") as f:
+            for line in f:
+                try:
+                    keys.add(compare_key(json.loads(line)))
+                except (ValueError, KeyError):
+                    continue  # 壊れた行は飛ばす
+    except OSError:
+        pass
+    return keys
 
 
 def official_post_text(post):
@@ -3853,16 +3919,6 @@ def add_memos(rows, posts, today, cache_path="memos.json", judged=None):
         print("  （OPENAI_API_KEY・GEMINI_API_KEY がないため、参加メモは新しく作りません）")
     print(f"参加メモ: {len(kept)} 件（今回 {model or 'AI'} で作成 {calls} 件、公式 X の最新情報 {x_calls} 件、"
           f"入力 {tokens[0]:,}（うちキャッシュ {tokens[1]:,}）/ 出力 {tokens[2]:,} トークン）")
-    calls += x_calls
-    if key and not calls:
-        print("AI 利用料: なし（今回は AI を呼んでいません）")
-    if calls:
-        price = MEMO_PRICES.get(model)
-        if price:
-            usd = ((tokens[0] - tokens[1]) * price[0] + tokens[1] * price[1] + tokens[2] * price[2]) / 1_000_000
-            print(f"AI 利用料（概算）: ${usd:.4f}（約 {usd * USD_JPY:.1f} 円、1 ドル {USD_JPY} 円で換算）")
-        else:
-            print(f"AI 利用料: {model} の料金が MEMO_PRICES にないため計算できません")
     return created
 
 
@@ -4286,6 +4342,7 @@ def main():
     write_deadlines_csv(deadlines, f"{base}.csv")
     ics_note = "" if write_deadlines_ics(deadlines, f"{base}.ics") else "（変更なし・書き直さず）"
     print(f"{len(deadlines)} 件の申込・締切 → 出力: {base}.md, {base}.csv, {base}.ics{ics_note}")
+    print_ai_cost()
     print_changes(prev, rows, memo_created)
     if snapshot is None and not args.no_detail:
         # 「公式 X だけ」の更新で使う。安全策（check_drop）を通った内容だけを保存する
