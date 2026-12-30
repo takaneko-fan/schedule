@@ -65,10 +65,12 @@ class TodayPostTest(unittest.TestCase):
         self.assertEqual(c["date"], date(2026, 12, 26))
 
     def test_checks_still_apply(self):
-        """当日でも、会場・時刻が本文にない予定や、前日の日付の予定は採らない。"""
+        """当日でも、本文にない会場・時刻は空にし（予定は残す。2026-12-30 の AI 主体化から）、前日の日付の予定は採らない。"""
         posted = "2026-12-25T23:30:00.000Z"
-        self.assertEqual(read(TODAY_POST, [event(venue="幕張メッセ")], posted)[0], [])
-        self.assertEqual(read(TODAY_POST, [event(start="10:00")], posted)[0], [])
+        [c], _ = read(TODAY_POST, [event(venue="幕張メッセ")], posted)
+        self.assertEqual(c["venue"], "")
+        [c], _ = read(TODAY_POST, [event(start="10:00")], posted)
+        self.assertEqual(c["times"], {"END": "18:00"})
         text = TODAY_POST.replace("🌸本日開催🌸", "🗓️12/25(金)")
         self.assertEqual(read(text, [event(when="date", date_text="12/25")], posted)[0], [])
 

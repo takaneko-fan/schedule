@@ -968,28 +968,25 @@ def record_ai_compare(tweet, rule, ai, kind):
         print(f"  ! 比較の記録に失敗: {e}")
 
 
-def x_ai_extra(cands, ai, tweet):
-    """ルールで読めた投稿で、ルールが取りこぼした予定（AI だけが読めた予定）を返す。
-    1 つの投稿に番組が 2 つ並ぶ「本日オンエア」などで、ルールは最初の 1 件しか読めないことがあるため。
-    AI の予定は x_llm_reject の検証を通ったものだけ。ルールのどの予定とも組にならず、予定名もルールの予定と
-    重ならないものに限る（日付だけ違う同じ予定を二重に足さないため）。"""
+def x_rule_extra(cands, ai, tweet):
+    """AI の予定と組にならない、ルールで確かに読めた予定を返す（AI の取りこぼしの予備）。
+    AI と組になるルールの予定は AI の値を使う。予定名が AI の予定と重なるものは、日付だけ違う同じ予定なので足さない。"""
     rule = [c for c in cands if x_publishable(c)]
     extra = []
-    for p in x_compare(rule, ai):
-        if p["rule"] is not None or p["ai"] is None:
+    for p in x_compare(ai, rule):
+        if p["rule"] is not None or p["ai"] is None:  # x_compare(左, 右) の左が AI、右がルール
             continue
-        a = next(c for c in ai if x_compare_item(c) == p["ai"])
-        if any(x_compare_field("title", r["title"], a["title"]) == "一致" for r in rule):
-            print(f"  ! AI だけが読めた予定を足さず（ルールの予定と予定名が重なる）: {p['date']} {a['title']} {tweet['id']}")
+        r = next(c for c in rule if x_compare_item(c) == p["ai"])
+        if any(x_compare_field("title", a["title"], r["title"]) == "一致" for a in ai):
             continue
-        print(f"  + ルールが取りこぼした予定を AI の読み取りから足す: {p['date']} {a['title']} {tweet['id']}")
-        extra.append(a)
+        print(f"  + AI が取りこぼした予定をルールの読み取りから足す: {p['date']} {r['title']} {tweet['id']}")
+        extra.append(r)
     return extra
 
 
 def read_x_with_llm(tweet, cands, provider, key, pending, tokens, ai_reads=None):
-    """ルールで読めなかった投稿は LLM の読み取りに置き換えて返す。読めた投稿は比べた結果を記録し（record_ai_compare）、
-    ルールが取りこぼした予定だけを AI の読み取りから足す（x_ai_extra）。ai_reads を渡すと、AI が読んだ予定をすべて足す。"""
+    """投稿の予定を AI の読み取りで返す（AI 主体。公式サイトの読み取りと同じ）。ルールの読み取り（cands）は、AI が使えないとき・
+    AI の予定がなかったときの代わりと、AI が取りこぼした予定の予備（x_rule_extra）に使い、比べた結果を記録する（record_ai_compare）。"""
     if provider:
         try:
             ai = x_llm_candidates(tweet, provider, key, tokens)
@@ -1000,18 +997,17 @@ def read_x_with_llm(tweet, cands, provider, key, pending, tokens, ai_reads=None)
         ai = None
     if ai and ai_reads is not None:
         ai_reads += ai  # 出演メンバーの食い違いの判定用（find_member_conflicts。保存しない）
-    # 当日の告知（today）をルールで読んだ候補は、確かでも AI の読み取りを優先し、ルールは予備にする（x_publishable）
-    if any(c["sure"] and not c["today"] for c in cands):
-        pending.pop(tweet["id"], None)
-        if ai is not None:
-            record_ai_compare(tweet, [c for c in cands if x_publishable(c)], ai, "比較")
-            return cands + x_ai_extra(cands, ai, tweet)
-        return cands
+    rule = [c for c in cands if x_publishable(c)]
     if ai is not None:
         pending.pop(tweet["id"], None)
+        if ai or rule:
+            record_ai_compare(tweet, rule, ai, "比較" if rule else "AI のみ")
         if ai:
-            record_ai_compare(tweet, [c for c in cands if x_publishable(c)], ai, "AI のみ")
-        return ai or cands
+            return list(ai) + x_rule_extra(cands, ai, tweet)
+        if rule:
+            why = "AI の予定がすべて検証で外れた" if getattr(ai, "returned", 0) else "AI は予定なしと読んだ"
+            print(f"  ! {why}ため、ルールの読み取りを使う: {tweet['id']}")
+        return cands
     if provider:
         pending[tweet["id"]] = pending.get(tweet["id"], 0) + 1
         if pending[tweet["id"]] >= X_LLM_MAX_TRIES:
@@ -2518,7 +2514,16 @@ def call_gemini(model, key, row, source):
                   usage.get("candidatesTokenCount", 0) + usage.get("thoughtsTokenCount", 0))
 
 
-# ---- 公式 X の投稿の AI 読み取り（ルールで読めなかった投稿の補助。公開してよいかはコードで判定する） ----
+# ---- 公式 X の投稿の AI 読み取り（AI 主体。ルールは AI が使えないときの代わりと比べ合わせ。使うかどうかはコードで判定する） ----
+
+# 部ごとの時間の読み方（公式 X・お知らせ記事・イベントページで共通）
+_PARTS_RULE = """- parts は部・時間帯ごとに 1 件ずつ入れます。time にはその部の時間を{src}の表記のまま（「1部 11:30-12:30」「①11:30~12:00」「1部 12:00 START」
+  「第一部[OPEN/START] 15:00/16:00」）入れ、OPEN・START・開場・開演などの見出しも省きません。
+  部ごとに種目や内容が違えば、time の後ろに添えます（「3部 13:40-14:40 個別TikTok撮影会」）。
+  members にはその部に出るメンバーのフルネームを入れます（部ごとに書かれていなければ空）。部がなければ空の配列。"""
+_PARTS_SCHEMA = {"type": "array", "items": {
+    "type": "object", "additionalProperties": False, "required": ["time", "members"],
+    "properties": {"time": {"type": "string"}, "members": {"type": "array", "items": {"type": "string"}}}}}
 
 X_LLM_INSTRUCTION = """あなたはアイドルグループ「高嶺のなでしこ」の公式 X の投稿や公式サイトのお知らせ記事から、出演・開催の予定を取り出す係です。
 投稿に書かれた事実だけを返してください。推測で補わないでください。
@@ -2532,15 +2537,23 @@ X_LLM_INSTRUCTION = """あなたはアイドルグループ「高嶺のなでし
   「発売スタート」「本日発売」のように、日付を書かずに発売したことを伝える投稿は when を today にします。
 - 終わった配信・イベントの御礼やアーカイブの案内の投稿も予定ではありません。その配信・イベントを events に入れません。
 - 「このあと20:00」のように、何の予告か書かれていない時刻は、どの予定の start にもしません。
-- title は投稿の表記のまま番組名やイベント名を抜き出し、『』や絵文字は含めません。
+- 同じ日・同じ会場（オンラインなら同じサービス）で行う催しは、1 つの予定にまとめます。1 部・2 部や時間帯ごとに出演メンバーが替わる、
+  「個別2ショット撮影会」と「個別TikTok撮影会」のように種目が違う、といった場合も 1 つの予定にし、parts に部ごとの時間とメンバーを入れます。
+  日付か会場が違えば別の予定にします。放送・配信の番組は、番組ごとに別の予定にします。
+- title は投稿の表記のまま番組名やイベント名を抜き出し、『』や絵文字は含めません。部の番号（「1部」など）は title に入れません。
 - when は tomorrow（「明日」など）、today（「本日」「このあと」など）、date（日付が書かれている）、unknown（分からない）のどれかです。
 - date_text は when が date のとき、投稿に書かれた日付の表記をそのまま入れます。それ以外は空にします。
-- start と end は HH:MM です。書かれていなければ空にします。
+- open・start・end は、催しの開場・開演・終演（終了）の HH:MM です。書かれていなければ空にします。
+  他の団体の主催で出演者が複数いる催しでも、催しの開場・開演・終演を入れます。高嶺のなでしこの出演時間（「🎤19:50~20:15」など）ではありません。
+  部ごとに時間が違うときは open・start・end を空にし、parts に入れます。
+{parts}
 - station は放送局や配信サービスの名前、venue はイベントの会場です。書かれていなければ空にします。
 - media はラジオ、テレビ、配信のどれかです。会場で行うイベントを配信する場合は空にします。
+- オンラインのお話し会・サイン会・特典会など、メンバーと参加者が個別にやりとりする催しは配信ではありません。
+  venue にそのサービス名（SPACE MAKE など）を入れ、media と station は空にします。
 - members はその予定に出るメンバーのフルネームの配列です。全員が出る場合と、書かれていない場合は空にします。
 - 1 つの投稿に複数の番組があれば、events に 1 件ずつ入れます。
-- 日付の見出しの下に複数の予定が並ぶ場合は、それぞれの予定の date_text に、その見出しの日付の表記を入れます。"""
+- 日付の見出しの下に複数の予定が並ぶ場合は、それぞれの予定の date_text に、その見出しの日付の表記を入れます。""".replace("{parts}\n", _PARTS_RULE.format(src="投稿") + "\n")
 
 X_LLM_SCHEMA = {
     "type": "object", "additionalProperties": False, "required": ["is_schedule", "events"],
@@ -2548,14 +2561,17 @@ X_LLM_SCHEMA = {
         "is_schedule": {"type": "boolean"},
         "events": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
-            "required": ["title", "when", "date_text", "start", "end", "station", "venue", "media", "members", "release"],
+            "required": ["title", "when", "date_text", "open", "start", "end", "parts", "station", "venue", "media", "members",
+                         "release"],
             "properties": {
                 "title": {"type": "string"},
                 "release": {"type": "boolean"},
                 "when": {"type": "string", "enum": ["tomorrow", "today", "date", "unknown"]},
                 "date_text": {"type": "string"},
+                "open": {"type": "string"},
                 "start": {"type": "string"},
                 "end": {"type": "string"},
+                "parts": _PARTS_SCHEMA,
                 "station": {"type": "string"},
                 "venue": {"type": "string"},
                 "media": {"type": "string", "enum": ["", *MEDIA_WORDS]},
@@ -2620,41 +2636,66 @@ def x_llm_day(event, text, posted):
 def x_time_in_text(value, text):
     """HH:MM の時刻が本文に書かれているか。"""
     m = re.fullmatch(r"(\d{1,2}):(\d{2})", value)
-    return bool(m) and bool(re.search(rf"(?<![\d:])0?{int(m.group(1))}:{m.group(2)}(?!\d)", text.replace("：", ":")))
+    # 前が「数字:」でなければよい（「1部：19:40」の全角のコロンの後の時刻も読む。「12:19:40」のような続きは読まない）
+    return bool(m) and bool(re.search(rf"(?<!\d)(?<!\d:)0?{int(m.group(1))}:{m.group(2)}(?!\d)", text.replace("：", ":")))
 
 
 def x_llm_reject(event, text, posted):
-    """読み取った予定を公開しない理由を返す。公開してよければ None。"""
+    """読み取った予定を使わない理由を返す。使ってよければ None。予定ごと捨てるのは、日付が決まらない・範囲外・
+    予定名が本文にないときだけ。時刻・会場・放送局・メンバーは x_llm_fields で項目ごとに確かめ、本文になければその項目だけ空にする
+    （公式サイトの読み取りと同じ。2026-12-30 までは 1 項目でも本文になければ予定ごと捨てていた）。"""
     if event.get("release"):
         return x_release_reject(event, text, posted)
-    program = event["media"] in MEDIA_WORDS and not event["venue"]  # 会場のない番組
     day = x_llm_day(event, text, posted)
     if day is None:
         return "日付が決まらない"
     # 当日の告知（「本日」「このあと」、当日の日付）も載せる。深夜の投稿の「明日」は投稿日の当日になる（x_llm_day）
     if not posted.date() <= day <= posted.date() + timedelta(days=366):
         return "日付が範囲外"
-    if not event["title"] or normalize(event["title"]) not in normalize(text):
+    if not x_title_in_text(event["title"], text):
         return "予定名が本文にない"
-    # 番組は放送時刻を書かない告知（「このあとオンエア」など）があるので、放送局があれば時刻がなくてもよい
-    if not event["start"] and not (program and event["station"]):
-        return "開始時刻が本文にない"
-    if event["start"] and not x_time_in_text(event["start"], text):
-        return "開始時刻が本文にない"
-    if event["end"] and not x_time_in_text(event["end"], text):
-        return "終了時刻が本文にない"
-    if event["venue"] and normalize(event["venue"]) not in normalize(text):
-        return "会場が本文にない"
-    if event["station"] and normalize(event["station"]) not in normalize(text):
-        return "放送局が本文にない"
-    if is_non_event(event["title"]):
-        return "販売・受付の告知"
-    if event["media"] not in ("", *MEDIA_WORDS):
-        return "種別が不正"
-    names = [full for full, _, _ in MEMBERS]
-    if not all(m in names and m in text.replace(" ", "") for m in event["members"]):
-        return "メンバーが本文にない"
     return None
+
+
+def x_title_in_text(title, text):
+    """予定名が本文にあるか。そのまま含まれるか、どの予定にも付く語（グループ名など）を除いた部分が 6 文字（短ければ全体）続けて同じ。
+    AI が「高嶺のなでしこ 年末大感謝祭 個別2ショット撮影会」のように見出しと種目をつないだ予定名も、本文の語と照らせるように。"""
+    if not normalize(title):
+        return False
+    if normalize(title) in normalize(text):
+        return True
+    core = normalize(event_phrase(title))
+    return bool(core) and shares_phrase(core, text, min(6, len(core)))
+
+
+def x_llm_fields(event, text):
+    """AI の予定の項目を本文と照らし、本文にない値を空にする。(項目, 空にした項目の名前のリスト) を返す。"""
+    dropped = []
+    times = {}
+    for key, field in (("OPEN", "open"), ("START", "start"), ("END", "end")):
+        value = re.sub(r"^0(?=\d:)", "", (event.get(field) or "").strip())
+        if value and x_time_in_text(value, text):
+            times[key] = value
+        elif value:
+            dropped.append(f"{field} {value}")
+    note, part_members = ai_parts(event.get("parts") or [], text)
+    if len(event.get("parts") or []) and not note:
+        dropped.append("parts")
+    venue, station = (event.get(k, "").strip() for k in ("venue", "station"))
+    if venue and normalize(venue) not in normalize(text):
+        dropped.append(f"venue {venue}")
+        venue = ""
+    if station and normalize(station) not in normalize(text):
+        dropped.append(f"station {station}")
+        station = ""
+    media = event.get("media", "") if event.get("media", "") in MEDIA_WORDS else ""
+    flat = text.replace(" ", "")
+    names = [m for m in ai_members(event["members"] + part_members) if m in flat]
+    if len(names) < len(set(ai_members(event["members"] + part_members))):
+        dropped.append("members（本文にない名前）")
+    members = "、".join(names) if 0 < len(names) < len(MEMBERS) else GROUP
+    return {"times": times, "time_note": note, "venue": venue, "station": station, "media": media,
+            "members": members}, dropped
 
 
 def x_release_reject(event, text, posted):
@@ -2688,8 +2729,6 @@ def x_llm_candidates(tweet, provider, key, tokens):
         if reason:
             print(f"  ! AI 読み取りを不採用（{reason}）: {event['title']} {tweet['id']}")
             continue
-        # 他の予定と同じ「9:30」の形にそろえる
-        times = {k: re.sub(r"^0(?=\d:)", "", event[f]) for k, f in (("START", "start"), ("END", "end")) if event[f]}
         common = x_common(tweet)
         if event.get("release"):
             # 発売日は、お知らせ記事の CD の発売日と同じ「『作品名』発売」の形にする（is_release で発売日の行とわかる）
@@ -2699,16 +2738,26 @@ def x_llm_candidates(tweet, provider, key, tokens):
                           "today": event["when"] == "today", "sure": True, "media": "", "station": "",
                           "release": True, "ai": True})
             continue
-        # 投稿全体のメンバーと『』の名前は別の予定のものを含むので、この予定の分だけにする
-        members = "、".join(event["members"]) if 0 < len(event["members"]) < len(MEMBERS) else GROUP
-        names = [n for n in common["names"] if normalize(n) == normalize(event["title"])]
-        media = "" if event["venue"] else event["media"]
-        found.append({**common, "members": members, "names": names, "date": x_llm_day(event, text, posted),
-                      "title": event["title"], "venue": event["venue"], "times": times, "time_note": "",
-                      "today": event["when"] == "today", "sure": True, "media": media,
-                      "station": event["station"] if media else "",
-                      "ai": True})
+        # 投稿全体のメンバーと『』の名前は別の予定のものを含むので、この予定の分だけにする（メンバーは x_llm_fields）
+        fields, dropped = x_llm_fields(event, text)
+        if dropped:
+            print(f"  ・ AI の値が本文にないため空にした: {' / '.join(dropped)}  {event['title']} {tweet['id']}")
+        # 『』の名前が 1 つだけなら、どの予定にも使う（「『A World in Our Colors』リリースイベント」の告知の「個別握手会」を、
+        # 公式の「…リリース記念個別特典イベント」と結び付ける。ルールの読み取りと同じ）。2 つ以上なら予定名と同じものだけ
+        names = (common["names"] if len(common["names"]) == 1
+                 else [n for n in common["names"] if normalize(n) == normalize(event["title"])])
+        media = "" if fields["venue"] else fields["media"]
+        found.append({**common, **fields, "names": names, "date": x_llm_day(event, text, posted),
+                      "title": event["title"].strip(), "today": event["when"] == "today", "sure": True, "media": media,
+                      "station": fields["station"] if media else "", "ai": True})
+    found = AiEvents(found)
+    found.returned = len(result["events"])
     return found
+
+
+class AiEvents(list):
+    """x_llm_candidates の結果。returned は AI が返した予定の数（検証で外す前）。"""
+    returned = 0
 
 
 # ---- 公式 X の変更・中止の告知の AI 読み取り（書き方が決まっていない告知。使うかどうかはコードで判定する） ----
@@ -3008,10 +3057,6 @@ READ_COMPARE_PATH = (os.environ.get("READ_COMPARE_PATH")
                      or os.path.expanduser("~/.local/state/takaneko-fan/read_compare.jsonl"))
 OFFICIAL_MEMBER_NAMES = "、".join(full for full, _, _ in MEMBERS)
 
-_PARTS_RULE = """- parts は部・時間帯ごとに 1 件ずつ入れます。time にはその部の時間を{src}の表記のまま（「1部 11:30-12:30」「①11:30~12:00」「1部 12:00 START」
-  「第一部[OPEN/START] 15:00/16:00」）入れ、OPEN・START・開場・開演などの見出しも省きません。
-  部ごとに種目や内容が違えば、time の後ろに添えます（「3部 13:40-14:40 個別TikTok撮影会」）。
-  members にはその部に出るメンバーのフルネームを入れます（部ごとに書かれていなければ空）。部がなければ空の配列。"""
 _MEMBERS_RULE = f"""- members はその予定に出るメンバーのフルネームの配列です（{OFFICIAL_MEMBER_NAMES}）。メンバー全員が出る場合、出演が書かれていない場合、
   「（メンバー名）と週替わりメンバー」のように一部のメンバーしか分からない場合は空にします。
   部ごとにメンバーが書かれていれば、members は全部の部のメンバーを合わせたものにします。"""
@@ -3039,9 +3084,6 @@ ARTICLE_EVENT_INSTRUCTION = f"""あなたはアイドルグループ「高嶺の
 {_MEMBERS_RULE}
 - 記事の公開日より前の日付の予定は入れません。予定がなければ events を空にします。"""
 
-_PARTS_SCHEMA = {"type": "array", "items": {
-    "type": "object", "additionalProperties": False, "required": ["time", "members"],
-    "properties": {"time": {"type": "string"}, "members": {"type": "array", "items": {"type": "string"}}}}}
 ARTICLE_EVENT_SCHEMA = {
     "type": "object", "additionalProperties": False, "required": ["events"],
     "properties": {"events": {"type": "array", "items": {
