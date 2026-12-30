@@ -6685,6 +6685,13 @@
    "items": []
   }
  },
+ "deadlines|https://takanenonadeshiko.jp/newyear-live-2027-2/": {
+  "hash": "596bfea978e534e6201b3534db64282487556c29",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "items": []
+  }
+ },
  "deadlines|https://takanenonadeshiko.jp/newyear-live-2027/": {
   "hash": "019bc9531d50b9c21a2cd3abc5008f1d9b4c0f91",
   "model": "gpt-5.6-luna",
@@ -17884,6 +17891,26 @@
      "station": "",
      "title": "『 A World in Our Colors 』発売",
      "venue": ""
+    }
+   ]
+  }
+ },
+ "events|https://takanenonadeshiko.jp/newyear-live-2027-2/": {
+  "hash": "3b8fb713e2ff6827bba51beb0d7642756830cc1b",
+  "model": "gpt-5.6-luna",
+  "result": {
+   "events": [
+    {
+     "date": "2027-01-03",
+     "end": "21:00",
+     "media": "",
+     "members": [],
+     "open": "",
+     "parts": [],
+     "start": "",
+     "station": "",
+     "title": "高嶺のなでしこ新春ライブ2027〜重大発表〜 終演後ハイタッチ会",
+     "venue": "豊洲PIT"
     }
    ]
   }
