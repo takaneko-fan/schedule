@@ -625,7 +625,7 @@ def extract_x_candidates(tweet):
         if offset is not None and not is_non_event(title or headline) and "ありがとうございました" not in text:
             base = published - timedelta(days=1) if offset and posted.hour < X_NIGHT_HOUR else published
             venue, times, note = x_details(lines)
-            # 「このあと」「本日」は当日の告知。番組（x_publishable）を除き、メンバーの今いる場所を公開しないよう予定一覧には入れない
+            # 「このあと」「本日」は当日の告知。ルールの読み取りは番組・発売日だけ載せ、ほかは AI に任せる（x_publishable）
             found.append({**common, "date": base + timedelta(days=offset), "title": title or headline,
                           "venue": venue, "times": times, "time_note": note, "today": offset == 0,
                           "sure": bool(venue or times or note)})
@@ -745,7 +745,7 @@ def update_x_events(rows, today, recheck_days=None):
     中止・欠席の告知は x_notices.json に足し、保存済みの告知と一緒に (予定の行, 告知, 会場の手がかり, AI で読んだ予定) で返す。
 
     実行ログには読み取った候補すべてを、公式サイト（カレンダー・お知らせ記事）に同じ予定があるかを付けて出す。
-    予定一覧に入れるのは x_publishable の予定（◎ のうち当日の告知を除いたものと、当日の番組）。
+    予定一覧に入れるのは x_publishable の予定（◎ の予定。ルールで読んだ当日の告知は番組・発売日だけ）。
     recheck_days を指定すると、前回の続きではなくその日数分をさかのぼって読み直す（前回の続きの記録は変えない）。
     取得に失敗しても、保存済みの予定は返す。
     """
@@ -896,10 +896,10 @@ def image_candidates(tweet, image):
 
 
 def x_publishable(c):
-    """予定一覧に入れてよいか。当日の告知（「このあと」「本日」）は、会場のない番組だけ入れる
-    （ラジオ・テレビ・配信の出演は公式の告知どおりで、今いる場所を新たに知らせることにならないため）。"""
-    if c["today"]:
-        # 雑誌などの発売日（「本日発売」）も場所がないので入れる
+    """予定一覧に入れてよいか。AI で読んで検証を通った予定は、当日の告知（「このあと」「本日」）も入れる。
+    ルールで読んだ当日の告知は、投稿全体の会場・メンバーを 1 件に付けてしまう（2026-11-17 の『カリメン』）ので、
+    会場のない番組と雑誌などの発売日だけ入れ、ほかは AI の読み取りに任せる。"""
+    if c["today"] and not c.get("ai"):
         return (bool(c.get("media")) or c.get("release", False)) and not c["venue"] and bool(c["title"])
     return c["sure"]
 
@@ -1000,7 +1000,8 @@ def read_x_with_llm(tweet, cands, provider, key, pending, tokens, ai_reads=None)
         ai = None
     if ai and ai_reads is not None:
         ai_reads += ai  # 出演メンバーの食い違いの判定用（find_member_conflicts。保存しない）
-    if any(c["sure"] for c in cands):  # 当日の番組（sure でない）は AI の読み取りを優先し、ルールは予備にする
+    # 当日の告知（today）をルールで読んだ候補は、確かでも AI の読み取りを優先し、ルールは予備にする（x_publishable）
+    if any(c["sure"] and not c["today"] for c in cands):
         pending.pop(tweet["id"], None)
         if ai is not None:
             record_ai_compare(tweet, [c for c in cands if x_publishable(c)], ai, "比較")
@@ -1056,8 +1057,8 @@ def read_x_posts(token, rows, events, notices, recheck_days, hints=None, ai_read
             time = "/".join(f"{k} {v}" for k, v in c["times"].items()) or c["time_note"]
             extra = "  ".join(s for s in (time, f"＠{c['venue']}" if c["venue"] else "") if s)
             publish = x_publishable(c)
-            mark = ("◎（当日の番組）" if publish and c["today"] else "◎" if publish
-                    else "◎（当日の告知・公開しない）" if c["sure"] else "?（要確認・公開しない）")
+            mark = ("◎（当日）" if publish and c["today"] else "◎" if publish
+                    else "◎（ルールの当日の告知・AI に任せる）" if c["sure"] else "?（要確認・公開しない）")
             status = "公式に掲載済み" if listed else "公式に未掲載"
             print(f"  {mark} {d.isoformat()}({'月火水木金土日'[d.weekday()]}) {c['title']}  {extra}  [{status}]  {c['url']}")
             counts["◎" if c["sure"] or publish else "?"] += 1
@@ -2627,13 +2628,11 @@ def x_llm_reject(event, text, posted):
     if event.get("release"):
         return x_release_reject(event, text, posted)
     program = event["media"] in MEDIA_WORDS and not event["venue"]  # 会場のない番組
-    if event["when"] == "today" and not program:
-        return "当日の告知"  # メンバーの今いる場所を公開しない（x_publishable と同じ扱い）
     day = x_llm_day(event, text, posted)
     if day is None:
         return "日付が決まらない"
-    first = posted.date() if event["when"] == "today" else posted.date() + timedelta(days=1)
-    if not first <= day <= posted.date() + timedelta(days=366):
+    # 当日の告知（「本日」「このあと」、当日の日付）も載せる。深夜の投稿の「明日」は投稿日の当日になる（x_llm_day）
+    if not posted.date() <= day <= posted.date() + timedelta(days=366):
         return "日付が範囲外"
     if not event["title"] or normalize(event["title"]) not in normalize(text):
         return "予定名が本文にない"

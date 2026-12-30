@@ -184,13 +184,14 @@ class SaveAllEventsOfPostTest(unittest.TestCase):
 
     def test_two_programs_on_same_day_are_both_saved(self):
         saved = self.read_posts([], self.programs())
-        self.assertEqual(sorted(e["title"] for e in saved), ["FM長崎 『Colors』", "カリメン"])
+        # 当日の告知は AI の読み取りを優先する（ルールの「FM長崎 『Colors』」ではなく AI の「Colors」）
+        self.assertEqual(sorted(e["title"] for e in saved), ["Colors", "カリメン"])
 
     def test_reread_replaces_saved_events_of_the_post_only(self):
         old = {"date": "2026-11-17", "title": "古い読み取り", "post_id": "600", "venue": "", "open": "", "start": "",
                "end": "", "time_note": "", "members": GROUP, "names": [], "url": "x", "posted": "", "media": "ラジオ"}
         saved = self.read_posts([old, dict(old, title="別の投稿", post_id="599")], self.programs())
-        self.assertEqual(sorted(e["title"] for e in saved), ["FM長崎 『Colors』", "カリメン", "別の投稿"])
+        self.assertEqual(sorted(e["title"] for e in saved), ["Colors", "カリメン", "別の投稿"])
 
 
 if __name__ == "__main__":
