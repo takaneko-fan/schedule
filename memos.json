@@ -38,6 +38,23 @@
    }
   ]
  },
+ "2027-01-09|https://x.com/takanenofficial/status/2138273906243080469": {
+  "generated": "2026-12-30",
+  "hash": "",
+  "memo": {},
+  "model": "gpt-5.6-luna",
+  "x_changes": [],
+  "x_hash": "28b0e4b0647bf4a477b7288708f00af83511c27a",
+  "x_items": [
+   "新曲「花束リレーション」を1stワンマンライブで初披露（12/30 の投稿）"
+  ],
+  "x_sources": [
+   {
+    "label": "12/30",
+    "url": "https://x.com/takanenofficial/status/2138273906243080469"
+   }
+  ]
+ },
  "2027-01-16|https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/": {
   "generated": "2026-12-07",
   "hash": "4f63147c1444dc72b5b5fa46f6476614469caed0",

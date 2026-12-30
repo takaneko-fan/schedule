@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-30T23:01",
+  "items": [
+   {
+    "level": "added",
+    "kind": "新規",
+    "date": "2027-01-09",
+    "title": "LOVE CHANT 1stワンマンライブ",
+    "change": "",
+    "uid": "33347e27e7c42497",
+    "source": "https://x.com/takanenofficial/status/2138273906243080469"
+   }
+  ]
+ },
+ {
   "at": "2026-12-26T12:01",
   "items": [
    {
@@ -275,77 +289,6 @@
     "change": "SPACE MAKE",
     "uid": "a3b5c794516980c9",
     "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
-   }
-  ]
- },
- {
-  "at": "2026-12-22T21:51",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2027-01-17",
-    "title": "IDOL ∞ INFINITY KYOTO SP",
-    "change": "OPEN 10:30 / START 11:00 ／ 🎤 出演 17:20〜1… ・ KBSホール",
-    "uid": "d8aafc203918efc6",
-    "source": "https://x.com/takanenofficial/status/2135355926840545354"
-   }
-  ]
- },
- {
-  "at": "2026-12-22T09:17",
-  "items": [
-   {
-    "level": "important",
-    "kind": "時刻変更",
-    "date": "2026-12-27",
-    "title": "メンバーとオンライン個別お話し会",
-    "change": "11:30〜16:20 → ①11:30~12:00 ／ … ／ ⑧15:50~16:20",
-    "uid": "a3b5c794516980c9",
-    "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
-   },
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-27",
-    "title": "メンバーとオンライン個別お話し会",
-    "change": "①17:00~17:30 ／ … ／ ⑧21:20~21:50",
-    "uid": "c702f7b737763fbb",
-    "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
-   }
-  ]
- },
- {
-  "at": "2026-12-21T22:18",
-  "items": [
-   {
-    "level": "added",
-    "kind": "新規",
-    "date": "2026-12-27",
-    "title": "とオンライン個別お話し会（SPACE MAKE）",
-    "change": "11:30〜16:20",
-    "uid": "a3b5c794516980c9",
-    "source": "https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/"
-   }
-  ]
- },
- {
-  "at": "2026-12-21T22:01",
-  "items": [
-   {
-    "level": "deadline",
-    "kind": "申込",
-    "date": "2026-12-22",
-    "title": "オンライン個別お話し会",
-    "change": "販売開始 12/22(火) 21:00〜",
-    "source": "https://x.com/takanenofficial/status/2134997326553088376",
-    "deadline": {
-     "date": "2026-12-22",
-     "time": "21:00",
-     "kind": "受付開始",
-     "event": "12/27 オンライン個別お話し会",
-     "url": "https://x.com/takanenofficial/status/2134997326553088376"
-    }
    }
   ]
  }

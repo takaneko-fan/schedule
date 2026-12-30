@@ -2,7 +2,7 @@
 
 - 取得元: https://takanenonadeshiko.jp/schedule/ （カレンダー）、https://takanenonadeshiko.jp/news/ （お知らせ記事）、公式X @takanenofficial （公式サイト未掲載の告知）
 - 掲載範囲: 過去の予定（✅ 済）と、取得した日から約1年先までの予定
-- 件数: 126 件（うち済 111 件）
+- 件数: 127 件（うち済 111 件）
 
 「済」に ✅ が付いている予定は終了済みです。開始日より前の予定は前回までの取得結果を引き継いでいます。
 
@@ -883,7 +883,7 @@
 
 ## 籾山ひめり
 
-個別 14 件 ／ グループ含む合計 85 件
+個別 15 件 ／ グループ含む合計 86 件
 
 ### 個別スケジュール
 
@@ -902,6 +902,7 @@
 | ✅ | 2026-11-26(木) | 23:55〜24:00 | [【ラジオ】HIT STREET（FM大阪）](https://takanenonadeshiko.jp/newalbum-aworldinourcolors-releasecampaign-schedule/) |  |
 | ✅ | 2026-11-27(金) | 21:00〜22:00 | [【ラジオ】アイドルジェネレーション](https://x.com/takanenofficial/status/2125933841458094118) |  |
 | ✅ | 2026-12-17(木) | ①18:30~ 日向端ひな、籾山ひめり ／ ②19:30~ 橋本桃呼、葉月紗蘭 | [『日経エンタテインメント！アイドルSpecial　GIRL POP VELOCITY』 発売記念イベント✿日向端・籾山・橋本・葉月](https://takanenonadeshiko.jp/events/event/%e3%80%8e%e6%97%a5%e7%b5%8c%e3%82%a8%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a4%e3%83%b3%e3%83%a1%e3%83%b3%e3%83%88%ef%bc%81%e3%82%a2%e3%82%a4%e3%83%89%e3%83%abspecial%e3%80%80girl-pop-velocity%e3%80%8f-2/) | HMV&BOOKS SHIBUYA 6FイベントスペースA |
+|  | 2027-01-09(土) |  | [LOVE CHANT 1stワンマンライブ](https://x.com/takanenofficial/status/2138273906243080469) |  |
 |  | 2027-03-22(月) |  | [✿籾山ひめり誕生日✿](https://takanenonadeshiko.jp/events/event/%e2%9c%bf%e7%b1%be%e5%b1%b1%e3%81%b2%e3%82%81%e3%82%8a%e8%aa%95%e7%94%9f%e6%97%a5%e2%9c%bf/) |  |
 
 ### 全スケジュール（グループ含む）
@@ -986,6 +987,7 @@
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT |
+|  | 2027-01-09(土) |  | [LOVE CHANT 1stワンマンライブ](https://x.com/takanenofficial/status/2138273906243080469) |  |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール |
 |  | 2027-01-21(木) | OPEN 14:15 / START 15:00 | [ShiShi Fes vol.2](https://takanenonadeshiko.jp/events/event/shishi-fes-vol-2/) | Zepp Shinjuku (TOKYO) |
@@ -1009,6 +1011,12 @@
 - ⚠️ 注意: 全券種、入場時ドリンク代別途／未就学児入場不可／小学生以下は保護者同伴・保護者も要チケット／再入場不可／手荷物検査・金属探知機検査あり／チケット紛失・忘れによる再発行不可／購入者本人のみ入場可、譲渡・転売・複製・偽造禁止／公演中止・延期以外の払い戻し不可／アルコール持込・飲酒入場禁止／ファンレター・プレゼントは受取不可
 - ℹ️ その他: 通常指定席・女性専用指定席・カメねこエリア指定席には、入場時にメンバーランダムのステッカー＆サイン入りポチ袋を配布／新春チケットには付属しない／スタンド花は「高嶺のなでしこ」宛のみ、納品10:00〜12:00・回収20:00〜21:00
 - 📣 公式 X の最新情報: 新春チケットは会場後方エリアでのスタンディング観覧。整理番号付き・整理番号順入場（[12/26 09:00 の投稿](https://x.com/takanenofficial/status/2136612971308564555)）／グッズ先行物販13:00〜16:00（チケット不要）、開場中16:30〜17:30（チケット所持者のみ）（[12/26 11:30 の投稿](https://x.com/takanenofficial/status/2136650706836959260)）／終演後物販は終演後〜20:40。販売時に公演チケットを確認（[12/30 の投稿](https://x.com/takanenofficial/status/2138270130035380514)）／終演後ハイタッチ会を開催。終演後準備が整い次第〜21:00、受付終了20:40。1会計につき1枚のみ購入可（[12/30 の投稿](https://x.com/takanenofficial/status/2138270130035380514)）
+
+> 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
+
+### 2027-01-09(土) [LOVE CHANT 1stワンマンライブ](https://x.com/takanenofficial/status/2138273906243080469)
+
+- 📣 公式 X の最新情報: 新曲「花束リレーション」を1stワンマンライブで初披露（[12/30 の投稿](https://x.com/takanenofficial/status/2138273906243080469)）
 
 > 🤖 公式の案内と公式 X の投稿を AI が要約したものです。必ず情報元で確認してください。
 
@@ -1177,6 +1185,7 @@
 | ✅ | 2026-12-27(日) | ①11:30~12:00〜⑧15:50~16:20（涼海・橋本・葉月・松本・籾山） ／ ①17:00~17:30〜⑧21:20~21:50（城月・東山・日向端） | [高嶺のなでしこメンバーとオンライン個別お話し会](https://takanenonadeshiko.jp/%e2%9c%bf%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93%e3%83%a1%e3%83%b3%e3%83%90%e3%83%bc%e3%81%a8%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%80%8b%e5%88%a5%e3%81%8a-45/) | SPACE MAKE | グループ（全員） |
 | ✅ | 2026-12-28(月) | 18:30 | [【配信】たかねこ2026年もありがとう生配信!!](https://x.com/takanenofficial/status/2136076931246239873) |  | グループ（全員） |
 |  | 2027-01-03(日) | OPEN 16:30 / START 17:30 | [高嶺のなでしこ 新春ライブ2027 〜重大発表〜](https://takanenonadeshiko.jp/events/event/%e9%ab%98%e5%b6%ba%e3%81%ae%e3%81%aa%e3%81%a7%e3%81%97%e3%81%93-%e6%96%b0%e6%98%a5%e3%83%a9%e3%82%a4%e3%83%962027-%e3%80%9c%e9%87%8d%e5%a4%a7%e7%99%ba%e8%a1%a8%e3%80%9c/) | 豊洲PIT | グループ（全員） |
+|  | 2027-01-09(土) |  | [LOVE CHANT 1stワンマンライブ](https://x.com/takanenofficial/status/2138273906243080469) |  | 籾山ひめり |
 |  | 2027-01-16(土) | OPEN 10:30 / START 11:00 | [My-thフェス -アイドル花火- SATELLITE vol.1](https://takanenonadeshiko.jp/events/event/my-th%e3%83%95%e3%82%a7%e3%82%b9-%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e8%8a%b1%e7%81%ab-satellite-vol-1/) | GORILLA HALL OSAKA | グループ（全員） |
 |  | 2027-01-17(日) | OPEN 10:30 / START 11:00 ／ [🎤 出演 17:20〜17:45](https://x.com/takanenofficial/status/2135355926840545354) | [IDOL∞INFINITY KYOTO SP](https://takanenonadeshiko.jp/events/event/idol%e2%88%9einfinity-kyoto-sp/) | KBSホール | グループ（全員） |
 |  | 2027-01-21(木) | OPEN 14:15 / START 15:00 | [ShiShi Fes vol.2](https://takanenonadeshiko.jp/events/event/shishi-fes-vol-2/) | Zepp Shinjuku (TOKYO) | グループ（全員） |

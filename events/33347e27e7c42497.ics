@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//takaneko-data//fetch_schedule.py//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33347e27e7c42497@takaneko-data-mine
+DTSTAMP:20261230T140110Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:【籾山】LOVE CHANT 1stワンマンライブ
+DESCRIPTION:出演: 籾山ひめり\nカテゴリ: 公式X / AI読み取り
+ \n情報元: https://x.com/takanenofficial/status/2138273906243080469\n\n
+ 【参加メモ】\n📣 公式 X の最新情報: 新曲「花束リレ
+ ーション」を1stワンマンライブで初披露（12/30 の投稿
+ ）\n🔗 公式 X: 12/30 https://x.com/takanenofficial/status/21382739062
+ 43080469\n🤖 公式の案内と公式 X の投稿を AI が要約した
+ ものです。必ず情報元で確認してください。
+URL:https://x.com/takanenofficial/status/2138273906243080469
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
